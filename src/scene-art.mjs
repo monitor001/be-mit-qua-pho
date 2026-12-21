@@ -1,0 +1,107 @@
+// Chọn cảnh minh hoạ cho TỪNG tình huống (không phải cho cả bài).
+// Quy tắc: backdrop (đường bộ / mặt nước / sân bay / đường sắt) + đạo cụ theo từ khoá
+// trong `hazard` và `prompt`. Hoàn toàn local, không tải ảnh, không gọi mạng.
+
+export const BACKDROPS = ['road', 'water', 'air', 'rail'];
+
+export const PROP_NAMES = [
+  'signal',
+  'crosswalk',
+  'sign',
+  'bus',
+  'motorbike',
+  'bicycle',
+  'car',
+  'helmet',
+  'school',
+  'stairs',
+  'crowd',
+  'boat',
+  'train',
+  'works',
+  'shop',
+  'ball',
+  'earphone',
+  'door',
+  'seat',
+  'lanes',
+  'lifejacket',
+];
+
+const normalize = (text) => (text ?? '')
+  .normalize('NFD')
+  .replace(/[̀-ͯ]/g, '')
+  .replace(/đ/g, 'd')
+  .replace(/Đ/g, 'd')
+  .toLowerCase();
+
+// Mỗi từ khoá là cụm có nghĩa, so khớp theo ranh giới từ để tránh dính tiếng
+// (vd "xuống" vs "xuồng", "đến" vs "đèn", "cổng trường" vs "công trình").
+const BACKDROP_RULES = [
+  { backdrop: 'water', words: ['thuyen', 'canh buom', 'ben pha', 'mat nuoc', 'bo song', 'song nuoc', 'cau tau', 'ao nuoc', 'ho nuoc', 'ao phao'] },
+  { backdrop: 'air', words: ['may bay', 'san bay', 'chuyen bay', 'hang khong'] },
+  { backdrop: 'rail', words: ['tau hoa', 'duong sat', 'nha ga', 'duong ray', 'tau dien'] },
+];
+
+const PROP_RULES = [
+  { prop: 'signal', words: ['den tin hieu', 'den do', 'den xanh', 'den vang', 'den giao thong', 'tin hieu den', 'den nguoi di bo', 'den cho nguoi di bo', 'den dang do', 'den dang xanh'] },
+  { prop: 'crosswalk', words: ['loi di bo', 'vach ke', 'qua duong', 'vach trang', 'nguoi di bo', 'sang duong', 'cau vuot'] },
+  { prop: 'sign', words: ['bien bao', 'bien bao hieu', 'bien hieu lenh', 'bien canh bao'] },
+  { prop: 'bus', words: ['xe buyt', 'xe bus', 'cho xe buyt', 'nha cho'] },
+  { prop: 'motorbike', words: ['xe may', 'xe gan may', 'xe 2 banh'] },
+  { prop: 'bicycle', words: ['xe dap', 'lop xe', 'banh xe', 'day xe', 'phanh xe'] },
+  { prop: 'car', words: ['o to', 'xe hoi', 'xe con', 'ghe o to', 'day an toan', 'cua xe', 'trong xe', 'len xe', 'xuong xe', 'cho ngoi', 'xe dang di chuyen', 'xe dang chay', 'xe do', 'xe dau', 'bai do xe', 'xe re', 'xe lui', 'doc', 'duong khong bang phang'] },
+  { prop: 'helmet', words: ['mu bao hiem', 'doi mu', 'quai mu', 'cai quai', 'mu cu', 'mu qua'] },
+  { prop: 'school', words: ['truong hoc', 'cong truong', 'san truong', 'tan hoc', 'den truong', 'duong toi truong', 'lop hoc'] },
+  { prop: 'stairs', words: ['cau thang', 'bac thang', 'lan can'] },
+  { prop: 'crowd', words: ['dong nguoi', 'dam dong', 'nhieu nguoi', 'nhom nguoi', 'ban be', 'cac ban'] },
+  { prop: 'boat', words: ['thuyen', 'canh buom', 'ben pha', 'ao phao'] },
+  { prop: 'train', words: ['tau hoa', 'duong sat', 'nha ga', 'duong ray', 'tau dien'] },
+  { prop: 'works', words: ['cong truong', 'cong trinh', 'vat can', 'chuong ngai', 'che khuat', 'via he bi chan', 'chan duong', 'hang rao', 'hien truong su co', 'su co', 'va cham'] },
+  { prop: 'shop', words: ['cua hang', 'quan', 'do choi', 'ban do choi', 'hang quan'] },
+  { prop: 'ball', words: ['bong', 'do choi', 'qua bong'] },
+  { prop: 'earphone', words: ['tai nghe', 'nghe nhac', 'nhac', 'dien thoai', 'man hinh'] },
+  { prop: 'door', words: ['cua xe', 'cong xe', 'mo cua', 'cua mo', 'cua dang mo'] },
+  { prop: 'seat', words: ['cho ngoi', 'ghe', 'day an toan', 'that day', 'ghe nho', 'ghe truoc'] },
+  { prop: 'lanes', words: ['nhieu lan', 'lan duong', 'hai lan', 'ba lan', 'duong nhieu lan'] },
+  { prop: 'lifejacket', words: ['ao phao', 'mac ao phao', 'cai ao phao'] },
+  { prop: 'crowd', words: ['tac nghen', 'ket xe', 'tai nan', 'on ao'] },
+];
+
+const matches = (haystack, words) => words.some((word) => {
+  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(^|[^a-z0-9])${escaped}([^a-z0-9]|$)`).test(haystack);
+});
+
+// Bổ sung đạo cụ từ `kind` của bài khi nội dung tình huống không nêu rõ sự vật.
+function propsFromKind(kind = '') {
+  const value = String(kind).toLowerCase();
+  const map = [
+    ['bike', 'bicycle'], ['sign', 'sign'], ['bus', 'bus'], ['boat', 'boat'],
+    ['train', 'train'], ['rail', 'train'], ['helmet', 'helmet'], ['motorbike', 'motorbike'],
+    ['crosswalk', 'crosswalk'], ['signal', 'signal'], ['school', 'school'],
+  ];
+  return map.filter(([prefix]) => value.includes(prefix)).map(([, prop]) => prop);
+}
+
+// Phủ định: "không có vạch/không có đèn" thì không vẽ đạo cụ đó.
+const SUPPRESS_RULES = [
+  { remove: 'crosswalk', words: ['khong co vach', 'khong co loi di bo', 'khong co duong danh'] },
+  { remove: 'signal', words: ['khong co den', 'den bi hong', 'den hong', 'den khong sang'] },
+];
+
+// Biến thể bố cục (0–2)
+function variantFor(text) {
+  let hash = 0;
+  for (const char of text) hash = (hash * 31 + char.codePointAt(0)) % 9973;
+  return hash % 3;
+}
+
+export function pickSceneArt({ hazard = '', prompt = '', kind = '', id = '' } = {}) {
+  const haystack = normalize(`${hazard} ${prompt} ${kind}`);
+  const backdrop = BACKDROP_RULES.find((rule) => matches(haystack, rule.words))?.backdrop ?? 'road';
+  const found = PROP_RULES.filter((rule) => matches(haystack, rule.words)).map((rule) => rule.prop);
+  const removed = [...new Set(SUPPRESS_RULES.filter((rule) => matches(haystack, rule.words)).map((rule) => rule.remove))];
+  const props = [...new Set([...found, ...propsFromKind(kind)])].filter((prop) => !removed.includes(prop));
+  return { backdrop, props, variant: variantFor(`${id} ${hazard} ${prompt}`) };
+}

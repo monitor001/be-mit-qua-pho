@@ -1,0 +1,24 @@
+{
+  "name": "be-mit-qua-pho",
+  "version": "1.0.0",
+  "description": "Bé Mít Qua Phố — 25 bài ATGT tiểu học tương tác",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/game.test.mjs tests/series.test.mjs tests/curriculum.test.mjs tests/audio.test.mjs tests/speech.test.mjs tests/scene-art.test.mjs",
+    "validate": "node validate-content.mjs && node validate-grade-5-situations.mjs && node final-review.mjs && node scripts/check-situations.mjs",
+    "build:web": "node scripts/copy-www.mjs",
+    "build:pwa": "node scripts/build-web-publish.mjs",
+    "deploy:web": "powershell -ExecutionPolicy Bypass -File scripts/deploy-gh-pages.ps1",
+    "sync": "npm run build:web && npx cap sync android",
+    "apk": "powershell -ExecutionPolicy Bypass -File scripts/build-apk.ps1"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^8.5.2",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/cli": "^8.5.2",
+    "@capacitor/core": "^8.5.2",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@capacitor/status-bar": "^8.0.4"
+  }
+}

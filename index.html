@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff8e9" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Bé Mít" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>Bé Mít Qua Phố — 25 bài ATGT</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#cover" aria-label="Bé Mít Qua Phố, trang bìa khóa học">
+        <span class="brand-mark" aria-hidden="true">🐱</span>
+        <span><strong>Bé Mít</strong><small>25 BÀI ATGT</small></span>
+      </a>
+      <div class="topbar-tools">
+        <button id="soundToggle" class="sound-toggle" type="button" aria-pressed="true" aria-label="Bật hoặc tắt âm thanh">
+          <span class="sound-icon" aria-hidden="true">🔊</span><span id="soundToggleLabel" class="sound-label">Âm thanh: bật</span>
+        </button>
+        <div class="safety-badge"><span aria-hidden="true">🤝</span> Chơi cùng người lớn nhé!</div>
+      </div>
+    </header>
+
+    <section id="coverPanel" class="welcome-panel" aria-labelledby="coverTitle">
+      <div class="welcome-copy">
+        <p class="eyebrow">KHÓA HỌC ATGT · LỚP 1–5</p>
+        <h1 id="coverTitle" tabindex="-1">Cùng Mít<br /><span>học cách<br />qua phố an toàn!</span></h1>
+        <p id="coverIntro" class="welcome-text">Chọn trong 25 bài học theo 5 lớp. Mỗi bài có 5 tình huống nguy hiểm để cùng Mít nhận ra rủi ro và chọn cách xử lý an toàn.</p>
+        <ul class="cover-facts" aria-label="Tóm tắt khóa học">
+          <li><strong>5</strong><span>lớp</span></li>
+          <li><strong>25</strong><span>bài học</span></li>
+          <li><strong>5</strong><span>tình huống mỗi bài</span></li>
+        </ul>
+        <div class="cover-howto">
+          <strong>Học cùng Mít</strong>
+          <ol>
+            <li>Chọn lớp và bài muốn học.</li>
+            <li>Chạm đáp án để nghe (🔊), rồi bấm “Chọn đáp án”.</li>
+            <li>Nghe đúng/sai và khuyến nghị; đúng thì bấm “Tình huống kế tiếp”.</li>
+          </ol>
+        </div>
+        <p class="cover-safety"><span aria-hidden="true">🤝</span> Học liệu bổ trợ — người lớn luôn đồng hành cùng Mít.</p>
+        <div class="cover-actions">
+          <button id="startCourseButton" class="button button-primary" type="button">Bắt đầu học <span aria-hidden="true">→</span></button>
+          <button id="offlineCacheButton" class="button button-quiet" type="button">Tải âm thanh để học offline</button>
+        </div>
+        <p id="offlineCacheStatus" class="cover-safety" role="status" aria-live="polite"></p>
+      </div>
+      <div class="welcome-illustration" aria-hidden="true">
+        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="house house-back"><i></i></div><div class="house house-front"><i></i></div>
+        <div class="bush bush-one"></div><div class="bush bush-two"></div>
+        <div class="path-ribbon"></div>
+        <div class="cat-figure mom-cat"><span class="cat-ear left"></span><span class="cat-ear right"></span><span class="cat-face">● ●</span><span class="cat-body"></span><span class="cat-leg left"></span><span class="cat-leg right"></span><span class="cat-arm reach-right"></span></div>
+        <div class="cat-figure kid-cat"><span class="cat-ear left"></span><span class="cat-ear right"></span><span class="cat-face">● ●</span><span class="cat-body"></span><span class="cat-leg left"></span><span class="cat-leg right"></span><span class="cat-arm reach-left"></span><span class="school-bag">★</span></div>
+        <div class="flower flower-a">✿</div><div class="flower flower-b">✿</div><div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">✦</div>
+      </div>
+    </section>
+
+    <section id="gradePanel" class="hub-panel" hidden aria-labelledby="hubTitle">
+      <button id="backToCoverButton" class="button button-quiet back-button" type="button">← Bìa khóa học</button>
+      <div class="hub-heading">
+        <div>
+          <p class="eyebrow">LỘ TRÌNH ATGT · LỚP 1–5</p>
+          <h1 id="hubTitle" tabindex="-1">Chọn lớp học</h1>
+          <p class="hub-intro">Chọn một lớp để xem 5 bài học trong lớp đó.</p>
+        </div>
+        <div class="series-score" aria-live="polite"><strong id="curriculumProgress">0 / 25</strong><span>bài đã học</span></div>
+      </div>
+      <div class="series-progress-track" aria-hidden="true"><span id="curriculumProgressFill"></span></div>
+      <div id="gradeGrid" class="grade-grid" aria-label="Chọn một trong năm lớp"></div>
+      <div id="resetProgressWrap" class="progress-reset-wrap" hidden>
+        <button id="resetProgressButton" class="button button-quiet reset-progress-button" type="button">Đặt lại tiến độ</button>
+        <div id="resetConfirmBox" class="reset-confirm-box" role="region" aria-label="Xác nhận đặt lại tiến độ" hidden>
+          <p>Xoá các bài đã học để bé học lại từ đầu nhé?</p>
+          <div class="reset-confirm-actions">
+            <button id="confirmResetButton" class="button button-danger-soft" type="button">Xác nhận đặt lại</button>
+            <button id="cancelResetButton" class="button button-quiet" type="button">Giữ nguyên</button>
+          </div>
+        </div>
+      </div>
+      <p id="progressStatus" class="progress-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="lessonPanel" class="hub-panel lesson-panel" hidden aria-labelledby="lessonPageTitle">
+      <button id="backToGrades" class="button button-quiet back-button" type="button">← Danh sách lớp</button>
+      <div class="hub-heading lesson-heading">
+        <div>
+          <p class="eyebrow" id="lessonPageEyebrow">LỚP 1 · 5 BÀI HỌC</p>
+          <h1 id="lessonPageTitle">Lớp 1 · Chọn bài</h1>
+          <p id="lessonPageDescription" class="hub-intro"></p>
+        </div>
+        <div class="series-score" aria-live="polite"><strong id="gradeLessonProgress">0 / 5</strong><span>bài đã học</span></div>
+      </div>
+      <div id="lessonGrid" class="lesson-grid" aria-label="Năm bài học của lớp"></div>
+    </section>
+
+    <section id="gamePanel" class="game-panel" hidden aria-labelledby="sceneTitle">
+      <div class="journey-bar">
+        <div class="journey-label"><span class="journey-dot"></span><span id="activityLabel">HÀNH TRÌNH CỦA MÍT</span></div>
+        <div class="journey-progress"><span id="sceneProgress">1 / 3</span><span class="stars" id="stars">☆ ☆ ☆</span><button id="exitActivityButton" class="exit-button" type="button">Về chặng</button></div>
+      </div>
+      <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+
+      <div class="scene-heading">
+        <div><p class="eyebrow" id="sceneKicker">THỬ THÁCH 1</p><h1 id="sceneTitle" tabindex="-1">Đường đến trường</h1></div>
+        <span class="together-pill"><span aria-hidden="true">🤝</span> Cùng người lớn</span>
+      </div>
+
+      <div class="scene-card">
+        <div class="scene-art-wrap"><canvas id="sceneArt" width="960" height="380" role="img" aria-label="Mèo Mít và mẹ cùng đi trên vỉa hè"></canvas><span class="scene-stamp" id="sceneStamp">CÙNG MÍT HỌC ATGT</span></div>
+        <div class="scene-question">
+          <span class="question-mark" aria-hidden="true">?</span>
+          <div class="scene-question-body"><p id="hazardLabel" class="hazard-label">NGUY CƠ</p><p id="scenePrompt">Mít đang đi cùng mẹ. Mình nên đi ở đâu?</p></div>
+          <button id="speakSceneButton" class="speak-button" type="button" aria-label="Nghe lại tình huống"><span class="speak-icon" aria-hidden="true">🔊</span><span class="speak-label">Nghe lại tình huống</span></button>
+        </div>
+        <p id="lessonObjective" class="lesson-objective"></p>
+        <div class="choice-grid" id="choiceGrid" aria-label="Chọn cách giúp Mít"></div>
+        <p id="verdict" class="verdict" role="status" aria-live="polite" hidden></p>
+        <div id="feedback" class="feedback" role="status" aria-live="polite">Chạm một đáp án để nghe nội dung.</div>
+        <div class="scene-actions" id="sceneActions">
+          <button id="confirmChoiceButton" class="button button-primary" type="button" disabled>
+            Chọn đáp án <span aria-hidden="true">✓</span>
+          </button>
+          <button id="nextSceneButton" class="button button-primary" type="button" hidden>
+            Tình huống kế tiếp <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+      <p class="gentle-reminder"><span aria-hidden="true">🌼</span> Mít luôn đi cùng người lớn. Đây là trò chơi — ngoài đời, hãy nghe người lớn hướng dẫn.</p>
+    </section>
+
+    <section id="finishPanel" class="finish-panel" hidden aria-labelledby="finishTitle">
+      <div class="finish-art" aria-hidden="true"><span>🌟</span><span>🐱</span><span>🎒</span></div>
+      <p class="eyebrow" id="finishEyebrow">MỘT CHẶNG ĐÃ XONG</p>
+      <h1 id="finishTitle">Mít đã đến trường!</h1>
+      <p class="finish-copy" id="finishCopy">Cảm ơn bé đã giúp Mít.</p>
+      <div class="finish-stars" id="finishStars" aria-label="Năm ngôi sao">★ ★ ★ ★ ★</div>
+      <aside class="class-reflection"><span aria-hidden="true">💬</span><div><strong>Cùng trò chuyện</strong><p id="classPrompt"></p></div></aside>
+      <div class="finish-actions">
+        <button id="returnHubButton" class="button button-primary" type="button">Về bộ trò chơi <span aria-hidden="true">→</span></button>
+        <button id="restartButton" class="button button-quiet" type="button">Chơi lại chặng này <span aria-hidden="true">↻</span></button>
+      </div>
+      <p class="adult-note" id="finishSafetyNote">Ngoài đời, luôn đi cùng người lớn và làm theo hướng dẫn.</p>
+    </section>
+
+  </main>
+  <script type="module" src="./src/ui.mjs"></script>
+</body>
+</html>

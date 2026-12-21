@@ -1,0 +1,3514 @@
+[
+  {
+    "key": "g1-l1",
+    "text": "Nguy cơ: đường có xe chạy gần lối đi bộ. Trên đường tới trường, Mít thấy lối đi bộ và một đoạn đường có xe đang chạy. Mít làm gì?"
+  },
+  {
+    "key": "g1-l1__ans-safe",
+    "text": "Đi cạnh mẹ trên lối đi bộ mà mẹ chọn"
+  },
+  {
+    "key": "g1-l1__fb-safe",
+    "text": "Đúng rồi! Mít đi cạnh mẹ và theo lối an toàn"
+  },
+  {
+    "key": "g1-l1__ans-try-1",
+    "text": "Tách khỏi mẹ để đi tắt"
+  },
+  {
+    "key": "g1-l1__fb-try-1",
+    "text": "Mít chưa tự tách khỏi mẹ; cùng chọn lối an toàn nhé"
+  },
+  {
+    "key": "g1-l1__ans-try-2",
+    "text": "Mải nhìn đồ chơi bên kia đường"
+  },
+  {
+    "key": "g1-l1__fb-try-2",
+    "text": "Mình chú ý đường đi và người lớn đang dẫn nhé"
+  },
+  {
+    "key": "g1-l1-s2",
+    "text": "Nguy cơ: vỉa hè bị chặn bởi công trình. Em đang đi với người lớn, nhưng vỉa hè có một đoạn bị chắn bởi công trình đang sửa. Em làm gì?"
+  },
+  {
+    "key": "g1-l1-s2__ans-try-1",
+    "text": "Nhảy qua rào chắn để giữ lối"
+  },
+  {
+    "key": "g1-l1-s2__fb-try-1",
+    "text": "Phải đi cùng người lớn, không tự qua chướng ngại"
+  },
+  {
+    "key": "g1-l1-s2__ans-safe",
+    "text": "Nhờ người lớn chỉ cho lối đi bộ an toàn khác và đi theo họ"
+  },
+  {
+    "key": "g1-l1-s2__fb-safe",
+    "text": "Tốt! Em hỏi người lớn và đi theo đường an toàn mới nhé"
+  },
+  {
+    "key": "g1-l1-s2__ans-try-2",
+    "text": "Đi sát rào chắn rồi quay về"
+  },
+  {
+    "key": "g1-l1-s2__fb-try-2",
+    "text": "Em cần đi bên lối an toàn với người lớn, không đứng sát rào"
+  },
+  {
+    "key": "g1-l1-s3",
+    "text": "Nguy cơ: xe máy chạy ngoài lề vỉa hè. Mít và người lớn đang đi trên vỉa hè, một chiếc xe máy chạy nhanh sát vào lề. Mít làm gì?"
+  },
+  {
+    "key": "g1-l1-s3__ans-try-1",
+    "text": "Nhảy qua đường để nhanh hết chỗ xe"
+  },
+  {
+    "key": "g1-l1-s3__fb-try-1",
+    "text": "Mít không nhảy xuống đường; nắm chặt tay người lớn và chờ"
+  },
+  {
+    "key": "g1-l1-s3__ans-try-2",
+    "text": "Quay ngược lại với xe"
+  },
+  {
+    "key": "g1-l1-s3__fb-try-2",
+    "text": "Mít giữ nguyên hướng đi cùng người lớn, không quay ngược"
+  },
+  {
+    "key": "g1-l1-s3__ans-safe",
+    "text": "Dừng lại gần người lớn, nhờ họ quan sát và đi tiếp khi an toàn"
+  },
+  {
+    "key": "g1-l1-s3__fb-safe",
+    "text": "Đúng! Mít ở cạnh người lớn và chờ đến khi an toàn rồi đi"
+  },
+  {
+    "key": "g1-l1-s4",
+    "text": "Nguy cơ: cửa hàng trên đường hút sự chú ý. Đi trên vỉa hè, Mít thấy một cửa hàng đang bán đồ chơi mới. Em muốn nhìn nhưng đang gần đường. Mít làm gì?"
+  },
+  {
+    "key": "g1-l1-s4__ans-safe",
+    "text": "Giữ tay người lớn, đi thẳng đến nơi an toàn rồi mới nhìn cửa hàng với họ"
+  },
+  {
+    "key": "g1-l1-s4__fb-safe",
+    "text": "Giỏi! Mít đi đến chỗ an toàn, sau đó cùng người lớn quay lại xem nhé"
+  },
+  {
+    "key": "g1-l1-s4__ans-try-1",
+    "text": "Nhảy xuống lòng đường để nhìn gần hơn"
+  },
+  {
+    "key": "g1-l1-s4__fb-try-1",
+    "text": "Em không xuống đường chỉ để xem đồ; ở với người lớn"
+  },
+  {
+    "key": "g1-l1-s4__ans-try-2",
+    "text": "Đi sang lối qua đường một mình để đến cửa hàng"
+  },
+  {
+    "key": "g1-l1-s4__fb-try-2",
+    "text": "Mít không đi một mình; qua đường cần người lớn"
+  },
+  {
+    "key": "g1-l1-s5",
+    "text": "Nguy cơ: đèn tín hiệu chưa cho phép qua. Mít và người lớn đang đứng ở lối qua đường, đèn cho người đi bộ vẫn còn đỏ. Đi bộ qua giờ này, Mít làm gì?"
+  },
+  {
+    "key": "g1-l1-s5__ans-try-1",
+    "text": "Chạy qua ngay khi có ít xe"
+  },
+  {
+    "key": "g1-l1-s5__fb-try-1",
+    "text": "Mít không chạy qua dù xe ít; vẫn cần đèn cho phép"
+  },
+  {
+    "key": "g1-l1-s5__ans-safe",
+    "text": "Ở cạnh người lớn, đợi đèn xanh cho người đi bộ rồi cùng qua"
+  },
+  {
+    "key": "g1-l1-s5__fb-safe",
+    "text": "Tốt lắm! Mít đợi tín hiệu phù hợp cùng người lớn"
+  },
+  {
+    "key": "g1-l1-s5__ans-try-2",
+    "text": "Đi theo người lớn đã đi trước"
+  },
+  {
+    "key": "g1-l1-s5__fb-try-2",
+    "text": "Mít ở cùng người lớn và đi khi họ ra hiệu"
+  },
+  {
+    "key": "g1-l2",
+    "text": "Nguy cơ: đèn đỏ dành cho người đi bộ. Đèn dành cho người đi bộ đang đỏ. Mẹ và Mít nên làm gì?"
+  },
+  {
+    "key": "g1-l2__ans-try-1",
+    "text": "Nghĩ rằng đường vắng thì đèn không quan trọng"
+  },
+  {
+    "key": "g1-l2__fb-try-1",
+    "text": "Mình vẫn làm theo tín hiệu và chờ mẹ hướng dẫn"
+  },
+  {
+    "key": "g1-l2__ans-safe",
+    "text": "Dừng ở nơi chờ an toàn, nắm tay mẹ và đợi tín hiệu phù hợp"
+  },
+  {
+    "key": "g1-l2__fb-safe",
+    "text": "Tốt lắm! Mít dừng và chờ cùng mẹ"
+  },
+  {
+    "key": "g1-l2__ans-try-2",
+    "text": "Đi theo bạn mà không hỏi mẹ"
+  },
+  {
+    "key": "g1-l2__fb-try-2",
+    "text": "Mít ở cạnh mẹ và cùng chờ nhé"
+  },
+  {
+    "key": "g1-l2-s2",
+    "text": "Nguy cơ: đèn xanh nhưng xe vẫn chưa dừng. Đèn cho phép người đi bộ đã xanh, nhưng vài xe vẫn đang tới gần. Mít với người lớn làm gì?"
+  },
+  {
+    "key": "g1-l2-s2__ans-try-1",
+    "text": "Đi ngay vì đèn đã cho phép"
+  },
+  {
+    "key": "g1-l2-s2__fb-try-1",
+    "text": "Mít không đi ngay; phải đợi xe dừng và người lớn ra hiệu"
+  },
+  {
+    "key": "g1-l2-s2__ans-try-2",
+    "text": "Nhảy nhanh qua trước xe"
+  },
+  {
+    "key": "g1-l2-s2__fb-try-2",
+    "text": "Mít không đuổi theo xe; đứng chờ với người lớn"
+  },
+  {
+    "key": "g1-l2-s2__ans-safe",
+    "text": "Nhờ người lớn quan sát, đợi xe dừng hẳn rồi cùng đi khi an toàn"
+  },
+  {
+    "key": "g1-l2-s2__fb-safe",
+    "text": "Đúng! Người lớn kiểm tra xe rồi dẫn Mít qua khi đã an toàn"
+  },
+  {
+    "key": "g1-l2-s3",
+    "text": "Nguy cơ: đèn người đi bộ bị hỏng không bật. Mít và người lớn đến lối qua đường, nhưng đèn cho người đi bộ không sáng. Mít làm gì?"
+  },
+  {
+    "key": "g1-l2-s3__ans-safe",
+    "text": "Ở cạnh người lớn, nhờ họ quan sát cả hai phía và dẫn Mít qua khi an toàn"
+  },
+  {
+    "key": "g1-l2-s3__fb-safe",
+    "text": "Tốt! Người lớn giúp Mít quan sát và quyết định lúc an toàn"
+  },
+  {
+    "key": "g1-l2-s3__ans-try-1",
+    "text": "Tự đi vì không có đèn nào"
+  },
+  {
+    "key": "g1-l2-s3__fb-try-1",
+    "text": "Không có đèn không có nghĩa là có thể tự đi; vẫn cần người lớn"
+  },
+  {
+    "key": "g1-l2-s3__ans-try-2",
+    "text": "Ra đến lối trung tâm để xem có xe không"
+  },
+  {
+    "key": "g1-l2-s3__fb-try-2",
+    "text": "Mít đứng gần người lớn; không tự ra giữa đường"
+  },
+  {
+    "key": "g1-l2-s4",
+    "text": "Nguy cơ: xe buýt đang dừng ở lối qua đường. Xe buýt đang dừng ở chỗ lối qua đường. Mít cùng người lớn làm gì?"
+  },
+  {
+    "key": "g1-l2-s4__ans-try-1",
+    "text": "Vượt qua trước xe buýt"
+  },
+  {
+    "key": "g1-l2-s4__fb-try-1",
+    "text": "Mít không vượt trước xe lớn; đợi người lớn hướng dẫn"
+  },
+  {
+    "key": "g1-l2-s4__ans-safe",
+    "text": "Chờ xe buýt khởi hành, nhờ người lớn chọn hướng đi an toàn khác hoặc chờ đến khi đường trống"
+  },
+  {
+    "key": "g1-l2-s4__fb-safe",
+    "text": "Giỏi! Mít đợi xe buýt đi và nhờ người lớn chọn lối an toàn"
+  },
+  {
+    "key": "g1-l2-s4__ans-try-2",
+    "text": "Nhảy qua khe giữa xe buýt và vỉa hè"
+  },
+  {
+    "key": "g1-l2-s4__fb-try-2",
+    "text": "Em không nhảy qua khe; ở cạnh người lớn và chờ"
+  },
+  {
+    "key": "g1-l2-s5",
+    "text": "Nguy cơ: bạn cùng đợi nảy tính vượt đèn đỏ. Mít đang đợi đèn xanh với người lớn. Một bạn cùng lứa tuổi nảy tính chạy qua khi đèn còn đỏ. Mít làm gì?"
+  },
+  {
+    "key": "g1-l2-s5__ans-try-1",
+    "text": "Theo bạn chạy qua nhanh"
+  },
+  {
+    "key": "g1-l2-s5__fb-try-1",
+    "text": "Mít không theo bạn khi chưa có tín hiệu; vẫn ở cạnh người lớn"
+  },
+  {
+    "key": "g1-l2-s5__ans-try-2",
+    "text": "Gọi bạn đừng đi nhưng rồi cũng đi theo"
+  },
+  {
+    "key": "g1-l2-s5__fb-try-2",
+    "text": "Mít giữ nguyên đứng với người lớn, không đi khi chưa đến lúc"
+  },
+  {
+    "key": "g1-l2-s5__ans-safe",
+    "text": "Ở cạnh người lớn, không làm theo bạn; cùng chờ tín hiệu phù hợp"
+  },
+  {
+    "key": "g1-l2-s5__fb-safe",
+    "text": "Đúng! Mít ở với người lớn và đợi đến khi được phép qua"
+  },
+  {
+    "key": "g1-l3",
+    "text": "Nguy cơ: bạn gọi từ phía lòng đường. Mít đang đi với mẹ nhưng nghe bạn gọi từ phía lòng đường. Mít nên làm gì?"
+  },
+  {
+    "key": "g1-l3__ans-try-1",
+    "text": "Chạy đến chỗ bạn ngay"
+  },
+  {
+    "key": "g1-l3__fb-try-1",
+    "text": "Mình không chạy ra đường; mẹ sẽ giúp Mít gặp bạn an toàn"
+  },
+  {
+    "key": "g1-l3__ans-try-2",
+    "text": "Vừa đi vừa nhìn màn hình"
+  },
+  {
+    "key": "g1-l3__fb-try-2",
+    "text": "Mắt nhìn đường và đi cạnh mẹ nhé"
+  },
+  {
+    "key": "g1-l3__ans-safe",
+    "text": "Ở cạnh mẹ, tiếp tục đi theo lối người lớn hướng dẫn"
+  },
+  {
+    "key": "g1-l3__fb-safe",
+    "text": "Chính xác! Mít không rời người lớn giữa đường đi"
+  },
+  {
+    "key": "g1-l3-s2",
+    "text": "Nguy cơ: đồ chơi rơi ra gần đường. Mít đang đi với người lớn, chiếc đồ chơi của em rơi xuống gần lòng đường. Mít làm gì?"
+  },
+  {
+    "key": "g1-l3-s2__ans-safe",
+    "text": "Nhờ người lớn giúp nhặt đồ, không tự xuống lòng đường"
+  },
+  {
+    "key": "g1-l3-s2__fb-safe",
+    "text": "Tốt! Mít nhờ người lớn và không tự xuống đường"
+  },
+  {
+    "key": "g1-l3-s2__ans-try-1",
+    "text": "Cúi xuống lòng đường để nhặt ngay"
+  },
+  {
+    "key": "g1-l3-s2__fb-try-1",
+    "text": "Mít không xuống đường một mình; nhờ người lớn giúp"
+  },
+  {
+    "key": "g1-l3-s2__ans-try-2",
+    "text": "Chạy theo đồ cho nhanh"
+  },
+  {
+    "key": "g1-l3-s2__fb-try-2",
+    "text": "Mít giữ yên và nhờ người lớn; không chạy theo đồ ra đường"
+  },
+  {
+    "key": "g1-l3-s3",
+    "text": "Nguy cơ: tai nghe khi đi bộ trên đường. Mít muốn nghe nhạc khi đi bộ cùng người lớn trên đường. Em làm gì?"
+  },
+  {
+    "key": "g1-l3-s3__ans-try-1",
+    "text": "Đeo cả hai tai nghe để nghe rõ"
+  },
+  {
+    "key": "g1-l3-s3__fb-try-1",
+    "text": "Em không được đeo tai nghe khi đi đường; phải lắng nghe người lớn"
+  },
+  {
+    "key": "g1-l3-s3__ans-safe",
+    "text": "Không đeo tai nghe khi đang đi trên đường; chú ý người lớn và xe cộ"
+  },
+  {
+    "key": "g1-l3-s3__fb-safe",
+    "text": "Đúng! Mít chú ý đường và người lớn, không đeo tai nghe khi đi"
+  },
+  {
+    "key": "g1-l3-s3__ans-try-2",
+    "text": "Đeo một tai để nghe nhạc, một tai để nghe người lớn"
+  },
+  {
+    "key": "g1-l3-s3__fb-try-2",
+    "text": "Mít không dùng tai nghe khi đang đi trên đường; hãy tập trung đường"
+  },
+  {
+    "key": "g1-l3-s4",
+    "text": "Nguy cơ: đoạn đường bị che khuất. Mít và người lớn đi đến một đoạn đường bị cây xanh che khuất tầm nhìn. Mít làm gì?"
+  },
+  {
+    "key": "g1-l3-s4__ans-try-1",
+    "text": "Chạy nhanh qua đoạn che để khỏi bị kẹt"
+  },
+  {
+    "key": "g1-l3-s4__fb-try-1",
+    "text": "Mít không chạy qua; nhờ người lớn kiểm tra và dẫn"
+  },
+  {
+    "key": "g1-l3-s4__ans-try-2",
+    "text": "Để người lớn đứng sang một bên để quan sát"
+  },
+  {
+    "key": "g1-l3-s4__fb-try-2",
+    "text": "Mít ở gần người lớn; không để người lớn chỉ riêng một mình"
+  },
+  {
+    "key": "g1-l3-s4__ans-safe",
+    "text": "Nắm chặt tay người lớn, đi chậm và nhờ họ quan sát trước khi qua"
+  },
+  {
+    "key": "g1-l3-s4__fb-safe",
+    "text": "Tốt! Mít nhờ người lớn quan sát nơi che khuất trước khi đi"
+  },
+  {
+    "key": "g1-l3-s5",
+    "text": "Nguy cơ: lối đi bộ có chướng ngại vật. Trên lối đi bộ có một chiếc xe đạp đẩy ngang đường. Mít với người lớn làm gì?"
+  },
+  {
+    "key": "g1-l3-s5__ans-safe",
+    "text": "Nhờ người lớn chỉ lối đi quanh vật cản an toàn, đi cùng họ"
+  },
+  {
+    "key": "g1-l3-s5__fb-safe",
+    "text": "Giỏi! Mít nhờ người lớn chọn lối đi an toàn qua chướng ngại"
+  },
+  {
+    "key": "g1-l3-s5__ans-try-1",
+    "text": "Nhảy qua xe đạp ngay trên lối đi"
+  },
+  {
+    "key": "g1-l3-s5__fb-try-1",
+    "text": "Mít không nhảy qua vật cản; nhờ người lớn hướng dẫn"
+  },
+  {
+    "key": "g1-l3-s5__ans-try-2",
+    "text": "Rời lối đi bộ sang lòng đường để qua"
+  },
+  {
+    "key": "g1-l3-s5__fb-try-2",
+    "text": "Mít không xuống lòng đường; nhờ người lớn chỉ lối an toàn"
+  },
+  {
+    "key": "g1-l4",
+    "text": "Nguy cơ: xe đang di chuyển khi lên. Xe đưa đón đã đến. Khi nào Mít lên xe và ngồi như thế nào?"
+  },
+  {
+    "key": "g1-l4__ans-safe",
+    "text": "Chờ xe dừng hẳn, lên cùng người lớn rồi ngồi đúng chỗ"
+  },
+  {
+    "key": "g1-l4__fb-safe",
+    "text": "Đúng rồi! Mít chờ xe dừng và làm theo người lớn"
+  },
+  {
+    "key": "g1-l4__ans-try-1",
+    "text": "Lên khi xe còn đang lăn bánh"
+  },
+  {
+    "key": "g1-l4__fb-try-1",
+    "text": "Mình chờ xe dừng hẳn rồi mới lên nhé"
+  },
+  {
+    "key": "g1-l4__ans-try-2",
+    "text": "Thò đầu ra ngoài cửa sổ để nhìn"
+  },
+  {
+    "key": "g1-l4__fb-try-2",
+    "text": "Tay chân và đầu luôn ở trong xe"
+  },
+  {
+    "key": "g1-l4-s2",
+    "text": "Nguy cơ: không có chỗ ngồi rõ ràng trong xe. Xe đưa đón đã dừng, nhưng bên trong không thấy chỗ ngồi rõ ràng cho Mít. Mít làm gì?"
+  },
+  {
+    "key": "g1-l4-s2__ans-try-1",
+    "text": "Ngồi tùy tiện ở bất cứ chỗ nào trong xe"
+  },
+  {
+    "key": "g1-l4-s2__fb-try-1",
+    "text": "Mít ngồi đúng nơi người lớn chỉ, không tùy tiện"
+  },
+  {
+    "key": "g1-l4-s2__ans-safe",
+    "text": "Nhờ người lớn chỉ chỗ ngồi an toàn và ngồi đúng nơi họ hướng dẫn"
+  },
+  {
+    "key": "g1-l4-s2__fb-safe",
+    "text": "Tốt! Mít nhờ người lớn và ngồi đúng vị trí an toàn"
+  },
+  {
+    "key": "g1-l4-s2__ans-try-2",
+    "text": "Đứng dựng trong xe vì không có ghế"
+  },
+  {
+    "key": "g1-l4-s2__fb-try-2",
+    "text": "Mít ngồi yên; nếu không có ghế, nhờ người lớn tìm chỗ"
+  },
+  {
+    "key": "g1-l4-s3",
+    "text": "Nguy cơ: cổng xe đang mở khi xe chưa dừng. Mít muốn xuống xe nhưng cổng xe vẫn đang mở khi xe chưa hoàn toàn dừng. Mít làm gì?"
+  },
+  {
+    "key": "g1-l4-s3__ans-try-1",
+    "text": "Tự mở cửa và nhảy xuống trước"
+  },
+  {
+    "key": "g1-l4-s3__fb-try-1",
+    "text": "Mít không tự xuống; đợi xe dừng và nhờ người lớn"
+  },
+  {
+    "key": "g1-l4-s3__ans-try-2",
+    "text": "Đứng ở cửa sổ để nhanh hơn"
+  },
+  {
+    "key": "g1-l4-s3__fb-try-2",
+    "text": "Mít đợi xe dừng hẳn và làm theo hướng dẫn của người lớn"
+  },
+  {
+    "key": "g1-l4-s3__ans-safe",
+    "text": "Chờ xe dừng hẳn, nhờ người lớn mở cửa và hướng dẫn xuống"
+  },
+  {
+    "key": "g1-l4-s3__fb-safe",
+    "text": "Đúng! Mít đợi xe dừng và làm theo người lớn khi xuống"
+  },
+  {
+    "key": "g1-l4-s4",
+    "text": "Nguy cơ: xe đang rẽ khi có Mít ngồi. Mít đang ngồi trong xe, xe đang rẽ góc. Mít làm gì để an toàn?"
+  },
+  {
+    "key": "g1-l4-s4__ans-safe",
+    "text": "Ngồi yên, nắm đúng chỗ, không thò tay ra ngoài và nghe người lớn"
+  },
+  {
+    "key": "g1-l4-s4__fb-safe",
+    "text": "Tốt! Mít ngồi yên, không chạm ra ngoài và nghe người lớn"
+  },
+  {
+    "key": "g1-l4-s4__ans-try-1",
+    "text": "Thò đầu ra ngoài cửa sổ để xem đường"
+  },
+  {
+    "key": "g1-l4-s4__fb-try-1",
+    "text": "Mít không thò ra ngoài; giữ đầu và tay trong xe"
+  },
+  {
+    "key": "g1-l4-s4__ans-try-2",
+    "text": "Đứng lên vì sợ xe rẽ sẽ va"
+  },
+  {
+    "key": "g1-l4-s4__fb-try-2",
+    "text": "Mít ngồi yên và nghe người lớn; không đứng lên trong xe đang chạy"
+  },
+  {
+    "key": "g1-l4-s5",
+    "text": "Nguy cơ: xe đang xuống dốc hoặc đường không bằng phẳng. Xe đưa đón đang đi xuống dốc, Mít cảm thấy có chút võng. Mít làm gì?"
+  },
+  {
+    "key": "g1-l4-s5__ans-try-1",
+    "text": "Cố đứng lên để xem đường rõ"
+  },
+  {
+    "key": "g1-l4-s5__fb-try-1",
+    "text": "Mít không đứng lên; ngồi yên và nghe người lớn"
+  },
+  {
+    "key": "g1-l4-s5__ans-safe",
+    "text": "Ngồi lại, nắm chặt người lớn hoặc tay vịn, nghe họ hướng dẫn"
+  },
+  {
+    "key": "g1-l4-s5__fb-safe",
+    "text": "Đúng! Mít ngồi yên, nắm chắc và nghe người lớn"
+  },
+  {
+    "key": "g1-l4-s5__ans-try-2",
+    "text": "Nhảy xuống xe vì cảm thấy không thoải mái"
+  },
+  {
+    "key": "g1-l4-s5__fb-try-2",
+    "text": "Mít không nhảy xuống; đợi xe dừng và nghe người lớn"
+  },
+  {
+    "key": "g1-l5",
+    "text": "Nguy cơ: chưa đội mũ bảo hiểm. Mẹ chuẩn bị chở Mít bằng xe máy. Hai mẹ con cần làm gì trước khi xe chạy?"
+  },
+  {
+    "key": "g1-l5__ans-try-1",
+    "text": "Chỉ mẹ đội mũ"
+  },
+  {
+    "key": "g1-l5__fb-try-1",
+    "text": "Mít cũng cần đội mũ bảo hiểm khi ngồi trên xe máy"
+  },
+  {
+    "key": "g1-l5__ans-safe",
+    "text": "Cả hai đội mũ vừa đầu và cài quai đúng cách"
+  },
+  {
+    "key": "g1-l5__fb-safe",
+    "text": "Giỏi lắm! Mẹ kiểm tra mũ và quai cho cả hai"
+  },
+  {
+    "key": "g1-l5__ans-try-2",
+    "text": "Đội mũ nhưng để quai chưa cài"
+  },
+  {
+    "key": "g1-l5__fb-try-2",
+    "text": "Nhờ mẹ cài và kiểm tra quai trước khi đi"
+  },
+  {
+    "key": "g1-l5-s2",
+    "text": "Nguy cơ: mũ bảo hiểm hơi quá lớn. Mít có một chiếc mũ bảo hiểm, nhưng khi đội lên hơi quá lớn, bị lệch xuống. Mít làm gì?"
+  },
+  {
+    "key": "g1-l5-s2__ans-try-1",
+    "text": "Vẫn đội mũ đó và đi bằng cách siết chặt"
+  },
+  {
+    "key": "g1-l5-s2__fb-try-1",
+    "text": "Mít không đi với mũ quá lớn; nhờ người lớn chọn mũ phù hợp"
+  },
+  {
+    "key": "g1-l5-s2__ans-try-2",
+    "text": "Đội mũ nhưng không quai"
+  },
+  {
+    "key": "g1-l5-s2__fb-try-2",
+    "text": "Mít cần cả đội mũ và cài quai đúng cách"
+  },
+  {
+    "key": "g1-l5-s2__ans-safe",
+    "text": "Nhờ người lớn kiểm tra độ hợp, đừng đi với mũ quá lớn; chọn mũ vừa hơn phù hợp"
+  },
+  {
+    "key": "g1-l5-s2__fb-safe",
+    "text": "Tốt! Mít nhờ người lớn kiểm tra mũ và chọn mũ vừa đầu"
+  },
+  {
+    "key": "g1-l5-s3",
+    "text": "Nguy cơ: quai mũ bị lệch và không chắc. Mít đội mũ bảo hiểm nhưng quai bị lệch một bên, không chặt. Mít làm gì?"
+  },
+  {
+    "key": "g1-l5-s3__ans-safe",
+    "text": "Nhờ người lớn giúp chỉnh quai, cài đúng cách trước khi đi"
+  },
+  {
+    "key": "g1-l5-s3__fb-safe",
+    "text": "Đúng! Mít nhờ người lớn chỉnh quai và kiểm tra trước khi đi"
+  },
+  {
+    "key": "g1-l5-s3__ans-try-1",
+    "text": "Đi với quai lệch vì mũ vẫn đỡ đầu"
+  },
+  {
+    "key": "g1-l5-s3__fb-try-1",
+    "text": "Mít không đi với quai lệch; cần cài đúng trước khi đi"
+  },
+  {
+    "key": "g1-l5-s3__ans-try-2",
+    "text": "Siết chặt quai bằng mình mà không hỏi người lớn"
+  },
+  {
+    "key": "g1-l5-s3__fb-try-2",
+    "text": "Mít nhờ người lớn giúp; không tự điều chỉnh quai"
+  },
+  {
+    "key": "g1-l5-s4",
+    "text": "Nguy cơ: mũ bảo hiểm có dấu hiệu hư hỏng. Mít nhìn vào mũ bảo hiểm và thấy có vẻ nứt trên vỏ mũ. Mít làm gì?"
+  },
+  {
+    "key": "g1-l5-s4__ans-try-1",
+    "text": "Che vết nứt bằng băng dính và tiếp tục đi"
+  },
+  {
+    "key": "g1-l5-s4__fb-try-1",
+    "text": "Mít không đi với mũ hỏng; nhờ người lớn thay mới"
+  },
+  {
+    "key": "g1-l5-s4__ans-safe",
+    "text": "Nhờ người lớn kiểm tra mũ, báo họ có vết nứt, đợi thay mũ mới trước khi đi"
+  },
+  {
+    "key": "g1-l5-s4__fb-safe",
+    "text": "Tốt! Mít báo người lớn và không đi với mũ hỏng"
+  },
+  {
+    "key": "g1-l5-s4__ans-try-2",
+    "text": "Không nói cho người lớn, tiếp tục dùng"
+  },
+  {
+    "key": "g1-l5-s4__fb-try-2",
+    "text": "Mít phải báo người lớn để thay mũ mới an toàn"
+  },
+  {
+    "key": "g1-l5-s5",
+    "text": "Nguy cơ: quên quai mũ khi rời khỏi nhà. Mít đội mũ bảo hiểm nhưng ra khỏi nhà rồi mới nhớ quên cài quai. Mít làm gì?"
+  },
+  {
+    "key": "g1-l5-s5__ans-try-1",
+    "text": "Tiếp tục đi vì đã có mũ trên đầu"
+  },
+  {
+    "key": "g1-l5-s5__fb-try-1",
+    "text": "Mít không đi khi quai chưa cài; dừng lại và nhờ người lớn cài đúng"
+  },
+  {
+    "key": "g1-l5-s5__ans-try-2",
+    "text": "Chỉ cài quai khi đã trong xe"
+  },
+  {
+    "key": "g1-l5-s5__fb-try-2",
+    "text": "Mít cài quai trước khi xuất phát, không đợi trong xe"
+  },
+  {
+    "key": "g1-l5-s5__ans-safe",
+    "text": "Trở lại và cài quai đúng cách trước khi đi, hoặc nhờ người lớn kiểm tra"
+  },
+  {
+    "key": "g1-l5-s5__fb-safe",
+    "text": "Đúng! Mít trở lại cài quai trước khi đi; an toàn là hàng đầu"
+  },
+  {
+    "key": "g2-l1",
+    "text": "Nguy cơ: Khu vực có xe đang ra vào. Mít muốn chơi bóng. Nơi nào phù hợp để chơi cùng bạn?"
+  },
+  {
+    "key": "g2-l1__ans-try-1",
+    "text": "Lề đường nơi xe ra vào"
+  },
+  {
+    "key": "g2-l1__fb-try-1",
+    "text": "Lối xe chạy không phải sân chơi; hỏi người lớn chọn chỗ khác"
+  },
+  {
+    "key": "g2-l1__ans-try-2",
+    "text": "Bãi đỗ xe đang có xe di chuyển"
+  },
+  {
+    "key": "g2-l1__fb-try-2",
+    "text": "Mình tránh khu vực xe ra vào và tìm sân chơi an toàn"
+  },
+  {
+    "key": "g2-l1__ans-safe",
+    "text": "Sân chơi có rào/tách khỏi đường và người lớn biết Mít ở đó"
+  },
+  {
+    "key": "g2-l1__fb-safe",
+    "text": "Đúng rồi! Mình chơi ở nơi dành cho vui chơi, có người lớn trông nom"
+  },
+  {
+    "key": "g2-l1-s2",
+    "text": "Nguy cơ: Bóng lăn ra ngoài lề đường. Mít và bạn chơi trong sân có rào. Bóng lăn ra phía đường có xe chạy. Hai bạn làm gì?"
+  },
+  {
+    "key": "g2-l1-s2__ans-safe",
+    "text": "Nhờ bạn lớn ở sân đợi, không chạy ra đường; hỏi người lớn chọn chỗ chơi khác"
+  },
+  {
+    "key": "g2-l1-s2__fb-safe",
+    "text": "Mình chơi ở nơi tách khỏi xe, nhờ người lớn hỗ trợ nhé"
+  },
+  {
+    "key": "g2-l1-s2__ans-try-1",
+    "text": "Chạy theo bóng ra đường thật nhanh"
+  },
+  {
+    "key": "g2-l1-s2__fb-try-1",
+    "text": "Mình không chạy ra đường; hãy ở trong khu vực an toàn"
+  },
+  {
+    "key": "g2-l1-s2__ans-try-2",
+    "text": "Người bạn tự đi lấy bóng một mình"
+  },
+  {
+    "key": "g2-l1-s2__fb-try-2",
+    "text": "Mỗi người cần ở trong khu vực an toàn và hỏi người lớn"
+  },
+  {
+    "key": "g2-l1-s3",
+    "text": "Nguy cơ: Xe đang di chuyển quanh bãi đỗ xe. Mít muốn chơi với bạn ở bãi đỗ xe nhà. Xe đang vào ra. Mít chọn chỗ nào?"
+  },
+  {
+    "key": "g2-l1-s3__ans-try-1",
+    "text": "Còn nên chơi giữa các xe đang di chuyển"
+  },
+  {
+    "key": "g2-l1-s3__fb-try-1",
+    "text": "Mình tránh nơi có xe ra vào; người lớn sẽ chọn chỗ khác nhé"
+  },
+  {
+    "key": "g2-l1-s3__ans-safe",
+    "text": "Chọn sân chơi ở xa khu vực xe ra vào, có người lớn biết Mít ở đó"
+  },
+  {
+    "key": "g2-l1-s3__fb-safe",
+    "text": "Tốt lắm! Mít chơi ở nơi tách khỏi dòng xe và có người lớn trông nom"
+  },
+  {
+    "key": "g2-l1-s3__ans-try-2",
+    "text": "Chỉ cần nhìn xem có xe nào tới thì quay về"
+  },
+  {
+    "key": "g2-l1-s3__fb-try-2",
+    "text": "Mình chọn nơi xa khỏi dòng xe và có người lớn trông nom"
+  },
+  {
+    "key": "g2-l1-s4",
+    "text": "Nguy cơ: Không có người lớn ở gần. Mít đến khu vực có xe cộ chạy qua. Không có người lớn ngay đó. Mít làm gì?"
+  },
+  {
+    "key": "g2-l1-s4__ans-try-1",
+    "text": "Tìm chỗ chơi ngay giữa đường"
+  },
+  {
+    "key": "g2-l1-s4__fb-try-1",
+    "text": "Mình không vào khu vực xe chạy; hãy ở nơi an toàn và gọi người lớn"
+  },
+  {
+    "key": "g2-l1-s4__ans-try-2",
+    "text": "Và cùng bạn chạy ngang qua đường"
+  },
+  {
+    "key": "g2-l1-s4__fb-try-2",
+    "text": "Mình chờ người lớn và ở xa dòng xe trước khi chơi"
+  },
+  {
+    "key": "g2-l1-s4__ans-safe",
+    "text": "Đứng ở nơi an toàn, tránh xa dòng xe, và gọi người lớn đến giữ Mít"
+  },
+  {
+    "key": "g2-l1-s4__fb-safe",
+    "text": "Mít ở xa dòng xe và nhờ người lớn hỗ trợ, không tự đi đến nơi có xe"
+  },
+  {
+    "key": "g2-l1-s5",
+    "text": "Nguy cơ: Lối đi bộ bị xe cản. Mít đến nơi dự định chơi, nhưng có xe đang đỗ chắn lối. Mít làm gì?"
+  },
+  {
+    "key": "g2-l1-s5__ans-safe",
+    "text": "Nhờ người lớn giúp tìm cách khác hoặc đợi xe rời, không tự ý qua lại xe"
+  },
+  {
+    "key": "g2-l1-s5__fb-safe",
+    "text": "Mình nhờ người lớn hỗ trợ, không tự đi qua khu vực có xe cản"
+  },
+  {
+    "key": "g2-l1-s5__ans-try-1",
+    "text": "Nhảy qua xe đang đỗ để đến chỗ chơi nhanh"
+  },
+  {
+    "key": "g2-l1-s5__fb-try-1",
+    "text": "Mình không leo qua xe; hãy nhờ người lớn chọn lối khác nhé"
+  },
+  {
+    "key": "g2-l1-s5__ans-try-2",
+    "text": "Đợi xe rời nhưng đứng ngay cạnh bánh xe"
+  },
+  {
+    "key": "g2-l1-s5__fb-try-2",
+    "text": "Mình đứng xa xe và nhờ người lớn hỗ trợ chọn cách an toàn"
+  },
+  {
+    "key": "g2-l2",
+    "text": "Nguy cơ: Đi qua đường không dùng lối dành cho người đi bộ. Mít và mẹ cần sang đường ở nơi có vạch và đèn. Mít làm gì?"
+  },
+  {
+    "key": "g2-l2__ans-safe",
+    "text": "Nắm tay mẹ, chờ tín hiệu phù hợp rồi qua đúng lối cùng mẹ"
+  },
+  {
+    "key": "g2-l2__fb-safe",
+    "text": "Tốt lắm! Mít dùng đúng lối và chờ cùng mẹ"
+  },
+  {
+    "key": "g2-l2__ans-try-1",
+    "text": "Bước xuống khi đèn chưa cho phép"
+  },
+  {
+    "key": "g2-l2__fb-try-1",
+    "text": "Mình chờ tín hiệu phù hợp ở cạnh mẹ"
+  },
+  {
+    "key": "g2-l2__ans-try-2",
+    "text": "Đi theo xe đang rẽ"
+  },
+  {
+    "key": "g2-l2__fb-try-2",
+    "text": "Mít không đi theo xe; hãy đợi mẹ dẫn qua"
+  },
+  {
+    "key": "g2-l2-s2",
+    "text": "Nguy cơ: Đường này không có vạch sang đường. Mít cùng mẹ đi qua một đường nhỏ không có vạch sang đường. Hai mẹ con làm gì?"
+  },
+  {
+    "key": "g2-l2-s2__ans-try-1",
+    "text": "Mít tự chọn lúc rồi chạy qua một mình"
+  },
+  {
+    "key": "g2-l2-s2__fb-try-1",
+    "text": "Mít không tự qua; hãy nắm tay mẹ và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l2-s2__ans-safe",
+    "text": "Nắm tay mẹ, mẹ tìm chỗ rộng, quan sát cả hai bên, ra hiệu rồi cùng nhau qua"
+  },
+  {
+    "key": "g2-l2-s2__fb-safe",
+    "text": "Mẹ quan sát, ra hiệu và dẫn Mít qua đúng cách nhé"
+  },
+  {
+    "key": "g2-l2-s2__ans-try-2",
+    "text": "Đi đúng hướng xe đang tới để xe dừng"
+  },
+  {
+    "key": "g2-l2-s2__fb-try-2",
+    "text": "Mình đi cùng mẹ, mẹ quan sát cả hai bên rồi dẫn qua"
+  },
+  {
+    "key": "g2-l2-s3",
+    "text": "Nguy cơ: Đèn cho người đi bộ đang đỏ. Mít và mẹ đến chỗ sang đường có đèn dành cho người đi bộ đang đỏ. Mít làm gì?"
+  },
+  {
+    "key": "g2-l2-s3__ans-try-1",
+    "text": "Bước xuống khi đèn còn đỏ vì đường có vẻ vắng"
+  },
+  {
+    "key": "g2-l2-s3__fb-try-1",
+    "text": "Mình vẫn chờ đèn đỏ và làm theo mẹ; không tự bước xuống"
+  },
+  {
+    "key": "g2-l2-s3__ans-try-2",
+    "text": "Đi theo bạn đang băng qua khi đèn đỏ"
+  },
+  {
+    "key": "g2-l2-s3__fb-try-2",
+    "text": "Mít dừng lại và chờ cùng mẹ đến khi có tín hiệu phù hợp"
+  },
+  {
+    "key": "g2-l2-s3__ans-safe",
+    "text": "Dừng ở lề đường an toàn, nắm tay mẹ, đợi đèn cho phép rồi cùng mẹ qua"
+  },
+  {
+    "key": "g2-l2-s3__fb-safe",
+    "text": "Tốt lắm! Mít chờ đèn và làm theo mẹ ở nơi an toàn"
+  },
+  {
+    "key": "g2-l2-s4",
+    "text": "Nguy cơ: Đường nhiều làn qua cầu người đi bộ. Mít cùng mẹ cần sang đường có cầu đi bộ tầng trên. Mít chọn cách nào?"
+  },
+  {
+    "key": "g2-l2-s4__ans-safe",
+    "text": "Theo mẹ ở lối đi bộ, không đi cùng xe, và đi đúng từng lối tầng"
+  },
+  {
+    "key": "g2-l2-s4__fb-safe",
+    "text": "Mít đi cùng mẹ trên lối dành cho người đi bộ, không xuống đường"
+  },
+  {
+    "key": "g2-l2-s4__ans-try-1",
+    "text": "Xuống cuối cầu để sang nhanh hơn"
+  },
+  {
+    "key": "g2-l2-s4__fb-try-1",
+    "text": "Mình đi theo lối dành cho người đi bộ cùng mẹ, không xuống đường"
+  },
+  {
+    "key": "g2-l2-s4__ans-try-2",
+    "text": "Đợi bạn khác rồi đi cùng họ thoải mái"
+  },
+  {
+    "key": "g2-l2-s4__fb-try-2",
+    "text": "Mít nắm tay mẹ, đi đúng lối dành cho người đi bộ và nghe mẹ hướng dẫn"
+  },
+  {
+    "key": "g2-l2-s5",
+    "text": "Nguy cơ: Đi cùng người lớn với vật nhạy. Mít đang đi cùng mẹ nhưng mẹ đang đeo máy nghe điện. Mít làm gì?"
+  },
+  {
+    "key": "g2-l2-s5__ans-try-1",
+    "text": "Mít đi nhanh phía trước vì biết đường"
+  },
+  {
+    "key": "g2-l2-s5__fb-try-1",
+    "text": "Mít ở cạnh mẹ, nhắc mẹ chú ý đường và không đi trước"
+  },
+  {
+    "key": "g2-l2-s5__ans-safe",
+    "text": "Nhắc mẹ chú ý đường, đi chậm và giữ sát người lớn; không tách ra giữa đường"
+  },
+  {
+    "key": "g2-l2-s5__fb-safe",
+    "text": "Mít nhắc mẹ chú ý, đi sát người lớn và không rời giữa đường"
+  },
+  {
+    "key": "g2-l2-s5__ans-try-2",
+    "text": "Mít nhìn điện thoại để lấy tên đường"
+  },
+  {
+    "key": "g2-l2-s5__fb-try-2",
+    "text": "Mít chú ý đường, nắm tay mẹ và nghe mẹ hướng dẫn"
+  },
+  {
+    "key": "g2-l3",
+    "text": "Nguy cơ: Xuất phát khi xe chưa dừng hoàn toàn. Mẹ dừng xe ở nơi an toàn để đón Mít. Khi nào Mít xuống xe?"
+  },
+  {
+    "key": "g2-l3__ans-try-1",
+    "text": "Nhảy xuống khi xe còn di chuyển"
+  },
+  {
+    "key": "g2-l3__fb-try-1",
+    "text": "Mình không xuống khi xe chạy; chờ mẹ giúp nhé"
+  },
+  {
+    "key": "g2-l3__ans-safe",
+    "text": "Chờ mẹ báo xe đã dừng hẳn, quan sát và nhờ mẹ hỗ trợ"
+  },
+  {
+    "key": "g2-l3__fb-safe",
+    "text": "Chính xác! Mít chờ xe dừng và làm theo mẹ"
+  },
+  {
+    "key": "g2-l3__ans-try-2",
+    "text": "Xuống ngay phía có xe đang đi sát"
+  },
+  {
+    "key": "g2-l3__fb-try-2",
+    "text": "Mẹ sẽ chọn vị trí an toàn rồi giúp Mít xuống"
+  },
+  {
+    "key": "g2-l3-s2",
+    "text": "Nguy cơ: Xe máy dừng để đón Mít. Mẹ dừng xe máy để Mít lên xe. Mít làm gì để lên xe an toàn?"
+  },
+  {
+    "key": "g2-l3-s2__ans-try-1",
+    "text": "Lên xe ngay khi mẹ đang chờ đèn tín hiệu xanh"
+  },
+  {
+    "key": "g2-l3-s2__fb-try-1",
+    "text": "Mít cần chờ xe dừng hẳn và mẹ hỗ trợ; không mấp mô"
+  },
+  {
+    "key": "g2-l3-s2__ans-try-2",
+    "text": "Ngồi phía trước tay lái để nhìn rõ"
+  },
+  {
+    "key": "g2-l3-s2__fb-try-2",
+    "text": "Mít ngồi đúng chỗ phía sau và nghe mẹ hướng dẫn, tay nắm chắc"
+  },
+  {
+    "key": "g2-l3-s2__ans-safe",
+    "text": "Chờ mẹ báo xe đã dừng hẳn, nhờ mẹ hỗ trợ, rồi lên xe đúng chỗ với tay có nắm"
+  },
+  {
+    "key": "g2-l3-s2__fb-safe",
+    "text": "Mít chờ xe dừng hoàn toàn và nhờ mẹ hỗ trợ để lên xe an toàn"
+  },
+  {
+    "key": "g2-l3-s3",
+    "text": "Nguy cơ: Xuất phát từ bãi đỗ xe. Mít cùng mẹ ở bãi đỗ xe. Xe máy đang được khởi động. Mít làm gì khi mẹ nói chuyện?"
+  },
+  {
+    "key": "g2-l3-s3__ans-safe",
+    "text": "Chú ý khoảng không, chờ mẹ đảm bảo an toàn rồi nhờ mẹ hỗ trợ lên xe"
+  },
+  {
+    "key": "g2-l3-s3__fb-safe",
+    "text": "Mít chờ mẹ đảm bảo an toàn và nhờ hỗ trợ; không tự ý tiếp xúc xe"
+  },
+  {
+    "key": "g2-l3-s3__ans-try-1",
+    "text": "Ngồi trên xe ngay khi mẹ thì thầm"
+  },
+  {
+    "key": "g2-l3-s3__fb-try-1",
+    "text": "Mít chờ mẹ hướng dẫn, xe đã dừng hoàn toàn và mẹ bảo đảm xe đã sẵn sàng"
+  },
+  {
+    "key": "g2-l3-s3__ans-try-2",
+    "text": "Đứng xung quanh xe khi mẹ đang làm việc"
+  },
+  {
+    "key": "g2-l3-s3__fb-try-2",
+    "text": "Mít ở ngay nơi an toàn, chờ mẹ hỗ trợ và không tự ý tiếp xúc xe"
+  },
+  {
+    "key": "g2-l3-s4",
+    "text": "Nguy cơ: Jerry xuống xe bên đường xe cộ. Mẹ muốn dừng xe máy để Mít xuống gần đường có xe chạy. Mít làm gì?"
+  },
+  {
+    "key": "g2-l3-s4__ans-try-1",
+    "text": "Xuống ngay khi mẹ ra hiệu nhưng xe vẫn đang lăn"
+  },
+  {
+    "key": "g2-l3-s4__fb-try-1",
+    "text": "Mít không xuống khi xe đang di chuyển; chờ mẹ hỗ trợ và xe dừng hẳn"
+  },
+  {
+    "key": "g2-l3-s4__ans-safe",
+    "text": "Chờ mẹ chọn nơi an toàn, nhờ mẹ hỗ trợ, xuống đúng chỗ và đứng xa nhất có thể"
+  },
+  {
+    "key": "g2-l3-s4__fb-safe",
+    "text": "Mít chờ mẹ chọn nơi an toàn và hỗ trợ; không xuống khi xe đang chuyển động"
+  },
+  {
+    "key": "g2-l3-s4__ans-try-2",
+    "text": "Đứng ngay cạnh bánh xe khi xe vẫn đang di chuyển"
+  },
+  {
+    "key": "g2-l3-s4__fb-try-2",
+    "text": "Mít đứng nơi an toàn, chờ mẹ chọn vị trí và hỗ trợ để xuống xe an toàn"
+  },
+  {
+    "key": "g2-l3-s5",
+    "text": "Nguy cơ: Đạp xe đạp khi có người đến gần. Mít và mẹ đến bãi đỗ xe đạp. Xe đạp đang đứng. Mít làm gì khi mẹ bảo nhau?"
+  },
+  {
+    "key": "g2-l3-s5__ans-try-1",
+    "text": "Cho xe chạy rồi nhảy lên khi xe vận chuyển"
+  },
+  {
+    "key": "g2-l3-s5__fb-try-1",
+    "text": "Mít không lên khi xe đang chuyển động; chờ mẹ hỗ trợ"
+  },
+  {
+    "key": "g2-l3-s5__ans-try-2",
+    "text": "Ngồi thiên về phía tay lái để điều khiển"
+  },
+  {
+    "key": "g2-l3-s5__fb-try-2",
+    "text": "Mít ngồi đúng chỗ, nắm tay chắc, và nghe mẹ hướng dẫn"
+  },
+  {
+    "key": "g2-l3-s5__ans-safe",
+    "text": "Chờ mẹ kiểm tra xe đã dừng, nhờ hỗ trợ, rồi lên xe đúng chỗ với tay nắm"
+  },
+  {
+    "key": "g2-l3-s5__fb-safe",
+    "text": "Mét chờ xe dừng hoàn toàn, nhờ mẹ hỗ trợ và lên xe đúng chỗ"
+  },
+  {
+    "key": "g2-l4",
+    "text": "Nguy cơ: Tự ý đoán ý nghĩa biển báo không rõ. Mít thấy một biển báo mới trên đường. Mít nên làm gì?"
+  },
+  {
+    "key": "g2-l4__ans-try-1",
+    "text": "Đoán rằng biển nào cũng cho phép qua đường"
+  },
+  {
+    "key": "g2-l4__fb-try-1",
+    "text": "Biển báo có nhiều ý nghĩa; mình không tự đoán nhé"
+  },
+  {
+    "key": "g2-l4__ans-try-2",
+    "text": "Đến sát lòng đường để nhìn rõ hơn"
+  },
+  {
+    "key": "g2-l4__fb-try-2",
+    "text": "Mít đứng cạnh mẹ ở nơi an toàn rồi cùng quan sát"
+  },
+  {
+    "key": "g2-l4__ans-safe",
+    "text": "Quan sát từ nơi an toàn, hỏi mẹ ý nghĩa và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4__fb-safe",
+    "text": "Đúng rồi! Biển báo giúp mọi người biết quy định/cảnh báo"
+  },
+  {
+    "key": "g2-l4-s2",
+    "text": "Nguy cơ: Biển báo mới lạ. Mít thấy biển báo lạ trên đường. Mít làm gì?"
+  },
+  {
+    "key": "g2-l4-s2__ans-safe",
+    "text": "Quan sát từ nơi an toàn, nhờ mẹ giải thích ý nghĩa, và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4-s2__fb-safe",
+    "text": "Mít đứng cạnh mẹ ở nơi an toàn, quan sát và hỏi mẹ về biển báo"
+  },
+  {
+    "key": "g2-l4-s2__ans-try-1",
+    "text": "Đứng ngay cạnh biển mới để xem rõ"
+  },
+  {
+    "key": "g2-l4-s2__fb-try-1",
+    "text": "Mít đứng ở nơi an toàn và hỏi người lớn; không tự ý đến gần biển"
+  },
+  {
+    "key": "g2-l4-s2__ans-try-2",
+    "text": "Đoán rằng biển là cho phép qua đường"
+  },
+  {
+    "key": "g2-l4-s2__fb-try-2",
+    "text": "Mít không đoán; hãy nhờ người lớn giải thích ý nghĩa biển báo"
+  },
+  {
+    "key": "g2-l4-s3",
+    "text": "Nguy cơ: Biển báo con đường tạm thời. Mít thấy biển báo chỉ dẫn một phần đường tạm thời. Mít làm gì?"
+  },
+  {
+    "key": "g2-l4-s3__ans-try-1",
+    "text": "Cứ đi như thường vì biển chỉ là tạm thời"
+  },
+  {
+    "key": "g2-l4-s3__fb-try-1",
+    "text": "Mít vẫn quan sát biển và làm theo hướng dẫn của người lớn"
+  },
+  {
+    "key": "g2-l4-s3__ans-safe",
+    "text": "Quan sát biển từ nơi an toàn, nhờ mẹ giải thích, và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4-s3__fb-safe",
+    "text": "Mít đứng cạnh mẹ, quan sát biển và hỏi mẹ trước khi đi"
+  },
+  {
+    "key": "g2-l4-s3__ans-try-2",
+    "text": "Không cần quan tâm biển tạm thời"
+  },
+  {
+    "key": "g2-l4-s3__fb-try-2",
+    "text": "Mít chú ý biển báo, nhờ người lớn giải thích và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4-s4",
+    "text": "Nguy cơ: Biển báo trẻ em gần trường. Mít thấy biển báo có hình trẻ em trước trường. Mít làm gì?"
+  },
+  {
+    "key": "g2-l4-s4__ans-try-1",
+    "text": "Tự chạy nhanh qua vì biển báo trẻ em"
+  },
+  {
+    "key": "g2-l4-s4__fb-try-1",
+    "text": "Mít vẫn đi cùng người lớn, quan sát và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4-s4__ans-try-2",
+    "text": "Che biển để bạn không phải nhìn"
+  },
+  {
+    "key": "g2-l4-s4__fb-try-2",
+    "text": "Mít giữ biển nhìn rõ và nhắc người lớn nếu có vật che"
+  },
+  {
+    "key": "g2-l4-s4__ans-safe",
+    "text": "Nhớ rằng nơi này có thể có trẻ em; đi cùng người lớn, quan sát và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4-s4__fb-safe",
+    "text": "Mít đi cùng người lớn, chú ý và làm theo hướng dẫn ở khu vực trường"
+  },
+  {
+    "key": "g2-l4-s5",
+    "text": "Nguy cơ: Biển báo giữa đường và đường phụ. Mít đến nơi có biển báo giữa đường chính và đường nhỏ. Mít làm gì?"
+  },
+  {
+    "key": "g2-l4-s5__ans-safe",
+    "text": "Quan sát biển từ nơi an toàn, nhờ người lớn giải thích ý nghĩa, và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4-s5__fb-safe",
+    "text": "Mít đứng cạnh người lớn, quan sát biển và hỏi ý nghĩa trước khi đi"
+  },
+  {
+    "key": "g2-l4-s5__ans-try-1",
+    "text": "Chỉ cần nhìn kỹ biển rồi tự đi"
+  },
+  {
+    "key": "g2-l4-s5__fb-try-1",
+    "text": "Mít vẫn nhờ người lớn giải thích và làm theo hướng dẫn"
+  },
+  {
+    "key": "g2-l4-s5__ans-try-2",
+    "text": "Đứng ngay giữa đường để đọc biển rõ hơn"
+  },
+  {
+    "key": "g2-l4-s5__fb-try-2",
+    "text": "Mít ở nơi an toàn, quan sát biển và nhờ người lớn hỗ trợ"
+  },
+  {
+    "key": "g2-l5",
+    "text": "Nguy cơ: Mũ không vừa đầu hoặc chưa đạt chuẩn. Mít thử mũ trước chuyến xe máy. Mẹ nên kiểm tra điều gì?"
+  },
+  {
+    "key": "g2-l5__ans-safe",
+    "text": "Mũ vừa đầu, còn tốt, đạt quy chuẩn và quai được cài vừa chắc"
+  },
+  {
+    "key": "g2-l5__fb-safe",
+    "text": "Tốt lắm! Mẹ giúp Mít chọn mũ phù hợp rồi kiểm tra quai"
+  },
+  {
+    "key": "g2-l5__ans-try-1",
+    "text": "Mũ rộng nhưng trông đẹp"
+  },
+  {
+    "key": "g2-l5__fb-try-1",
+    "text": "Mũ cần vừa đầu và đạt quy chuẩn, không chỉ đẹp"
+  },
+  {
+    "key": "g2-l5__ans-try-2",
+    "text": "Cài quai lỏng để dễ tháo"
+  },
+  {
+    "key": "g2-l5__fb-try-2",
+    "text": "Quai cần cài đúng cách; nhờ mẹ chỉnh giúp"
+  },
+  {
+    "key": "g2-l5-s2",
+    "text": "Nguy cơ: Mũ vừa đầu nhưng quai mỏng. Mít chọn mũ vừa đầu. Mẹ kiểm tra thấy quai mỏng. Mít làm gì?"
+  },
+  {
+    "key": "g2-l5-s2__ans-try-1",
+    "text": "Cài quai rất chặt để không rơi"
+  },
+  {
+    "key": "g2-l5-s2__fb-try-1",
+    "text": "Mít nhờ mẹ chỉnh vừa chắc; không tự cài quá chặt"
+  },
+  {
+    "key": "g2-l5-s2__ans-safe",
+    "text": "Nhờ mẹ chỉnh quai cho vừa chắc và kiểm tra lại trước khi đi"
+  },
+  {
+    "key": "g2-l5-s2__fb-safe",
+    "text": "Mít nhờ mẹ chỉnh quai và kiểm tra lại trước khi lên xe nhé"
+  },
+  {
+    "key": "g2-l5-s2__ans-try-2",
+    "text": "Để quai lỏng để dễ tháo nhanh"
+  },
+  {
+    "key": "g2-l5-s2__fb-try-2",
+    "text": "Mít cần quai vừa chắc; nhờ mẹ kiểm tra và chỉnh giúp"
+  },
+  {
+    "key": "g2-l5-s3",
+    "text": "Nguy cơ: Mũ cũ chưa biết đạt chuẩn. Mít dùng mũ cũ của bạn. Mẹ không biết có đạt chuẩn không. Mít làm gì?"
+  },
+  {
+    "key": "g2-l5-s3__ans-try-1",
+    "text": "Đội luôn vì màu đẹp và vừa head"
+  },
+  {
+    "key": "g2-l5-s3__fb-try-1",
+    "text": "Mít cần mũ đạt chuẩn và còn tốt; nhờ người lớn kiểm tra"
+  },
+  {
+    "key": "g2-l5-s3__ans-try-2",
+    "text": "Mặc trang phục đẹp thay vì đội mũ"
+  },
+  {
+    "key": "g2-l5-s3__fb-try-2",
+    "text": "Mít đội mũ bảo hiểm đạt chuẩn và nhờ người lớn kiểm tra trước"
+  },
+  {
+    "key": "g2-l5-s3__ans-safe",
+    "text": "Nhờ người lớn kiểm tra xem mũ có đạt chuẩn và còn tốt không trước khi đội"
+  },
+  {
+    "key": "g2-l5-s3__fb-safe",
+    "text": "Mít nhờ người lớn kiểm tra mũ đạt chuẩn và còn tốt trước khi đi xe"
+  },
+  {
+    "key": "g2-l5-s4",
+    "text": "Nguy cơ: Mũ hơi rộng và rơi xuống mái tóc. Mít đội mũ nhưng mũ hơi rộng, dễ rơi xuống tóc khi di chuyển. Mít làm gì?"
+  },
+  {
+    "key": "g2-l5-s4__ans-safe",
+    "text": "Nhờ người lớn giúp chọn mũ vừa đầu hơn hoặc chỉnh lại cho vừa và chắc"
+  },
+  {
+    "key": "g2-l5-s4__fb-safe",
+    "text": "Mít nhờ người lớn giúp chọn mũ vừa hơn hoặc chỉnh lại cho vừa và chắc"
+  },
+  {
+    "key": "g2-l5-s4__ans-try-1",
+    "text": "Để mũ rơi xuống tóc vì không muốn khó chịu"
+  },
+  {
+    "key": "g2-l5-s4__fb-try-1",
+    "text": "Mít cần mũ vừa đầu và chắc; nhờ người lớn giúp chọn hoặc chỉnh"
+  },
+  {
+    "key": "g2-l5-s4__ans-try-2",
+    "text": "Thử đeo mũ bằng dây quanh cằm để giữ"
+  },
+  {
+    "key": "g2-l5-s4__fb-try-2",
+    "text": "Mít nhờ người lớn giúp chỉnh mũ vừa đầu và cài quai đúng cách"
+  },
+  {
+    "key": "g2-l5-s5",
+    "text": "Nguy cơ: Mũ có vết nứt nhỏ trên vỏ. Mít thấy mũ bảo hiểm có vết nứt nhỏ trên vỏ bọc. Mít làm gì?"
+  },
+  {
+    "key": "g2-l5-s5__ans-try-1",
+    "text": "Vẫn đội vì vết nứt nhỏ không sao"
+  },
+  {
+    "key": "g2-l5-s5__fb-try-1",
+    "text": "Mít cần mũ còn tốt và đạt chuẩn; nhờ người lớn kiểm tra kỹ"
+  },
+  {
+    "key": "g2-l5-s5__ans-safe",
+    "text": "Nhờ người lớn kiểm tra xem mũ còn an toàn và đạt chuẩn không, không đội khi có vết nứt nghiêm trọng"
+  },
+  {
+    "key": "g2-l5-s5__fb-safe",
+    "text": "Mít nhờ người lớn kiểm tra mũ; nếu có vết nứt nghiêm trọng, chọn mũ khác"
+  },
+  {
+    "key": "g2-l5-s5__ans-try-2",
+    "text": "Thay mũ bằng mũ cũ của người khác không biết nguồn gốc"
+  },
+  {
+    "key": "g2-l5-s5__fb-try-2",
+    "text": "Mít nhờ người lớn kiểm tra mũ có đạt chuẩn, chọn mũ phù hợp"
+  },
+  {
+    "key": "g3-l1",
+    "text": "Nguy cơ: đông xe tại cổng trường khi tan học. Tan học, cổng trường đông xe. Mít chờ người thân ở đâu?"
+  },
+  {
+    "key": "g3-l1__ans-try-1",
+    "text": "Chen ra giữa luồng xe để tìm mẹ"
+  },
+  {
+    "key": "g3-l1__fb-try-1",
+    "text": "Mình không bước vào dòng xe; nhờ giáo viên giúp tìm mẹ"
+  },
+  {
+    "key": "g3-l1__ans-safe",
+    "text": "Ở điểm chờ theo hướng dẫn của trường, cạnh giáo viên/người lớn"
+  },
+  {
+    "key": "g3-l1__fb-safe",
+    "text": "Đúng rồi! Mít chờ ở chỗ được hướng dẫn"
+  },
+  {
+    "key": "g3-l1__ans-try-2",
+    "text": "Đứng khuất sau xe đang lùi"
+  },
+  {
+    "key": "g3-l1__fb-try-2",
+    "text": "Mít đứng nơi nhìn thấy được và làm theo người lớn"
+  },
+  {
+    "key": "g3-l1-s2",
+    "text": "Nguy cơ: chạy vào dòng xe tìm người thân. Tan học, Mít không thấy mẹ ngay. Có nhiều xe đang đi ra vào cổng trường. Mít làm gì?"
+  },
+  {
+    "key": "g3-l1-s2__ans-try-1",
+    "text": "Chen mình vào giữa xe để tìm mẹ nhanh"
+  },
+  {
+    "key": "g3-l1-s2__fb-try-1",
+    "text": "Mít không chen vào dòng xe; ở lại chỗ được chỉ và nhờ người lớn"
+  },
+  {
+    "key": "g3-l1-s2__ans-try-2",
+    "text": "Đứng sau xe đang lùi để giáo viên không nhìn thấy"
+  },
+  {
+    "key": "g3-l1-s2__fb-try-2",
+    "text": "Mít đứng nơi giáo viên nhìn thấy được và làm theo hướng dẫn của họ"
+  },
+  {
+    "key": "g3-l1-s2__ans-safe",
+    "text": "Ở điểm chờ được trường chỉ, gần giáo viên hoặc người lớn, và nhờ người lớn giúp tìm mẹ"
+  },
+  {
+    "key": "g3-l1-s2__fb-safe",
+    "text": "Đúng rồi! Mít ở chỗ an toàn và nhờ người lớn giúp tìm mẹ"
+  },
+  {
+    "key": "g3-l1-s3",
+    "text": "Nguy cơ: tụ tập trước lối xe ra vào. Mít và bạn cùng tan học, tụ tập trò chuyện ngay trước cổng nơi có nhiều xe đón học sinh. Hai bạn làm gì?"
+  },
+  {
+    "key": "g3-l1-s3__ans-safe",
+    "text": "Nhờ giáo viên hoặc người lớn nhắc nhở, chuyển đến khu vực chờ an toàn cùng bạn"
+  },
+  {
+    "key": "g3-l1-s3__fb-safe",
+    "text": "Tốt lắm! Hai bạn dời đến chỗ an toàn và làm theo người lớn"
+  },
+  {
+    "key": "g3-l1-s3__ans-try-1",
+    "text": "Chỉ chơi thêm chút nữa rồi chuyển đến chỗ khác"
+  },
+  {
+    "key": "g3-l1-s3__fb-try-1",
+    "text": "Mít không trì hoãn; cứ rời đến chỗ an toàn ngay với bạn"
+  },
+  {
+    "key": "g3-l1-s3__ans-try-2",
+    "text": "Chạy lại phía xe để bắt xe sớm hơn"
+  },
+  {
+    "key": "g3-l1-s3__fb-try-2",
+    "text": "Mít đứng chờ ở chỗ được chỉ định, không chạy ra phía xe"
+  },
+  {
+    "key": "g3-l1-s4",
+    "text": "Nguy cơ: xe máy đón từ phía lối khác. Mẹ Mít đón bằng xe máy từ một lối khác cổng trường, Mít thấy mẹ nhưng đường giữa có xe đang đi. Mít làm gì?"
+  },
+  {
+    "key": "g3-l1-s4__ans-try-1",
+    "text": "Chạy qua đường ngay khi thấy mẹ để lên xe nhanh"
+  },
+  {
+    "key": "g3-l1-s4__fb-try-1",
+    "text": "Mít không chạy qua đường; ở lại chỗ an toàn và đợi mẹ dừng xe"
+  },
+  {
+    "key": "g3-l1-s4__ans-safe",
+    "text": "Ở tại điểm chờ an toàn, giơ tay hoặc gọi to để mẹ chú ý, đợi mẹ dừng xe và người lớn chỉ cách tiếp cận an toàn"
+  },
+  {
+    "key": "g3-l1-s4__fb-safe",
+    "text": "Đúng! Mít ở chỗ an toàn, báo mẹ và đợi mẹ dừng xe trước khi đến"
+  },
+  {
+    "key": "g3-l1-s4__ans-try-2",
+    "text": "Tự đi đến phía xe máy của mẹ"
+  },
+  {
+    "key": "g3-l1-s4__fb-try-2",
+    "text": "Mít ở lại chỗ được chỉ và nhờ người lớn hướng dẫn cách gặp mẹ an toàn"
+  },
+  {
+    "key": "g3-l1-s5",
+    "text": "Nguy cơ: xe buýt trường dừng ngay tại cổng. Xe buýt trường chờ học sinh đang dừng ở gần cổng, nhiều chân xe ra vào. Mít làm gì khi ra về?"
+  },
+  {
+    "key": "g3-l1-s5__ans-try-1",
+    "text": "Quan sát từ sát bánh xe buýt đang lăn"
+  },
+  {
+    "key": "g3-l1-s5__fb-try-1",
+    "text": "Mít đứng xa xe buýt và làm theo hướng dẫn của người lớn"
+  },
+  {
+    "key": "g3-l1-s5__ans-try-2",
+    "text": "Nhảy lên xe buýt vì mẹ đang chờ ở trên xe"
+  },
+  {
+    "key": "g3-l1-s5__fb-try-2",
+    "text": "Mít ở chỗ được chỉ và không lên xe trừ khi người lớn hướng dẫn"
+  },
+  {
+    "key": "g3-l1-s5__ans-safe",
+    "text": "Giữ khoảng cách với xe buýt, đi theo người lớn hoặc giáo viên qua lối được chỉ, không đứng sát bánh xe"
+  },
+  {
+    "key": "g3-l1-s5__fb-safe",
+    "text": "Tốt! Mít tránh xa xe buýt và đi cùng người lớn qua lối an toàn"
+  },
+  {
+    "key": "g3-l2",
+    "text": "Nguy cơ: chưa hiểu ý nghĩa biển báo trước cổng trường. Biển báo trước cổng trường nhắc mọi người chú ý trẻ em. Mít nên làm gì?"
+  },
+  {
+    "key": "g3-l2__ans-try-1",
+    "text": "Xem biển như tín hiệu cho phép băng qua"
+  },
+  {
+    "key": "g3-l2__fb-try-1",
+    "text": "Biển cảnh báo không thay tín hiệu qua đường"
+  },
+  {
+    "key": "g3-l2__ans-try-2",
+    "text": "Che biển để bạn khỏi phải nhìn"
+  },
+  {
+    "key": "g3-l2__fb-try-2",
+    "text": "Mình giữ biển báo nhìn rõ và nhắc người lớn nếu bị che"
+  },
+  {
+    "key": "g3-l2__ans-safe",
+    "text": "Đi với người lớn, quan sát và làm theo chỉ dẫn tại khu vực trường"
+  },
+  {
+    "key": "g3-l2__fb-safe",
+    "text": "Chính xác! Biển báo nhắc chú ý; người lớn giúp Mít chọn cách đi"
+  },
+  {
+    "key": "g3-l2-s2",
+    "text": "Nguy cơ: biển báo người đi bộ đèn xanh. Mít thấy một biển báo mới có hình người đi bộ đang bật đèn xanh ở gần trường. Mít làm gì?"
+  },
+  {
+    "key": "g3-l2-s2__ans-safe",
+    "text": "Đứng cạnh người lớn, hỏi ý nghĩa biển và làm theo hướng dẫn; không tự đoán"
+  },
+  {
+    "key": "g3-l2-s2__fb-safe",
+    "text": "Tốt lắm! Mít hỏi người lớn và làm theo chỉ dẫn sau khi họ giải thích"
+  },
+  {
+    "key": "g3-l2-s2__ans-try-1",
+    "text": "Cho rằng đây là biển cho phép Mít qua đường một mình"
+  },
+  {
+    "key": "g3-l2-s2__fb-try-1",
+    "text": "Biển báo cần người lớn giải thích; Mít không tự qua mà không hỏi"
+  },
+  {
+    "key": "g3-l2-s2__ans-try-2",
+    "text": "Che biển bằng tay để bạn khác không nhìn"
+  },
+  {
+    "key": "g3-l2-s2__fb-try-2",
+    "text": "Mít giữ biển nhìn rõ và nhắc người lớn nếu có vật che khuất"
+  },
+  {
+    "key": "g3-l2-s3",
+    "text": "Nguy cơ: biển báo tốc độ 30 gần trường. Mít thấy biển báo có số 30 với hình đồng hồ gần trường. Mít làm gì với biển này?"
+  },
+  {
+    "key": "g3-l2-s3__ans-try-1",
+    "text": "Tự đoán là biển cho phép chạy nhanh"
+  },
+  {
+    "key": "g3-l2-s3__fb-try-1",
+    "text": "Mít không đoán; nhờ người lớn giải thích ý nghĩa của biển"
+  },
+  {
+    "key": "g3-l2-s3__ans-safe",
+    "text": "Nhờ người lớn giải thích, hiểu đây là biển giới hạn tốc độ, và đi cùng người lớn theo hướng dẫn"
+  },
+  {
+    "key": "g3-l2-s3__fb-safe",
+    "text": "Tốt lắm! Mít hỏi người lớn và làm theo hướng dẫn ở khu vực có biển này"
+  },
+  {
+    "key": "g3-l2-s3__ans-try-2",
+    "text": "Che biển để không cho người khác nhìn"
+  },
+  {
+    "key": "g3-l2-s3__fb-try-2",
+    "text": "Mít giữ biển được nhìn thấy và nhắc người lớn nếu có vật che"
+  },
+  {
+    "key": "g3-l2-s4",
+    "text": "Nguy cơ: biển báo cấm đỗ xe cổng trường. Mít thấy biển báo cấm đỗ xe ngay trước lối vào trường. Mít hiểu thế nào?"
+  },
+  {
+    "key": "g3-l2-s4__ans-try-1",
+    "text": "Cho rằng đây là chỗ Mít có thể đứng chờ mẹ"
+  },
+  {
+    "key": "g3-l2-s4__fb-try-1",
+    "text": "Mít không đứng ở khu vực cấm; hỏi người lớn chỗ nào được phép"
+  },
+  {
+    "key": "g3-l2-s4__ans-try-2",
+    "text": "Đứng ngay tại biển để đọc kỹ hơn"
+  },
+  {
+    "key": "g3-l2-s4__fb-try-2",
+    "text": "Mít nhắc người lớn và giữ biển được nhìn rõ cho mọi người"
+  },
+  {
+    "key": "g3-l2-s4__ans-safe",
+    "text": "Đứng cạnh người lớn, hỏi ý nghĩa và tuân theo hướng dẫn; không đứng hoặc đỗ ở khu vực đó"
+  },
+  {
+    "key": "g3-l2-s4__fb-safe",
+    "text": "Đúng rồi! Mít hỏi người lớn và làm theo chỉ dẫn về khu vực cấm đỗ"
+  },
+  {
+    "key": "g3-l2-s5",
+    "text": "Nguy cơ: biển báo nguy hiểm ở chiều ngược. Mít đi cùng người lớn về chiều, thấy một biển báo màu vàng hình tam giác cảnh báo quanh trường. Mít làm gì?"
+  },
+  {
+    "key": "g3-l2-s5__ans-safe",
+    "text": "Quan sát từ nơi an toàn, hỏi người lớn ý nghĩa và làm theo hướng dẫn của họ"
+  },
+  {
+    "key": "g3-l2-s5__fb-safe",
+    "text": "Chính xác! Mít hỏi người lớn và làm theo hướng dẫn về biển cảnh báo"
+  },
+  {
+    "key": "g3-l2-s5__ans-try-1",
+    "text": "Cho rằng biển vàng nghĩa là có thể qua đường tự do"
+  },
+  {
+    "key": "g3-l2-s5__fb-try-1",
+    "text": "Mít không tự đoán; hỏi người lớn trước khi làm bất cứ điều gì"
+  },
+  {
+    "key": "g3-l2-s5__ans-try-2",
+    "text": "Đứng sát biển để đọc kỹ hơn"
+  },
+  {
+    "key": "g3-l2-s5__fb-try-2",
+    "text": "Mít đứng cạnh người lớn ở nơi an toàn và hỏi ý nghĩa biển"
+  },
+  {
+    "key": "g3-l3",
+    "text": "Nguy cơ: chưa biết cách đợi an toàn ở nơi giao nhau. Mít và mẹ đến chỗ giao nhau với đường sắt. Rào chắn đang hạ. Hai mẹ con làm gì?"
+  },
+  {
+    "key": "g3-l3__ans-safe",
+    "text": "Dừng ở nơi chờ an toàn, không vượt rào và đợi người lớn hướng dẫn"
+  },
+  {
+    "key": "g3-l3__fb-safe",
+    "text": "Đúng rồi! Rào chắn đóng nghĩa là phải chờ"
+  },
+  {
+    "key": "g3-l3__ans-try-1",
+    "text": "Vượt qua vì tàu còn xa"
+  },
+  {
+    "key": "g3-l3__fb-try-1",
+    "text": "Không ai băng qua khi rào chắn đang hạ/đóng"
+  },
+  {
+    "key": "g3-l3__ans-try-2",
+    "text": "Đi theo người khác chui qua rào"
+  },
+  {
+    "key": "g3-l3__fb-try-2",
+    "text": "Mít ở cạnh mẹ và chờ rào mở, người lớn xác nhận an toàn"
+  },
+  {
+    "key": "g3-l3-s2",
+    "text": "Nguy cơ: đèn xanh nhưng xe vẫn chạy qua. Mít và mẹ đến lối sang có đèn, đèn cho phép đi đã sáng nhưng hai mẹ con thấy xe vẫn đang chạy qua. Mít làm gì?"
+  },
+  {
+    "key": "g3-l3-s2__ans-try-1",
+    "text": "Đi ngay vì đèn đã cho phép"
+  },
+  {
+    "key": "g3-l3-s2__fb-try-1",
+    "text": "Mít không đi ngay; đợi mẹ kiểm tra và xác nhận xe đã qua"
+  },
+  {
+    "key": "g3-l3-s2__ans-safe",
+    "text": "Nhờ mẹ quan sát, đợi xe qua hẳn rồi cùng qua khi người lớn xác nhận an toàn"
+  },
+  {
+    "key": "g3-l3-s2__fb-safe",
+    "text": "Tốt! Mít đợi xe qua và làm theo mẹ khi họ xác nhận an toàn"
+  },
+  {
+    "key": "g3-l3-s2__ans-try-2",
+    "text": "Chạy nhanh qua trước khi đèn đổi"
+  },
+  {
+    "key": "g3-l3-s2__fb-try-2",
+    "text": "Mít ở lại cạnh mẹ và chờ đến khi mẹ ra hiệu an toàn"
+  },
+  {
+    "key": "g3-l3-s3",
+    "text": "Nguy cơ: nơi giao nhau không có vạch sang đường. Mít cùng mẹ đi đến một nơi giao nhau không có vạch hoặc đèn sang đường. Mít làm gì?"
+  },
+  {
+    "key": "g3-l3-s3__ans-try-1",
+    "text": "Tự chọn lúc rồi chạy qua một mình"
+  },
+  {
+    "key": "g3-l3-s3__fb-try-1",
+    "text": "Mít không tự qua; nắm tay mẹ và làm theo hướng dẫn"
+  },
+  {
+    "key": "g3-l3-s3__ans-try-2",
+    "text": "Đi theo nhóm bạn đang cùng nhau qua"
+  },
+  {
+    "key": "g3-l3-s3__fb-try-2",
+    "text": "Mít ở cạnh mẹ và chờ mẹ ra hiệu trước khi đi"
+  },
+  {
+    "key": "g3-l3-s3__ans-safe",
+    "text": "Nhờ mẹ tìm nơi rộng, quan sát cả hai phía, ra hiệu rồi cùng nhau qua khi an toàn"
+  },
+  {
+    "key": "g3-l3-s3__fb-safe",
+    "text": "Đúng rồi! Mít nhờ mẹ quan sát và dẫn qua khi đã an toàn"
+  },
+  {
+    "key": "g3-l3-s4",
+    "text": "Nguy cơ: đèn xanh nhưng có xe rẽ phải. Mít và mẹ ở lối sang, đèn xanh cho phép đi nhưng có xe đang rẽ phải vào lối đó. Mít làm gì?"
+  },
+  {
+    "key": "g3-l3-s4__ans-safe",
+    "text": "Nhờ mẹ quan sát xe rẽ, đợi xe qua hoặc dừng, rồi cùng qua khi mẹ xác nhận an toàn"
+  },
+  {
+    "key": "g3-l3-s4__fb-safe",
+    "text": "Tốt lắm! Mít quan sát xe rẽ và đợi mẹ xác nhận an toàn trước khi qua"
+  },
+  {
+    "key": "g3-l3-s4__ans-try-1",
+    "text": "Đi ngay vì đèn xanh đã cho phép"
+  },
+  {
+    "key": "g3-l3-s4__fb-try-1",
+    "text": "Mít không đi ngay; đợi mẹ kiểm tra xe rẽ và xác nhận"
+  },
+  {
+    "key": "g3-l3-s4__ans-try-2",
+    "text": "Ra trước đầu xe để mọi người nhìn thấy"
+  },
+  {
+    "key": "g3-l3-s4__fb-try-2",
+    "text": "Mít ở cạnh mẹ và chờ đợi mẹ ra hiệu khi nào an toàn"
+  },
+  {
+    "key": "g3-l3-s5",
+    "text": "Nguy cơ: lối qua đường có cầu đi bộ. Mít cùng mẹ cần sang đường qua một cầu đi bộ ở nơi giao nhau đông. Mít làm gì?"
+  },
+  {
+    "key": "g3-l3-s5__ans-try-1",
+    "text": "Chạy trên cầu để nhanh đến đích"
+  },
+  {
+    "key": "g3-l3-s5__fb-try-1",
+    "text": "Mít không chạy trên cầu; đi chậm và nắm tay mẹ"
+  },
+  {
+    "key": "g3-l3-s5__ans-safe",
+    "text": "Giữ tay mẹ, đi chậm trên cầu, không chạy trên cầu, nghe người lớn hướng dẫn"
+  },
+  {
+    "key": "g3-l3-s5__fb-safe",
+    "text": "Đúng! Mít nắm tay mẹ, đi chậm và làm theo hướng dẫn trên cầu"
+  },
+  {
+    "key": "g3-l3-s5__ans-try-2",
+    "text": "Để mẹ đi trước, Mít đi sau một mình"
+  },
+  {
+    "key": "g3-l3-s5__fb-try-2",
+    "text": "Mít ở cạnh mẹ và đi cùng họ trên cầu, không đi riêng"
+  },
+  {
+    "key": "g3-l4",
+    "text": "Nguy cơ: xuất phát khi xe chưa dừng hoàn toàn. Trên xe buýt, bạn rủ Mít thò tay ra ngoài cửa sổ. Mít nên trả lời sao?"
+  },
+  {
+    "key": "g3-l4__ans-try-1",
+    "text": "Thử thò ra một chút cho mát"
+  },
+  {
+    "key": "g3-l4__fb-try-1",
+    "text": "Mình không đưa tay hay đầu ra ngoài xe"
+  },
+  {
+    "key": "g3-l4__ans-safe",
+    "text": "Không thò tay/đầu ra; ngồi đúng chỗ và báo người lớn nếu cần"
+  },
+  {
+    "key": "g3-l4__fb-safe",
+    "text": "Tốt lắm! Mọi người giữ tay chân bên trong xe"
+  },
+  {
+    "key": "g3-l4__ans-try-2",
+    "text": "Đứng lên khi xe đang chạy"
+  },
+  {
+    "key": "g3-l4__fb-try-2",
+    "text": "Mít ngồi yên và làm theo hướng dẫn của người lớn"
+  },
+  {
+    "key": "g3-l4-s2",
+    "text": "Nguy cơ: xe buýt rẽ gấp khi vừa lên. Mít vừa lên xe buýt cùng gia đình, xe bỗng rẽ góc thật nhanh. Mít làm gì để an toàn?"
+  },
+  {
+    "key": "g3-l4-s2__ans-try-1",
+    "text": "Đứng dậy để xem xe đang rẽ về đâu"
+  },
+  {
+    "key": "g3-l4-s2__fb-try-1",
+    "text": "Mít ngồi yên và làm theo hướng dẫn của người lớn; không đứng lên"
+  },
+  {
+    "key": "g3-l4-s2__ans-try-2",
+    "text": "Thò tay ra ngoài cửa sổ để cảm nhận không khí"
+  },
+  {
+    "key": "g3-l4-s2__fb-try-2",
+    "text": "Mít không đưa tay ra ngoài; giữ tay chân bên trong xe"
+  },
+  {
+    "key": "g3-l4-s2__ans-safe",
+    "text": "Ngồi yên, nắm chắc tay vịn, không thò tay/đầu ra ngoài và nghe người lớn hướng dẫn"
+  },
+  {
+    "key": "g3-l4-s2__fb-safe",
+    "text": "Tốt lắm! Mít ngồi yên, nắm chắc và giữ tay chân trong xe buýt"
+  },
+  {
+    "key": "g3-l4-s3",
+    "text": "Nguy cơ: được mời ngồi ghế phụ xe buýt. Trên xe buýt, một người lớn quen ở ghế trước mời Mít ngồi ghế phụ. Mít làm gì?"
+  },
+  {
+    "key": "g3-l4-s3__ans-safe",
+    "text": "Ở cạnh người lớn trong gia đình, nhờ họ quyết định và không tự ngồi ghế phụ nếu chưa được cho phép"
+  },
+  {
+    "key": "g3-l4-s3__fb-safe",
+    "text": "Đúng rồi! Mít ở cạnh người lớn trong gia đình và làm theo hướng dẫn của họ"
+  },
+  {
+    "key": "g3-l4-s3__ans-try-1",
+    "text": "Ngồi ghế phụ vì người lớn mời"
+  },
+  {
+    "key": "g3-l4-s3__fb-try-1",
+    "text": "Mít hỏi người lớn trong gia đình trước khi ngồi ghế phụ"
+  },
+  {
+    "key": "g3-l4-s3__ans-try-2",
+    "text": "Từ chối và đứng lên khi xe đang di chuyển"
+  },
+  {
+    "key": "g3-l4-s3__fb-try-2",
+    "text": "Mít ngồi yên cùng người lớn, không đứng lên khi xe đang chạy"
+  },
+  {
+    "key": "g3-l4-s4",
+    "text": "Nguy cơ: khóa xe buýt mở khi chưa dừng. Mít cùng gia đình đứng đợi xe buýt, khóa an toàn vẫn mở khi xe chưa dừng hẳn. Mít làm gì?"
+  },
+  {
+    "key": "g3-l4-s4__ans-try-1",
+    "text": "Tìm cách lên xe buýt ngay khi thấy khóa mở"
+  },
+  {
+    "key": "g3-l4-s4__fb-try-1",
+    "text": "Mít không lên khi xe chưa dừng; đợi người lớn hướng dẫn"
+  },
+  {
+    "key": "g3-l4-s4__ans-safe",
+    "text": "Chờ xe dừng hẳn, nhờ người lớn khóa an toàn và hướng dẫn lên xe đúng chỗ"
+  },
+  {
+    "key": "g3-l4-s4__fb-safe",
+    "text": "Tốt! Mít đợi xe dừng và làm theo hướng dẫn của người lớn khi lên xe"
+  },
+  {
+    "key": "g3-l4-s4__ans-try-2",
+    "text": "Đứng gần bánh xe để nhanh lên hơn"
+  },
+  {
+    "key": "g3-l4-s4__fb-try-2",
+    "text": "Mít đứng xa bánh xe và đợi người lớn chỉ cách lên xe an toàn"
+  },
+  {
+    "key": "g3-l4-s5",
+    "text": "Nguy cơ: xuống xe buýt trước khi dừng hẳn. Trên xe buýt, bạn cùng gia đình muốn nhảy xuống trước khi xe dừng hoàn toàn để nhanh đến cổng trường. Mít làm gì?"
+  },
+  {
+    "key": "g3-l4-s5__ans-try-1",
+    "text": "Nhảy xuống cùng bạn trước khi xe dừng"
+  },
+  {
+    "key": "g3-l4-s5__fb-try-1",
+    "text": "Mít không nhảy xuống trước; đợi xe dừng và làm theo người lớn"
+  },
+  {
+    "key": "g3-l4-s5__ans-try-2",
+    "text": "Cất tiếng gọi để người lái xe dừng sớm"
+  },
+  {
+    "key": "g3-l4-s5__fb-try-2",
+    "text": "Mít nhắc bạn quan trọng: đợi xe dừng hẳn và làm theo hướng dẫn"
+  },
+  {
+    "key": "g3-l4-s5__ans-safe",
+    "text": "Nhắc bạn ở yên cho đến khi xe dừng hẳn, làm theo hướng dẫn của người lớn và xuống trật tự"
+  },
+  {
+    "key": "g3-l4-s5__fb-safe",
+    "text": "Chính xác! Mít nhắc bạn đợi xe dừng và làm theo hướng dẫn của người lớn"
+  },
+  {
+    "key": "g3-l5",
+    "text": "Nguy cơ: chưa biết kiểm tra xe đạp với người lớn. Trước khi đạp xe ở nơi được người lớn cho phép, phanh có vẻ lỏng. Mít làm gì?"
+  },
+  {
+    "key": "g3-l5__ans-try-1",
+    "text": "Vẫn đi thật chậm để thử"
+  },
+  {
+    "key": "g3-l5__fb-try-1",
+    "text": "Không thử xe có phanh bất thường; nhờ người lớn xem giúp"
+  },
+  {
+    "key": "g3-l5__ans-try-2",
+    "text": "Nhờ bạn nhỏ kéo phanh hộ"
+  },
+  {
+    "key": "g3-l5__fb-try-2",
+    "text": "Việc kiểm tra/sửa xe cần người lớn hỗ trợ"
+  },
+  {
+    "key": "g3-l5__ans-safe",
+    "text": "Báo người lớn, chưa đi cho đến khi xe được kiểm tra/sửa an toàn"
+  },
+  {
+    "key": "g3-l5__fb-safe",
+    "text": "Chính xác! Xe cần được người lớn kiểm tra trước khi sử dụng"
+  },
+  {
+    "key": "g3-l5-s2",
+    "text": "Nguy cơ: lốp xe có vết thủng nhỏ. Trước khi đạp xe cùng người lớn, Mít thấy lốp xe có vết thủng nhỏ. Mít làm gì?"
+  },
+  {
+    "key": "g3-l5-s2__ans-safe",
+    "text": "Báo ngay cho người lớn, không đạp cho đến khi người lớn kiểm tra và sửa chữa hoặc thay lốp"
+  },
+  {
+    "key": "g3-l5-s2__fb-safe",
+    "text": "Đúng rồi! Mít báo người lớn và đợi họ kiểm tra xe trước khi đạp"
+  },
+  {
+    "key": "g3-l5-s2__ans-try-1",
+    "text": "Vẫn đạp chậm vì chỉ là nhỏ thôi"
+  },
+  {
+    "key": "g3-l5-s2__fb-try-1",
+    "text": "Mít không đạp với lốp xẻ; nhờ người lớn kiểm tra và sửa"
+  },
+  {
+    "key": "g3-l5-s2__ans-try-2",
+    "text": "Nhờ bạn cùng lứa giúp sửa thủng nhỏ"
+  },
+  {
+    "key": "g3-l5-s2__fb-try-2",
+    "text": "Việc kiểm tra/sửa xe đạp cần người lớn; Mít đợi họ hỗ trợ"
+  },
+  {
+    "key": "g3-l5-s3",
+    "text": "Nguy cơ: dây xe lỏng, dễ đứt. Mít kiểm tra xe với người lớn, thấy dây xe lỏng và có thể đứt khi đạp mạnh. Mít làm gì?"
+  },
+  {
+    "key": "g3-l5-s3__ans-try-1",
+    "text": "Đạp nhẹ nhàng để tránh dây đứt"
+  },
+  {
+    "key": "g3-l5-s3__fb-try-1",
+    "text": "Mít không đạp khi dây lỏng; nhờ người lớn xử lý"
+  },
+  {
+    "key": "g3-l5-s3__ans-safe",
+    "text": "Báo người lớn, đợi họ chỉnh lại hoặc thay dây mới trước khi đạp xe"
+  },
+  {
+    "key": "g3-l5-s3__fb-safe",
+    "text": "Tốt lắm! Mít báo người lớn và đợi họ kiểm tra/sửa dây trước khi đạp"
+  },
+  {
+    "key": "g3-l5-s3__ans-try-2",
+    "text": "Tự cố chặt dây bằng tay"
+  },
+  {
+    "key": "g3-l5-s3__fb-try-2",
+    "text": "Việc chỉnh dây cần người lớn; Mít báo và đợi hỗ trợ"
+  },
+  {
+    "key": "g3-l5-s4",
+    "text": "Nguy cơ: xe có tiếng kêu lạ khi lái. Trước khi đạp xe ở nơi được người lớn cho phép, Mít nghe tiếng kêu lạ. Mít làm gì?"
+  },
+  {
+    "key": "g3-l5-s4__ans-try-1",
+    "text": "Vẫn đạp vì tiếng kêu không sao"
+  },
+  {
+    "key": "g3-l5-s4__fb-try-1",
+    "text": "Mít không bỏ qua tiếng lạ; báo người lớn kiểm tra"
+  },
+  {
+    "key": "g3-l5-s4__ans-try-2",
+    "text": "Nhờ người bạn lớn hơn kiểm tra hộ"
+  },
+  {
+    "key": "g3-l5-s4__fb-try-2",
+    "text": "Mít cần người lớn kiểm tra; nhờ họ nghe tiếng kêu và xử lý"
+  },
+  {
+    "key": "g3-l5-s4__ans-safe",
+    "text": "Dừng lại, báo người lớn nghe tiếng kêu, đợi họ kiểm tra nguồn gốc âm thanh trước khi tiếp tục"
+  },
+  {
+    "key": "g3-l5-s4__fb-safe",
+    "text": "Đúng! Mít dừng lại, báo người lớn và đợi họ kiểm tra xe"
+  },
+  {
+    "key": "g3-l5-s5",
+    "text": "Nguy cơ: ghế xe quá thấp, không vừa người. Mít ngồi lên xe đạp cùng người lớn, thấy ghế quá thấp khiến khó đạp. Mít làm gì?"
+  },
+  {
+    "key": "g3-l5-s5__ans-safe",
+    "text": "Báo người lớn, nhờ họ chỉnh độ cao của ghế cho vừa trước khi đạp"
+  },
+  {
+    "key": "g3-l5-s5__fb-safe",
+    "text": "Tốt! Mít báo người lớn và nhờ họ chỉnh ghế cho vừa trước khi đạp"
+  },
+  {
+    "key": "g3-l5-s5__ans-try-1",
+    "text": "Vẫn đạp mà không chỉnh, vì không khó lắm"
+  },
+  {
+    "key": "g3-l5-s5__fb-try-1",
+    "text": "Mít không đạp khi ghế không vừa; nhờ người lớn chỉnh"
+  },
+  {
+    "key": "g3-l5-s5__ans-try-2",
+    "text": "Tự chỉnh ghế bằng tay mà không hỏi"
+  },
+  {
+    "key": "g3-l5-s5__fb-try-2",
+    "text": "Việc chỉnh ghế cần người lớn; Mít báo và đợi hỗ trợ"
+  },
+  {
+    "key": "g4-l1",
+    "text": "Nguy cơ: phanh xe đạp không hoạt động tốt. Mít chuẩn bị đi xe nhưng phanh không ăn. Cách an toàn nhất là gì?"
+  },
+  {
+    "key": "g4-l1__ans-safe",
+    "text": "Dừng lại, báo người lớn và chỉ đi khi xe được kiểm tra an toàn"
+  },
+  {
+    "key": "g4-l1__fb-safe",
+    "text": "Đúng rồi! Không sử dụng xe có bộ phận an toàn bất thường"
+  },
+  {
+    "key": "g4-l1__ans-try-1",
+    "text": "Đi nhanh để khỏi phải phanh"
+  },
+  {
+    "key": "g4-l1__fb-try-1",
+    "text": "Tốc độ không sửa được phanh; Mít cần dừng và báo mẹ"
+  },
+  {
+    "key": "g4-l1__ans-try-2",
+    "text": "Thử phanh trên đường có xe"
+  },
+  {
+    "key": "g4-l1__fb-try-2",
+    "text": "Chỉ kiểm tra ở nơi an toàn với người lớn hỗ trợ"
+  },
+  {
+    "key": "g4-l1-s2",
+    "text": "Nguy cơ: lốp xe quá cũ, bánh xe trơn. Mít định đi xe nhưng thấy hai lốp xe có vẻ cũ và trơn. Mít làm gì?"
+  },
+  {
+    "key": "g4-l1-s2__ans-try-1",
+    "text": "Vẫn đi vì xe vẫn có thể chạy được"
+  },
+  {
+    "key": "g4-l1-s2__fb-try-1",
+    "text": "Mít không đi với lốp cũ; nhờ người lớn thay mới"
+  },
+  {
+    "key": "g4-l1-s2__ans-safe",
+    "text": "Nhờ người lớn kiểm tra kỹ lốp, thay mới nếu cần trước khi đi"
+  },
+  {
+    "key": "g4-l1-s2__fb-safe",
+    "text": "Tốt! Mít nhờ người lớn kiểm tra và thay thế nếu cần"
+  },
+  {
+    "key": "g4-l1-s2__ans-try-2",
+    "text": "Đi chậm để giảm rủi ro"
+  },
+  {
+    "key": "g4-l1-s2__fb-try-2",
+    "text": "Mít không đi với lốp trơn; hãy đợi người lớn kiểm tra"
+  },
+  {
+    "key": "g4-l1-s3",
+    "text": "Nguy cơ: ghế ngồi cao quá, Mít chưa đến mức tựa bình thoải. Mít ngồi xe đạp, chân chạm đất nhưng ghế hơi cao, Mít không thể tựa đều. Mít làm gì?"
+  },
+  {
+    "key": "g4-l1-s3__ans-try-1",
+    "text": "Vẫn ngồi và cố gắng điều chỉnh khi đang chạy"
+  },
+  {
+    "key": "g4-l1-s3__fb-try-1",
+    "text": "Mít không tự chỉnh khi đang đi; nhờ người lớn chỉnh trước"
+  },
+  {
+    "key": "g4-l1-s3__ans-try-2",
+    "text": "Thả chân xuống đất mỗi lần dừng"
+  },
+  {
+    "key": "g4-l1-s3__fb-try-2",
+    "text": "Ghế cao khiến khó điều khiển; nhờ người lớn thay đổi trước"
+  },
+  {
+    "key": "g4-l1-s3__ans-safe",
+    "text": "Nhờ người lớn điều chỉnh chiều cao ghế cho vừa, đến khi ngả người thoải mái"
+  },
+  {
+    "key": "g4-l1-s3__fb-safe",
+    "text": "Đúng! Mít nhờ người lớn chỉnh ghế cho vừa vặn trước khi lái"
+  },
+  {
+    "key": "g4-l1-s4",
+    "text": "Nguy cơ: xe đạp có tiếng kêu lạ khi lái. Khi Mít đạp xe, xe phát ra tiếng kêu lạ từ khâu xích. Mít làm gì?"
+  },
+  {
+    "key": "g4-l1-s4__ans-safe",
+    "text": "Dừng xe, báo người lớn và đợi họ kiểm tra khâu xích trước khi tiếp tục"
+  },
+  {
+    "key": "g4-l1-s4__fb-safe",
+    "text": "Tốt! Mít dừng lại và nhờ người lớn xem xét tiếng kêu lạ"
+  },
+  {
+    "key": "g4-l1-s4__ans-try-1",
+    "text": "Vẫn đi và thử nghe xem có sao không"
+  },
+  {
+    "key": "g4-l1-s4__fb-try-1",
+    "text": "Mít không tự thử; nhờ người lớn kiểm tra ngay"
+  },
+  {
+    "key": "g4-l1-s4__ans-try-2",
+    "text": "Tăng tốc để tiếng kêu nhanh mất"
+  },
+  {
+    "key": "g4-l1-s4__fb-try-2",
+    "text": "Mít không tăng tốc với khâu có vấn đề; hãy dừng lại"
+  },
+  {
+    "key": "g4-l1-s5",
+    "text": "Nguy cơ: không có nơi được phép luyện xe ở gần nhà. Mít muốn luyện xe đạp nhưng quanh nhà không có nơi dành cho xe đạp. Mít làm gì?"
+  },
+  {
+    "key": "g4-l1-s5__ans-try-1",
+    "text": "Luyện ở cuối ngõ không có biển báo"
+  },
+  {
+    "key": "g4-l1-s5__fb-try-1",
+    "text": "Mít không tự chọn nơi không rõ; hỏi người lớn chọn chỗ"
+  },
+  {
+    "key": "g4-l1-s5__ans-safe",
+    "text": "Nhờ người lớn chọn nơi được phép và an toàn để luyện tập theo sự giám sát"
+  },
+  {
+    "key": "g4-l1-s5__fb-safe",
+    "text": "Đúng! Mít không tự lựa chọn nơi không rõ; nhờ người lớn chỉ đường an toàn"
+  },
+  {
+    "key": "g4-l1-s5__ans-try-2",
+    "text": "Vào làng hay đường phố không có người lớn"
+  },
+  {
+    "key": "g4-l1-s5__fb-try-2",
+    "text": "Mít không đi một mình vào nơi không biết; nhờ người lớn"
+  },
+  {
+    "key": "g4-l2",
+    "text": "Nguy cơ: đèn xanh nhưng người điều khiển ra hiệu dừng. Đèn đang xanh nhưng người điều khiển giao thông ra hiệu dừng. Mít đi cùng mẹ làm gì?"
+  },
+  {
+    "key": "g4-l2__ans-try-1",
+    "text": "Chỉ nhìn đèn xanh rồi đi"
+  },
+  {
+    "key": "g4-l2__fb-try-1",
+    "text": "Mít dừng lại và nghe người điều khiển cùng mẹ"
+  },
+  {
+    "key": "g4-l2__ans-safe",
+    "text": "Dừng ở nơi an toàn và làm theo hiệu lệnh của người điều khiển"
+  },
+  {
+    "key": "g4-l2__fb-safe",
+    "text": "Chính xác! Khi hiệu lệnh khác đèn/biển, cần tuân theo người điều khiển"
+  },
+  {
+    "key": "g4-l2__ans-try-2",
+    "text": "Chạy theo nhóm đang đi"
+  },
+  {
+    "key": "g4-l2__fb-try-2",
+    "text": "Không đi theo đám đông; chờ mẹ và làm theo hiệu lệnh"
+  },
+  {
+    "key": "g4-l2-s2",
+    "text": "Nguy cơ: người điều khiển chỉ tay và ra hiệu khác đèn. Đèn đang xanh nhưng người điều khiển giao thông cầm tay chỉ tay và tạo hiệu lệnh khác. Mít đi cùng người lớn làm gì?"
+  },
+  {
+    "key": "g4-l2-s2__ans-try-1",
+    "text": "Vẫn đi vì đèn đã cho phép"
+  },
+  {
+    "key": "g4-l2-s2__fb-try-1",
+    "text": "Mít không đi khi có hiệu lệnh khác; đứng chờ cùng người lớn"
+  },
+  {
+    "key": "g4-l2-s2__ans-try-2",
+    "text": "Nhìn đèn xanh rồi đi nhanh"
+  },
+  {
+    "key": "g4-l2-s2__fb-try-2",
+    "text": "Mít dừng lại và nghe người điều khiển; đèn không phải là tất cả"
+  },
+  {
+    "key": "g4-l2-s2__ans-safe",
+    "text": "Dừng lại ở nơi an toàn, làm theo hiệu lệnh của người điều khiển, không đi tiếp"
+  },
+  {
+    "key": "g4-l2-s2__fb-safe",
+    "text": "Chính xác! Mít dừng lại và làm theo người điều khiển, không chỉ nhìn đèn"
+  },
+  {
+    "key": "g4-l2-s3",
+    "text": "Nguy cơ: người điều khiển đang hướng dẫn một nhóm người. Người điều khiển giao thông đang hướng dẫn cho một nhóm người đi bộ. Mít với mẹ chưa biết họ đang làm gì. Mít làm gì?"
+  },
+  {
+    "key": "g4-l2-s3__ans-safe",
+    "text": "Ở nơi an toàn, nhờ người lớn quan sát và làm theo hướng dẫn của người điều khiển"
+  },
+  {
+    "key": "g4-l2-s3__fb-safe",
+    "text": "Tốt! Mít ở cùng người lớn và đợi hiệu lệnh rõ ràng"
+  },
+  {
+    "key": "g4-l2-s3__ans-try-1",
+    "text": "Đi qua ngay khi chưa có chỉ thị rõ ràng"
+  },
+  {
+    "key": "g4-l2-s3__fb-try-1",
+    "text": "Mít không đi một mình; chờ người lớn hướng dẫn"
+  },
+  {
+    "key": "g4-l2-s3__ans-try-2",
+    "text": "Tự chụp ảnh với người điều khiển"
+  },
+  {
+    "key": "g4-l2-s3__fb-try-2",
+    "text": "Mít không chủ ý làm phiền; ở cạnh người lớn và làm theo hướng dẫn"
+  },
+  {
+    "key": "g4-l2-s4",
+    "text": "Nguy cơ: người điều khiển làm hiệu lệnh ngược với biển báo. Biển báo cho phép rẽ, nhưng người điều khiển giao thông lại ra hiệu dừng. Mít cùng người lớn làm gì?"
+  },
+  {
+    "key": "g4-l2-s4__ans-try-1",
+    "text": "Chỉ nghe biển báo rồi rẽ"
+  },
+  {
+    "key": "g4-l2-s4__fb-try-1",
+    "text": "Mít không rẽ theo biển khi có hiệu lệnh khác; dừng lại"
+  },
+  {
+    "key": "g4-l2-s4__ans-safe",
+    "text": "Dừng lại, làm theo hiệu lệnh của người điều khiển và nhờ người lớn giải thích khi có cơ hội"
+  },
+  {
+    "key": "g4-l2-s4__fb-safe",
+    "text": "Đúng! Mít tin và làm theo người điều khiển, không chỉ dựa vào biển báo"
+  },
+  {
+    "key": "g4-l2-s4__ans-try-2",
+    "text": "Hỏi người lớn trước rồi mới dừng"
+  },
+  {
+    "key": "g4-l2-s4__fb-try-2",
+    "text": "Mít dừng lại ngay, sau đó nhờ người lớn giải thích"
+  },
+  {
+    "key": "g4-l2-s5",
+    "text": "Nguy cơ: bạn hiểu lầm hiệu lệnh khi đèn xanh. Mít thấy một bạn nhỏ tin rằng chỉ cần đèn xanh là được đi, dù người điều khiển đang ngừng. Mít làm gì?"
+  },
+  {
+    "key": "g4-l2-s5__ans-try-1",
+    "text": "Kêu bạn đi nhanh vì sợ bị kẹt"
+  },
+  {
+    "key": "g4-l2-s5__fb-try-1",
+    "text": "Mít không ép bạn đi; nhờ người lớn hướng dẫn"
+  },
+  {
+    "key": "g4-l2-s5__ans-try-2",
+    "text": "Đi theo bạn mà không hỏi"
+  },
+  {
+    "key": "g4-l2-s5__fb-try-2",
+    "text": "Mít ở với người lớn và không đi theo bạn khi chưa rõ"
+  },
+  {
+    "key": "g4-l2-s5__ans-safe",
+    "text": "Nhắc bạn ấy đến người lớn và chỉ đi khi người lớn và hiệu lệnh cho phép"
+  },
+  {
+    "key": "g4-l2-s5__fb-safe",
+    "text": "Giỏi! Mít nhắc bạn và ở cạnh người lớn, không đi khi chưa được phép"
+  },
+  {
+    "key": "g4-l3",
+    "text": "Nguy cơ: bạn nói tai nạn chỉ làm mọi người đến muộn. Bạn nói tai nạn giao thông “chỉ làm mọi người đến muộn”. Mít nên nhớ điều gì?"
+  },
+  {
+    "key": "g4-l3__ans-try-1",
+    "text": "Tai nạn không ảnh hưởng ai nếu xe nhỏ"
+  },
+  {
+    "key": "g4-l3__fb-try-1",
+    "text": "Mọi người đều cần được bảo vệ; không nên xem nhẹ nguy cơ"
+  },
+  {
+    "key": "g4-l3__ans-try-2",
+    "text": "Kể lại hình ảnh đáng sợ để làm bạn sợ"
+  },
+  {
+    "key": "g4-l3__fb-try-2",
+    "text": "Mình không dùng hình ảnh gây sợ; hãy nói cách giữ an toàn"
+  },
+  {
+    "key": "g4-l3__ans-safe",
+    "text": "Tai nạn có thể làm người bị thương và ảnh hưởng nhiều người; tuân thủ an toàn giúp phòng tránh"
+  },
+  {
+    "key": "g4-l3__fb-safe",
+    "text": "Đúng rồi. Ta nói về hậu quả bằng sự tôn trọng và tập trung vào cách phòng tránh"
+  },
+  {
+    "key": "g4-l3-s2",
+    "text": "Nguy cơ: tai nạn khiến người đi bộ bị thương và gia đình lo lắng. Bạn học nói tai nạn giao thông \"chỉ làm mọi người đến muộn\". Mít nhớ điều gì?"
+  },
+  {
+    "key": "g4-l3-s2__ans-safe",
+    "text": "Tai nạn có thể gây thương tích và ảnh hưởng gia đình, nên tuân thủ an toàn để phòng tránh"
+  },
+  {
+    "key": "g4-l3-s2__fb-safe",
+    "text": "Đúng rồi. Ta nói về hậu quả bằng sự tôn trọng và tập trung vào cách phòng tránh"
+  },
+  {
+    "key": "g4-l3-s2__ans-try-1",
+    "text": "Tai nạn không ảnh hưởng gì nếu xe nhỏ"
+  },
+  {
+    "key": "g4-l3-s2__fb-try-1",
+    "text": "Mọi người đều cần được bảo vệ; không nên xem nhẹ nguy cơ"
+  },
+  {
+    "key": "g4-l3-s2__ans-try-2",
+    "text": "Kể lại hình ảnh đáng sợ để làm bạn sợ"
+  },
+  {
+    "key": "g4-l3-s2__fb-try-2",
+    "text": "Mình không dùng hình ảnh gây sợ; hãy nói cách giữ an toàn"
+  },
+  {
+    "key": "g4-l3-s3",
+    "text": "Nguy cơ: tai nạn làm giao thông xung quanh bị tắc nghẽn. Một tai nạn nhỏ đã khiến giao thông xung quanh bị tắc và người lớn vội vã. Mít suy nghĩ thế nào?"
+  },
+  {
+    "key": "g4-l3-s3__ans-try-1",
+    "text": "Tắc đường là chuyện bình thường, chẳng sao"
+  },
+  {
+    "key": "g4-l3-s3__fb-try-1",
+    "text": "Mít không coi thường; hãy nhớ tuân thủ để giảm tai nạn"
+  },
+  {
+    "key": "g4-l3-s3__ans-safe",
+    "text": "Tai nạn gây ảnh hưởng cả cộng đồng, nên tuân thủ quy tắc giúp phòng tránh từ trước"
+  },
+  {
+    "key": "g4-l3-s3__fb-safe",
+    "text": "Đúng! Mít hiểu tai nạn không chỉ ảnh hưởng cá nhân, mà cả mọi người xung quanh"
+  },
+  {
+    "key": "g4-l3-s3__ans-try-2",
+    "text": "Kể chuyện tai nạn cho bạn nghe để vui"
+  },
+  {
+    "key": "g4-l3-s3__fb-try-2",
+    "text": "Mít không kể để tạo sự sợ; hãy chỉ chú ý cách phòng tránh"
+  },
+  {
+    "key": "g4-l3-s4",
+    "text": "Nguy cơ: bạn nghĩ chỉ cần chú ý là không cần tuân thủ. Bạn nói: \"Chỉ cần nhìn kỹ là được, không cần nghe người điều khiển.\" Mít trả lời sao?"
+  },
+  {
+    "key": "g4-l3-s4__ans-try-1",
+    "text": "Đồng ý vì nhìn kỹ đã đủ rồi"
+  },
+  {
+    "key": "g4-l3-s4__fb-try-1",
+    "text": "Mít không đồng ý; phải cả làm theo người lớn hướng dẫn"
+  },
+  {
+    "key": "g4-l3-s4__ans-try-2",
+    "text": "Khiến bạn lo sợ để việc nghe lời"
+  },
+  {
+    "key": "g4-l3-s4__fb-try-2",
+    "text": "Mít không dùng lời sợ; hãy giải thích cách an toàn thật dễ hiểu"
+  },
+  {
+    "key": "g4-l3-s4__ans-safe",
+    "text": "Phải cả nhìn kỹ và làm theo người điều khiển, vì tai nạn vẫn có thể xảy ra nếu chỉ tự ý quyết định"
+  },
+  {
+    "key": "g4-l3-s4__fb-safe",
+    "text": "Chính xác! Mít nhắc bạn tuân thủ đầy đủ, không chỉ dựa vào bản thân"
+  },
+  {
+    "key": "g4-l3-s5",
+    "text": "Nguy cơ: người lớn bị tai nạn vì không giữ khoảng cách. Mít nghe người lớn trong gia đình kể về việc họ gần như bị tai nạn vì không giữ khoảng cách. Mít nên làm gì?"
+  },
+  {
+    "key": "g4-l3-s5__ans-safe",
+    "text": "Lắng nghe và nhớ tuân thủ các quy tắc an toàn, đặc biệt là giữ khoảng cách và chú ý người khác"
+  },
+  {
+    "key": "g4-l3-s5__fb-safe",
+    "text": "Tốt lắm! Mít học từ kinh nghiệm và giữ cả mình lẫn người khác an toàn"
+  },
+  {
+    "key": "g4-l3-s5__ans-try-1",
+    "text": "Thấy việc đó chỉ là trùng hợp, không quan tâm"
+  },
+  {
+    "key": "g4-l3-s5__fb-try-1",
+    "text": "Mít không coi thường; hãy nhớ tôn trọng quy tắc"
+  },
+  {
+    "key": "g4-l3-s5__ans-try-2",
+    "text": "Tự cho rằng mình sẽ không bao giờ gặp"
+  },
+  {
+    "key": "g4-l3-s5__fb-try-2",
+    "text": "Mít ghi nhớ và luôn cẩn thận, không tự cho là an toàn hoàn toàn"
+  },
+  {
+    "key": "g4-l4",
+    "text": "Nguy cơ: tầm nhìn bị che khuất ở lối qua đường. Xe tải đang che khuất góc nhìn ở lối qua đường. Mít đi cùng mẹ nên làm gì?"
+  },
+  {
+    "key": "g4-l4__ans-safe",
+    "text": "Dừng ở vị trí an toàn, báo mẹ và chờ mẹ chọn nơi quan sát rõ hơn"
+  },
+  {
+    "key": "g4-l4__fb-safe",
+    "text": "Tốt lắm! Không bước ra từ sau vật cản; người lớn giúp chọn cách an toàn"
+  },
+  {
+    "key": "g4-l4__ans-try-1",
+    "text": "Thò người ra khỏi xe tải để nhìn"
+  },
+  {
+    "key": "g4-l4__fb-try-1",
+    "text": "Mình không tiến sát xe; đứng cạnh mẹ ở nơi nhìn thấy được"
+  },
+  {
+    "key": "g4-l4__ans-try-2",
+    "text": "Chạy qua thật nhanh khi không nhìn rõ"
+  },
+  {
+    "key": "g4-l4__fb-try-2",
+    "text": "Khi tầm nhìn bị che, hãy dừng và hỏi người lớn"
+  },
+  {
+    "key": "g4-l4-s2",
+    "text": "Nguy cơ: xe tải đỗ che khuất góc nhìn. Xe tải đang đỗ che khuất tầm nhìn nơi lối qua đường. Mít đi cùng người lớn nên làm gì?"
+  },
+  {
+    "key": "g4-l4-s2__ans-try-1",
+    "text": "Thò người ra phía trước xe tải để nhìn"
+  },
+  {
+    "key": "g4-l4-s2__fb-try-1",
+    "text": "Mít không tiến ra sát xe; đứng cạnh người lớn ở nơi nhìn thấy được"
+  },
+  {
+    "key": "g4-l4-s2__ans-safe",
+    "text": "Dừng ở vị trí an toàn, báo người lớn và chờ mẹ chọn nơi có thể quan sát rõ hơn"
+  },
+  {
+    "key": "g4-l4-s2__fb-safe",
+    "text": "Tốt lắm! Mít không bước ra từ sau xe tải; người lớn giúp chọn nơi an toàn"
+  },
+  {
+    "key": "g4-l4-s2__ans-try-2",
+    "text": "Chạy qua nhanh khi không rõ xe có ở không"
+  },
+  {
+    "key": "g4-l4-s2__fb-try-2",
+    "text": "Khi tầm nhìn bị che, hãy dừng và hỏi người lớn"
+  },
+  {
+    "key": "g4-l4-s3",
+    "text": "Nguy cơ: cây xanh dài che khuất đường giao nhau. Mít và người lớn đến góc đường mà cây xanh che khuất tầm nhìn. Mít làm gì?"
+  },
+  {
+    "key": "g4-l4-s3__ans-try-1",
+    "text": "Đi ngay vì chỉ có xe cộ ít"
+  },
+  {
+    "key": "g4-l4-s3__fb-try-1",
+    "text": "Mít không đi khi tầm nhìn bị che; chờ người lớn xác nhận"
+  },
+  {
+    "key": "g4-l4-s3__ans-try-2",
+    "text": "Những cây để tạo khoảng trống"
+  },
+  {
+    "key": "g4-l4-s3__fb-try-2",
+    "text": "Mít không tự ý xử lý vật cản; nhờ người lớn giúp"
+  },
+  {
+    "key": "g4-l4-s3__ans-safe",
+    "text": "Dừng lại, nhờ người lớn chọn góc quan sát rõ hơn và đi cùng họ khi họ bảo an toàn"
+  },
+  {
+    "key": "g4-l4-s3__fb-safe",
+    "text": "Đúng rồi! Mít nhờ người lớn chỉ chỗ nhìn rõ trước khi đi"
+  },
+  {
+    "key": "g4-l4-s4",
+    "text": "Nguy cơ: tường nhà che khuất khi rẽ góc. Mít đi đến góc nơi tường nhà che mất tầm nhìn vào ngõ. Mít làm gì cùng người lớn?"
+  },
+  {
+    "key": "g4-l4-s4__ans-safe",
+    "text": "Dừng tại chỗ an toàn, nhờ người lớn quan sát từ góc tốt hơn và chỉ điểm đi tiếp"
+  },
+  {
+    "key": "g4-l4-s4__fb-safe",
+    "text": "Tốt! Mít không tự ý qua; nhờ người lớn tìm chỗ nhìn rõ"
+  },
+  {
+    "key": "g4-l4-s4__ans-try-1",
+    "text": "Đi chậm qua góc vì tin không có xe"
+  },
+  {
+    "key": "g4-l4-s4__fb-try-1",
+    "text": "Mít không tự đoán; đứng cạnh người lớn và chờ hướng dẫn"
+  },
+  {
+    "key": "g4-l4-s4__ans-try-2",
+    "text": "Tựa vào tường để nghe có xe không"
+  },
+  {
+    "key": "g4-l4-s4__fb-try-2",
+    "text": "Mít không dựa vào ngõ; nhờ người lớn chọn nơi rõ hơn"
+  },
+  {
+    "key": "g4-l4-s5",
+    "text": "Nguy cơ: xe máy đang đỗ che khuất đường ở gần trường. Mít đến một nơi có xe máy đỗ che khuất đường giao nhau gần trường. Mít làm gì?"
+  },
+  {
+    "key": "g4-l4-s5__ans-try-1",
+    "text": "Nhảy nhón từ sau xe đến khi hết ngõ"
+  },
+  {
+    "key": "g4-l4-s5__fb-try-1",
+    "text": "Mít không tự ra từ sau xe; đứng cạnh người lớn"
+  },
+  {
+    "key": "g4-l4-s5__ans-safe",
+    "text": "Dừng ở nơi an toàn, nhờ người lớn dẫn đến góc nhìn rõ hơn và đi cùng họ"
+  },
+  {
+    "key": "g4-l4-s5__fb-safe",
+    "text": "Đúng! Mít không tự đi ra từ khuất; nhờ người lớn giúp"
+  },
+  {
+    "key": "g4-l4-s5__ans-try-2",
+    "text": "Kêu bạn cùng đi qua nhanh"
+  },
+  {
+    "key": "g4-l4-s5__fb-try-2",
+    "text": "Mít không tập trung vào tốc độ; nhờ người lớn xử lý"
+  },
+  {
+    "key": "g4-l5",
+    "text": "Nguy cơ: sắp đi thuyền cùng gia đình. Mít sắp đi thuyền cùng gia đình. Trước khi thuyền rời bến, Mít làm gì?"
+  },
+  {
+    "key": "g4-l5__ans-try-1",
+    "text": "Bỏ áo phao vì Mít biết bơi"
+  },
+  {
+    "key": "g4-l5__fb-try-1",
+    "text": "Biết bơi không thay cho áo phao; Mít mặc áo và nghe người lớn"
+  },
+  {
+    "key": "g4-l5__ans-safe",
+    "text": "Mặc áo phao vừa người, ngồi yên và nghe người lớn/người vận hành"
+  },
+  {
+    "key": "g4-l5__fb-safe",
+    "text": "Đúng rồi! Mít mặc áo phao và làm theo hướng dẫn"
+  },
+  {
+    "key": "g4-l5__ans-try-2",
+    "text": "Đứng lên đổi chỗ khi thuyền chạy"
+  },
+  {
+    "key": "g4-l5__fb-try-2",
+    "text": "Mít ngồi đúng vị trí, không đùa nghịch trên thuyền"
+  },
+  {
+    "key": "g4-l5-s2",
+    "text": "Nguy cơ: áo phao chưa được cài đúng cách. Trước khi lên thuyền, Mít mặc áo phao nhưng chưa cài chin đúng cách. Mít làm gì?"
+  },
+  {
+    "key": "g4-l5-s2__ans-try-1",
+    "text": "Tự cài chin mà không cần người lớn"
+  },
+  {
+    "key": "g4-l5-s2__fb-try-1",
+    "text": "Mít không tự làm; nhờ người lớn kiểm tra và cài"
+  },
+  {
+    "key": "g4-l5-s2__ans-try-2",
+    "text": "Mặc áo phao và đi ngay vì sẵn sàng"
+  },
+  {
+    "key": "g4-l5-s2__fb-try-2",
+    "text": "Mít đợi người lớn kiểm tra chin trước khi lên thuyền"
+  },
+  {
+    "key": "g4-l5-s2__ans-safe",
+    "text": "Nhờ người lớn kiểm tra và cài chin áo phao cho chặt trước khi lên thuyền"
+  },
+  {
+    "key": "g4-l5-s2__fb-safe",
+    "text": "Đúng rồi! Mít nhờ người lớn giúp cài đúng cách để phòng tránh nguy hiểm"
+  },
+  {
+    "key": "g4-l5-s3",
+    "text": "Nguy cơ: không có người lớn giám sát khi lên thuyền. Mít muốn lên thuyền nhưng người lớn chưa ở bên cạnh. Mít làm gì?"
+  },
+  {
+    "key": "g4-l5-s3__ans-safe",
+    "text": "Chờ người lớn đến và làm theo hướng dẫn của họ trước khi lên thuyền"
+  },
+  {
+    "key": "g4-l5-s3__fb-safe",
+    "text": "Tốt lắm! Mít không tự lên khi chưa có người lớn; hãy đợi họ"
+  },
+  {
+    "key": "g4-l5-s3__ans-try-1",
+    "text": "Tự lên thuyền một mình vì không muốn chậm"
+  },
+  {
+    "key": "g4-l5-s3__fb-try-1",
+    "text": "Mít không đi một mình; hãy đợi người lớn đến"
+  },
+  {
+    "key": "g4-l5-s3__ans-try-2",
+    "text": "Ngồi trên bè ngoài bến một mình"
+  },
+  {
+    "key": "g4-l5-s3__fb-try-2",
+    "text": "Mít không tự tách khỏi người lớn; hãy ở bên họ"
+  },
+  {
+    "key": "g4-l5-s4",
+    "text": "Nguy cơ: thuyền đã rời bến, Mít đứng dậy đi lại. Khi thuyền đang chạy, Mít muốn đứng dậy tìm chỗ ngồi khác. Mít làm gì?"
+  },
+  {
+    "key": "g4-l5-s4__ans-try-1",
+    "text": "Đứng lên vì muốn nhìn cảnh đẹp hơn"
+  },
+  {
+    "key": "g4-l5-s4__fb-try-1",
+    "text": "Mít không đứng lên khi thuyền chạy; hãy ngồi yên"
+  },
+  {
+    "key": "g4-l5-s4__ans-safe",
+    "text": "Ở yên nơi ngồi, không đứng dậy khi thuyền đang di chuyển và nghe người vận hành"
+  },
+  {
+    "key": "g4-l5-s4__fb-safe",
+    "text": "Đúng rồi! Mít ngồi yên và làm theo hướng dẫn của người vận hành"
+  },
+  {
+    "key": "g4-l5-s4__ans-try-2",
+    "text": "Chạy quanh thuyền để thỏa thích"
+  },
+  {
+    "key": "g4-l5-s4__fb-try-2",
+    "text": "Mít không chạy trên thuyền; hãy ngồi đúng chỗ"
+  },
+  {
+    "key": "g4-l5-s5",
+    "text": "Nguy cơ: bạn muốn đứng dậy và chơi đùa trên thuyền. Bạn trên thuyền muốn đứng dậy và chơi đùa khi thuyền vẫn đang chạy. Mít làm gì?"
+  },
+  {
+    "key": "g4-l5-s5__ans-try-1",
+    "text": "Cùng đứng dậy vì thấy vui"
+  },
+  {
+    "key": "g4-l5-s5__fb-try-1",
+    "text": "Mít không làm theo; hãy nhắc bạn ngồi yên và nghe người lớn"
+  },
+  {
+    "key": "g4-l5-s5__ans-try-2",
+    "text": "Kêu bạn đứng lên cùng mình"
+  },
+  {
+    "key": "g4-l5-s5__fb-try-2",
+    "text": "Mít không mời; hãy nhớ an toàn và ngồi yên"
+  },
+  {
+    "key": "g4-l5-s5__ans-safe",
+    "text": "Nhắc bạn ngồi yên, ở cùng người lớn và làm theo hướng dẫn của người vận hành"
+  },
+  {
+    "key": "g4-l5-s5__fb-safe",
+    "text": "Giỏi! Mít nhắc bạn và giữ yên cho đến khi thuyền dừng"
+  },
+  {
+    "key": "g5-l1",
+    "text": "Nguy cơ: Rẽ đột ngột không quan sát. Trong sa hình ở sân trường có người lớn hướng dẫn, Mít cần rẽ. Mít làm gì trước?"
+  },
+  {
+    "key": "g5-l1__ans-try-1",
+    "text": "Rẽ ngay mà không quan sát"
+  },
+  {
+    "key": "g5-l1__fb-try-1",
+    "text": "Mít chỉ thực hiện bài tập khi đã quan sát và được hướng dẫn"
+  },
+  {
+    "key": "g5-l1__ans-try-2",
+    "text": "Rẽ đột ngột để theo bạn"
+  },
+  {
+    "key": "g5-l1__fb-try-2",
+    "text": "Không rẽ theo bạn; làm đúng quy trình người lớn hướng dẫn"
+  },
+  {
+    "key": "g5-l1__ans-safe",
+    "text": "Giảm tốc/dừng theo bài tập, quan sát, ra hiệu theo hướng dẫn rồi chỉ rẽ khi an toàn"
+  },
+  {
+    "key": "g5-l1__fb-safe",
+    "text": "Đúng rồi! Mít luyện kỹ năng theo hướng dẫn, không rẽ bất ngờ"
+  },
+  {
+    "key": "g5-l1-s2",
+    "text": "Nguy cơ: Rẽ khi có xe đang tới. Mít đang luyện xe đạp ở nơi người lớn cho phép. Đến đoạn đường có xe đang đi, Mít muốn rẽ trái. Mít làm gì trước khi rẽ?"
+  },
+  {
+    "key": "g5-l1-s2__ans-safe",
+    "text": "Dừng cạnh lề, quan sát xe đang tới, chờ xe xa và nhờ người lớn xác nhận an toàn rồi ra hiệu tay và rẽ"
+  },
+  {
+    "key": "g5-l1-s2__fb-safe",
+    "text": "Đúng rồi! Mít không rẽ giữa dòng xe; chờ khoảng trống an toàn và làm theo hướng dẫn người lớn"
+  },
+  {
+    "key": "g5-l1-s2__ans-try-1",
+    "text": "Rẽ ngay khi thấy có khoảng trống"
+  },
+  {
+    "key": "g5-l1-s2__fb-try-1",
+    "text": "Mít cần chờ xe xa đủ và nhờ người lớn xác nhận an toàn"
+  },
+  {
+    "key": "g5-l1-s2__ans-try-2",
+    "text": "Qua ngang hai bánh xe đối diện"
+  },
+  {
+    "key": "g5-l1-s2__fb-try-2",
+    "text": "Không qua ngang xe đang tới; đợi người lớn chỉ cách an toàn"
+  },
+  {
+    "key": "g5-l1-s3",
+    "text": "Nguy cơ: Chọn lối rẽ không rõ ràng. Trong bài tập, người lớn cho Mít chọn giữa hai lối: một lối có vạch kẻ đường rõ, một lối mờ và khó nhìn. Mít chọn lối nào an toàn hơn?"
+  },
+  {
+    "key": "g5-l1-s3__ans-try-1",
+    "text": "Đi vào lối có vạch mờ, khó nhận"
+  },
+  {
+    "key": "g5-l1-s3__fb-try-1",
+    "text": "Lối mờ dễ gây nhầm lẫn; chọn lối có vạch rõ ràng"
+  },
+  {
+    "key": "g5-l1-s3__ans-safe",
+    "text": "Chọn lối có vạch rõ ràng, quan sát kỹ và làm theo hướng dẫn của người lớn"
+  },
+  {
+    "key": "g5-l1-s3__fb-safe",
+    "text": "Hay lắm! Mít chọn lối rõ ràng, dễ nhìn và làm theo hướng dẫn người lớn"
+  },
+  {
+    "key": "g5-l1-s3__ans-try-2",
+    "text": "Theo bạn đi trước khi người lớn chỉ"
+  },
+  {
+    "key": "g5-l1-s3__fb-try-2",
+    "text": "Mít đi cùng người lớn và làm theo hướng dẫn, không đi trước"
+  },
+  {
+    "key": "g5-l1-s4",
+    "text": "Nguy cơ: Quên mất bước báo hiệu. Mít vừa học xong bài tập rẽ xe. Để làm đúng, Mít cần nhớ những bước nào theo thứ tự?"
+  },
+  {
+    "key": "g5-l1-s4__ans-try-1",
+    "text": "Chỉ nhớ bước cuối cùng là rẽ"
+  },
+  {
+    "key": "g5-l1-s4__fb-try-1",
+    "text": "Cần đủ bước: giảm tốc, quan sát, báo hiệu rồi mới rẽ"
+  },
+  {
+    "key": "g5-l1-s4__ans-try-2",
+    "text": "Rẽ theo bạn mà không báo hiệu"
+  },
+  {
+    "key": "g5-l1-s4__fb-try-2",
+    "text": "Mít cần ra hiệu và làm theo hướng dẫn, không rẽ theo bạn"
+  },
+  {
+    "key": "g5-l1-s4__ans-safe",
+    "text": "Giảm tốc — quan sát — ra hiệu tay — rẽ khi an toàn. Thực hiện đúng thứ tự và làm chậm rãi"
+  },
+  {
+    "key": "g5-l1-s4__fb-safe",
+    "text": "Giỏi lắm! Mít nhớ đủ bước và làm đúng thứ tự theo hướng dẫn người lớn"
+  },
+  {
+    "key": "g5-l1-s5",
+    "text": "Nguy cơ: Mất tập trung khi rẽ. Mít đang luyện rẽ và vừa bắt đầu nói chuyện với bạn bên cạnh. Mít nên làm gì?"
+  },
+  {
+    "key": "g5-l1-s5__ans-safe",
+    "text": "Dừng lại cùng người lớn, tập trung thực hiện bài tập trước — trò chuyện khi đã hoàn thành và được người lớn cho phép"
+  },
+  {
+    "key": "g5-l1-s5__fb-safe",
+    "text": "Tốt! Mít tập trung thực hiện trước, trò chuyện sau khi người lớn cho phép"
+  },
+  {
+    "key": "g5-l1-s5__ans-try-1",
+    "text": "Vừa rẽ vừa nói chuyện với bạn"
+  },
+  {
+    "key": "g5-l1-s5__fb-try-1",
+    "text": "Mít tập trung bài tập trước; trò chuyện sau khi done"
+  },
+  {
+    "key": "g5-l1-s5__ans-try-2",
+    "text": "Rẽ theo bạn mà không nhìn quanh"
+  },
+  {
+    "key": "g5-l1-s5__fb-try-2",
+    "text": "Không rẽ theo bạn; quan sát và làm theo hướng dẫn người lớn"
+  },
+  {
+    "key": "g5-l2",
+    "text": "Nguy cơ: Bước ra từ sau xe đỗ. Một xe đỗ che khuất lối sang đường. Mít làm gì cùng người lớn?"
+  },
+  {
+    "key": "g5-l2__ans-safe",
+    "text": "Dừng ở chỗ an toàn, không bước ra từ sau xe; nhờ người lớn chọn lối nhìn rõ"
+  },
+  {
+    "key": "g5-l2__fb-safe",
+    "text": "Chính xác! Mít tránh vùng khuất tầm nhìn và nhờ người lớn"
+  },
+  {
+    "key": "g5-l2__ans-try-1",
+    "text": "Đi ra trước đầu xe để nhìn"
+  },
+  {
+    "key": "g5-l2__fb-try-1",
+    "text": "Mít không tiến ra trước xe; đứng ở nơi an toàn cùng mẹ"
+  },
+  {
+    "key": "g5-l2__ans-try-2",
+    "text": "Chạy qua vì xe đang đỗ"
+  },
+  {
+    "key": "g5-l2__fb-try-2",
+    "text": "Xe đỗ vẫn có thể che khuất; hãy chờ người lớn"
+  },
+  {
+    "key": "g5-l2-s2",
+    "text": "Nguy cơ: Vượt qua sau xe tải đỗ. Xe tải đỗ che khuất góc đường. Mít muốn sang đường cùng người lớn. Mít làm gì?"
+  },
+  {
+    "key": "g5-l2-s2__ans-try-1",
+    "text": "Đứng ngay sau xe và nhảy ra"
+  },
+  {
+    "key": "g5-l2-s2__fb-try-1",
+    "text": "Không đứng sau xe đỗ; tìm chỗ an toàn và nhờ người lớn"
+  },
+  {
+    "key": "g5-l2-s2__ans-safe",
+    "text": "Dừng xa xe, không bước ra từ sau xe; nhờ người lớn chọn vị trí dừng an toàn để quan sát rõ hơn"
+  },
+  {
+    "key": "g5-l2-s2__fb-safe",
+    "text": "Chính xác! Mít đứng chờ ở chỗ an toàn và nhờ người lớn giúp"
+  },
+  {
+    "key": "g5-l2-s2__ans-try-2",
+    "text": "Qua từ cạnh sau xe khi thấy có chỗ"
+  },
+  {
+    "key": "g5-l2-s2__fb-try-2",
+    "text": "Không qua từ sau xe đỗ; đợi người lớn chọn cách an toàn"
+  },
+  {
+    "key": "g5-l2-s3",
+    "text": "Nguy cơ: Che khuất từ cây xanh. Ngõ nhỏ có cây xanh che khuất tầm nhìn khi sang đường. Mít bước đến đó với người lớn. Mít làm gì?"
+  },
+  {
+    "key": "g5-l2-s3__ans-try-1",
+    "text": "Đứng ngay góc khuất, che khuất"
+  },
+  {
+    "key": "g5-l2-s3__fb-try-1",
+    "text": "Không đứng ngay góc khuất; tìm chỗ nhìn rõ hai phía"
+  },
+  {
+    "key": "g5-l2-s3__ans-try-2",
+    "text": "Theo bạn đi trước khi người lớn nhắc"
+  },
+  {
+    "key": "g5-l2-s3__fb-try-2",
+    "text": "Mít đi cùng người lớn và làm theo hướng dẫn"
+  },
+  {
+    "key": "g5-l2-s3__ans-safe",
+    "text": "Đứng cạnh người lớn ở chỗ có thể nhìn rõ cả hai phía, chờ người lớn chỉ cách an toàn"
+  },
+  {
+    "key": "g5-l2-s3__fb-safe",
+    "text": "Hay lắm! Mít đứng cạnh người lớn và quan sát theo hướng dẫn"
+  },
+  {
+    "key": "g5-l2-s4",
+    "text": "Nguy cơ: Che khuất từ công trình/bẫy. Mít đi cùng người lớn qua phố nhỏ, có một công trình nhỏ che khuất lối qua đường. Mít làm gì?"
+  },
+  {
+    "key": "g5-l2-s4__ans-safe",
+    "text": "Dừng trước công trình, người lớn nhẹ nhàng chỉ lối an toàn và Mít làm theo hướng dẫn"
+  },
+  {
+    "key": "g5-l2-s4__fb-safe",
+    "text": "Tốt! Mít không vượt qua khuất tầm nhìn; nhờ người lớn giúp chọn lối"
+  },
+  {
+    "key": "g5-l2-s4__ans-try-1",
+    "text": "Vượt qua từ phía che khuất"
+  },
+  {
+    "key": "g5-l2-s4__fb-try-1",
+    "text": "Không đi khi tầm nhìn bị che; nhờ người lớn chọn lối khác"
+  },
+  {
+    "key": "g5-l2-s4__ans-try-2",
+    "text": "Đứng sau công trình để ngắm"
+  },
+  {
+    "key": "g5-l2-s4__fb-try-2",
+    "text": "Mít đứng trước công trình, vừa mắt và làm theo người lớn"
+  },
+  {
+    "key": "g5-l2-s5",
+    "text": "Nguy cơ: Xe đang lùi đỗ che khuất. Xe tải đang lùi ra khỏi bãi đỗ, che khuất góc nhìn của Mít. Mít ở cùng mẹ. Mít làm gì?"
+  },
+  {
+    "key": "g5-l2-s5__ans-try-1",
+    "text": "Theo xe lùi để xem kỹ hơn"
+  },
+  {
+    "key": "g5-l2-s5__fb-try-1",
+    "text": "Không theo xe lùi; giữ khoảng cách an toàn với người lớn"
+  },
+  {
+    "key": "g5-l2-s5__ans-safe",
+    "text": "Dừng lại chỗ an toàn, không tiến lại cạnh xe lùi; nhờ mẹ tránh khu vực đó và dẫn đi nơi khác"
+  },
+  {
+    "key": "g5-l2-s5__fb-safe",
+    "text": "Đúng rồi! Mít không đứng cạnh xe lùi; mẹ sẽ dẫn đi nơi an toàn"
+  },
+  {
+    "key": "g5-l2-s5__ans-try-2",
+    "text": "Đứng ngay sau xe khi nó đang lùi"
+  },
+  {
+    "key": "g5-l2-s5__fb-try-2",
+    "text": "Mít không đứng sau xe lùi; người lớn sẽ dẫn điplace khác"
+  },
+  {
+    "key": "g5-l3",
+    "text": "Nguy cơ: Tự tách khỏi người lớn ở sân bay. Ở sân bay, Mít muốn chạy đi xem máy bay một mình. Mít nên làm gì?"
+  },
+  {
+    "key": "g5-l3__ans-try-1",
+    "text": "Tự đi qua cửa hạn chế để xem gần hơn"
+  },
+  {
+    "key": "g5-l3__fb-try-1",
+    "text": "Mít chỉ đi nơi được phép cùng người lớn"
+  },
+  {
+    "key": "g5-l3__ans-safe",
+    "text": "Ở cạnh người lớn, đi theo hướng dẫn của nhân viên và ngồi cài dây an toàn khi được yêu cầu"
+  },
+  {
+    "key": "g5-l3__fb-safe",
+    "text": "Đúng rồi! Mít không tự tách khỏi người lớn và làm theo hướng dẫn"
+  },
+  {
+    "key": "g5-l3__ans-try-2",
+    "text": "Đứng lên đi lại khi máy bay đang cất/hạ cánh"
+  },
+  {
+    "key": "g5-l3__fb-try-2",
+    "text": "Mít ngồi đúng chỗ, cài dây và nghe hướng dẫn của tiếp viên"
+  },
+  {
+    "key": "g5-l3-s2",
+    "text": "Nguy cơ: Xem máy bay gần cửa cất hành. Mít đang ở sân bay cùng bố/mẹ. Mít muốn tự đi gần cửa cất hành để xem máy bay cất cánh. Mít làm gì?"
+  },
+  {
+    "key": "g5-l3-s2__ans-try-1",
+    "text": "Tự đi vào khu vực cất hành"
+  },
+  {
+    "key": "g5-l3-s2__fb-try-1",
+    "text": "Mít không tự đi vào khu vực hạn chế; hỏi người lớn trước"
+  },
+  {
+    "key": "g5-l3-s2__ans-try-2",
+    "text": "Ở lại cửa sau cùng mẹ"
+  },
+  {
+    "key": "g5-l3-s2__fb-try-2",
+    "text": "Mít hỏi người lớn trước khi đi gần cửa hơn"
+  },
+  {
+    "key": "g5-l3-s2__ans-safe",
+    "text": "Ở cạnh người lớn, hỏi xem có được đi gần hơn không và chỉ đi nơi được phép cùng người lớn"
+  },
+  {
+    "key": "g5-l3-s2__fb-safe",
+    "text": "Hay lắm! Mít ở cạnh người lớn và hỏi trước khi đi gần hơn"
+  },
+  {
+    "key": "g5-l3-s3",
+    "text": "Nguy cơ: Đứng dậy khi máy bay cất/hạ cánh. Máy bay đang cất cánh, Mít muốn đứng dậy đi lại trong máy bay. Mít làm gì?"
+  },
+  {
+    "key": "g5-l3-s3__ans-safe",
+    "text": "Ngồi yên đúng chỗ, cài dây an toàn và làm theo hướng dẫn của tiếp viên"
+  },
+  {
+    "key": "g5-l3-s3__fb-safe",
+    "text": "Đúng rồi! Mít ngồi cố định và làm theo hướng dẫn của tiếp viên"
+  },
+  {
+    "key": "g5-l3-s3__ans-try-1",
+    "text": "Đứng dậy đi lại trong lúc cất cánh"
+  },
+  {
+    "key": "g5-l3-s3__fb-try-1",
+    "text": "Mít ngồi yên và cài dây cho đến khi tiếp viên cho phép"
+  },
+  {
+    "key": "g5-l3-s3__ans-try-2",
+    "text": "Mít đứng lên để xem cửa kính"
+  },
+  {
+    "key": "g5-l3-s3__fb-try-2",
+    "text": "Mít ngồi đúng chỗ và nghe hướng dẫn của tiếp viên"
+  },
+  {
+    "key": "g5-l3-s4",
+    "text": "Nguy cơ: Rời chỗ khi có âm thanh bất thường. Mít nghe thấy một âm thanh gì đó trong máy bay. Mít lo ngại và muốn đi tìm bố/mẹ ngay. Mít làm gì?"
+  },
+  {
+    "key": "g5-l3-s4__ans-try-1",
+    "text": "Tự đi tìm người lớn khi máy bay đang di chuyển"
+  },
+  {
+    "key": "g5-l3-s4__fb-try-1",
+    "text": "Mít ở yên chỗ và nhờ nhân viên/người lớn gần nhất giúp"
+  },
+  {
+    "key": "g5-l3-s4__ans-safe",
+    "text": "Ở yên chỗ, nhấc tay gọi bố/mẹ hoặc tiếp viên gần nhất; làm theo hướng dẫn của nhân viên"
+  },
+  {
+    "key": "g5-l3-s4__fb-safe",
+    "text": "Tốt! Mít ở yên và báo người lớn/giúp đỡ đúng cách"
+  },
+  {
+    "key": "g5-l3-s4__ans-try-2",
+    "text": "Mít quay lại hàng ghế cạnh"
+  },
+  {
+    "key": "g5-l3-s4__fb-try-2",
+    "text": "Mít ở yên và nhấc tay gọi người lớn hoặc tiếp viên gần nhất"
+  },
+  {
+    "key": "g5-l3-s5",
+    "text": "Nguy cơ: Ra ngoài khi đáp xuống. Máy bay vừa hạ cánh, Mít muốn đi ra phía cửa sổ để xem đường băng. Mít làm gì?"
+  },
+  {
+    "key": "g5-l3-s5__ans-try-1",
+    "text": "Tự mở cửa và ra ngoài nhìn"
+  },
+  {
+    "key": "g5-l3-s5__fb-try-1",
+    "text": "Mít không mở cửa hay ra ngoài; làm theo hướng dẫn của tiếp viên"
+  },
+  {
+    "key": "g5-l3-s5__ans-try-2",
+    "text": "Mít đứng dậy ngay khi máy bay hạ cánh"
+  },
+  {
+    "key": "g5-l3-s5__fb-try-2",
+    "text": "Mít ngồi yên cho đến khi máy bay dừng và tiếp viên cho phép"
+  },
+  {
+    "key": "g5-l3-s5__ans-safe",
+    "text": "Ngồi yên, cài dây an toàn và xem theo hướng dẫn của tiếp viên; không đứng dậy hay ra ngoài khi chưa được cho phép"
+  },
+  {
+    "key": "g5-l3-s5__fb-safe",
+    "text": "Hay lắm! Mít ngồi yên và làm theo hướng dẫn của tiếp viên"
+  },
+  {
+    "key": "g5-l4",
+    "text": "Nguy cơ: Tiến gần hiện trường sự cố. Mít nhìn thấy một va chạm giao thông từ xa khi đang ở cùng cô giáo. Mít làm gì?"
+  },
+  {
+    "key": "g5-l4__ans-try-1",
+    "text": "Chạy ra giữa đường xem có ai bị thương"
+  },
+  {
+    "key": "g5-l4__fb-try-1",
+    "text": "Mít giữ khoảng cách và ở cạnh cô giáo"
+  },
+  {
+    "key": "g5-l4__ans-try-2",
+    "text": "Tự quay/chia sẻ hình ảnh người gặp nạn"
+  },
+  {
+    "key": "g5-l4__fb-try-2",
+    "text": "Không quay/chia sẻ; báo người lớn để tôn trọng và giúp đúng cách"
+  },
+  {
+    "key": "g5-l4__ans-safe",
+    "text": "Ở cùng cô tại nơi an toàn, báo cô và để người lớn gọi trợ giúp"
+  },
+  {
+    "key": "g5-l4__fb-safe",
+    "text": "Tốt lắm! Mít không chạy vào nơi nguy hiểm; người lớn xử lý tiếp"
+  },
+  {
+    "key": "g5-l4-s2",
+    "text": "Nguy cơ: Xem va chạm từ xa. Mít đang đi cùng cô giáo và thấy một va chạm xe từ xa. Mít làm gì?"
+  },
+  {
+    "key": "g5-l4-s2__ans-safe",
+    "text": "Ở cùng cô tại chỗ an toàn, báo cô và để người lớn gọi trợ giúp"
+  },
+  {
+    "key": "g5-l4-s2__fb-safe",
+    "text": "Tốt lắm! Mít không vào khu vực nguy hiểm; cô sẽ xử lý tiếp"
+  },
+  {
+    "key": "g5-l4-s2__ans-try-1",
+    "text": "Vào giữa đường để xem closer"
+  },
+  {
+    "key": "g5-l4-s2__fb-try-1",
+    "text": "Mít giữ khoảng cách an toàn và ở cùng cô giáo"
+  },
+  {
+    "key": "g5-l4-s2__ans-try-2",
+    "text": "Quay lại lớp mà không báo cô"
+  },
+  {
+    "key": "g5-l4-s2__fb-try-2",
+    "text": "Mít báo cô trước khi làm gì khác"
+  },
+  {
+    "key": "g5-l4-s3",
+    "text": "Nguy cơ: Tự vào hiện trường tai nạn. Mít thấy tai nạn giao thông gần cổng trường. Mít muốn chạy ra xem. Mít làm gì?"
+  },
+  {
+    "key": "g5-l4-s3__ans-try-1",
+    "text": "Vào ngay giữa hiện trường tai nạn"
+  },
+  {
+    "key": "g5-l4-s3__fb-try-1",
+    "text": "Mít không vào hiện trường; giữ khoảng cách và nhờ người lớn"
+  },
+  {
+    "key": "g5-l4-s3__ans-safe",
+    "text": "Ở lại chỗ an toàn, nhờ cô/trưởng phòng hướng dẫn và không tự vào hiện trường"
+  },
+  {
+    "key": "g5-l4-s3__fb-safe",
+    "text": "Đúng rồi! Mít không vào khu vực nguy hiểm; nhờ người lớn hỗ trợ"
+  },
+  {
+    "key": "g5-l4-s3__ans-try-2",
+    "text": "Tự gọi xe cứu hộ một mình"
+  },
+  {
+    "key": "g5-l4-s3__fb-try-2",
+    "text": "Mít ở lại và nhờ người lớn gọi hỗ trợ"
+  },
+  {
+    "key": "g5-l4-s4",
+    "text": "Nguy cơ: Quay/chụp hình sự cố. Mít xem tai nạn giao thông từ xa. Bạn yêu cầu Mít quay video và đăng lên mạng. Mít làm gì?"
+  },
+  {
+    "key": "g5-l4-s4__ans-try-1",
+    "text": "Quay video và đăng lên mạng ngay"
+  },
+  {
+    "key": "g5-l4-s4__fb-try-1",
+    "text": "Mít không quay/chia sẻ; báo người lớn để tôn trọng nạn nhân"
+  },
+  {
+    "key": "g5-l4-s4__ans-try-2",
+    "text": "Xem rồi quay lại lớp không nói gì"
+  },
+  {
+    "key": "g5-l4-s4__fb-try-2",
+    "text": "Mít báo người lớn trước khi rời khỏi hiện trường"
+  },
+  {
+    "key": "g5-l4-s4__ans-safe",
+    "text": "Không quay hay chia sẻ hình ảnh người gặp nạn; báo người lớn và tôn trọng người khác"
+  },
+  {
+    "key": "g5-l4-s4__fb-safe",
+    "text": "Hay lắm! Mít không quay hay chia sẻ; nhờ người lớn giúp đúng cách"
+  },
+  {
+    "key": "g5-l4-s5",
+    "text": "Nguy cơ: Cảnh báo sự cố đường sắt. Mít đang chờ xe buýt cùng người lớn, nghe thấy tiếng báo choking của đường sắt. Mít làm gì?"
+  },
+  {
+    "key": "g5-l4-s5__ans-safe",
+    "text": "Ở yên, lắng nghe hướng dẫn của người lớn và nhân viên; không tự ý qua đường ray"
+  },
+  {
+    "key": "g5-l4-s5__fb-safe",
+    "text": "Tốt! Mít lắng nghe và làm theo hướng dẫn của người lớn/nhân viên"
+  },
+  {
+    "key": "g5-l4-s5__ans-try-1",
+    "text": "Qua đường ray khi nghe tiếng báo"
+  },
+  {
+    "key": "g5-l4-s5__fb-try-1",
+    "text": "Mít chờ hướng dẫn của người lớn/nhân viên; không tự qua"
+  },
+  {
+    "key": "g5-l4-s5__ans-try-2",
+    "text": "Đứng cạnh đường ray để nghe"
+  },
+  {
+    "key": "g5-l4-s5__fb-try-2",
+    "text": "Mít tránh xa đường ray và làm theo hướng dẫn"
+  },
+  {
+    "key": "g5-l5",
+    "text": "Nguy cơ: Tự điều tiết giao thông. Lớp Mít làm áp phích ATGT. Thông điệp nào phù hợp để chia sẻ?"
+  },
+  {
+    "key": "g5-l5__ans-safe",
+    "text": "“Đi cùng người lớn, chờ đúng tín hiệu và qua đường ở nơi phù hợp.”"
+  },
+  {
+    "key": "g5-l5__fb-safe",
+    "text": "Hay lắm! Thông điệp ngắn, tích cực và làm theo được cùng người lớn"
+  },
+  {
+    "key": "g5-l5__ans-try-1",
+    "text": "“Em sẽ tự đứng giữa đường nhắc xe dừng.”"
+  },
+  {
+    "key": "g5-l5__fb-try-1",
+    "text": "Mít không điều tiết xe; hãy chia sẻ áp phích cùng giáo viên"
+  },
+  {
+    "key": "g5-l5__ans-try-2",
+    "text": "“Ai đi sai thì quay phim, đăng lên mạng.”"
+  },
+  {
+    "key": "g5-l5__fb-try-2",
+    "text": "Mình không quay hay làm xấu hổ người khác; hãy nhắc nhau tử tế"
+  },
+  {
+    "key": "g5-l5-s2",
+    "text": "Nguy cơ: Tự đứng giữa đường nhắc xe. Lớp Mít làm dự án ATGT. Một bạn muốn đứng giữa đường để nhắc mọi người dừng. Mít nói gì với bạn?"
+  },
+  {
+    "key": "g5-l5-s2__ans-try-1",
+    "text": "Đồng ý đứng giữa đường"
+  },
+  {
+    "key": "g5-l5-s2__fb-try-1",
+    "text": "Mít không đứng giữa đường; nhờ người lớn giúp"
+  },
+  {
+    "key": "g5-l5-s2__ans-safe",
+    "text": "Không tự đứng giữa đường; hãy chia sẻ thông điệp an toàn với giáo viên và người lớn"
+  },
+  {
+    "key": "g5-l5-s2__fb-safe",
+    "text": "Đúng rồi! Mít không tự điều tiết giao thông; chia sẻ với giáo viên để tìm cách an toàn"
+  },
+  {
+    "key": "g5-l5-s2__ans-try-2",
+    "text": "Tự ý ra hiệu đèn dùng tay"
+  },
+  {
+    "key": "g5-l5-s2__fb-try-2",
+    "text": "Không tự ra hiệu; làm theo giáo viên hoặc người lớn hỗ trợ"
+  },
+  {
+    "key": "g5-l5-s3",
+    "text": "Nguy cơ: Truyền thông không kiểm chứng. Mít muốn viết thông điệp cho lớp. Có một thông tin trên mạng chưa rõ nguồn gốc. Mít làm gì?"
+  },
+  {
+    "key": "g5-l5-s3__ans-try-1",
+    "text": "Dùng thông tin mạng chưa kiểm tra"
+  },
+  {
+    "key": "g5-l5-s3__fb-try-1",
+    "text": "Mít kiểm tra nguồn với giáo viên trước khi chia sẻ"
+  },
+  {
+    "key": "g5-l5-s3__ans-try-2",
+    "text": "Viết thông điệp theo cảm tính"
+  },
+  {
+    "key": "g5-l5-s3__fb-try-2",
+    "text": "Mít hỏi giáo viên để xác nhận thông tin trước"
+  },
+  {
+    "key": "g5-l5-s3__ans-safe",
+    "text": "Kiểm tra thông tin với giáo viên/người lớn, dùng nguồn chính thống trước khi chia sẻ"
+  },
+  {
+    "key": "g5-l5-s3__fb-safe",
+    "text": "Hay lắm! Mít kiểm tra thông tin với người lớn trước khi dùng"
+  },
+  {
+    "key": "g5-l5-s4",
+    "text": "Nguy cơ: Làm xấu hổ người khác. Mít thấy một bạn nào đó quên ghi nhớ luật an toàn. Mít muốn trưng dụng hình ảnh để răn đe. Mít làm gì?"
+  },
+  {
+    "key": "g5-l5-s4__ans-safe",
+    "text": "Không quay hay truyền hình ảnh người khác; nhắc nhẹ và tích cực cùng giáo viên"
+  },
+  {
+    "key": "g5-l5-s4__fb-safe",
+    "text": "Tốt! Mít nhắc nhở tử tế, không làm xấu hổ người khác"
+  },
+  {
+    "key": "g5-l5-s4__ans-try-1",
+    "text": "Quay ảnh bạn và đăng lên mạng"
+  },
+  {
+    "key": "g5-l5-s4__fb-try-1",
+    "text": "Mít không quay/chia sẻ hình ảnh; nhắc nhở tích cực"
+  },
+  {
+    "key": "g5-l5-s4__ans-try-2",
+    "text": "Công khai bạn trước lớp"
+  },
+  {
+    "key": "g5-l5-s4__fb-try-2",
+    "text": "Mít nhắc nhở tử tế và tìm giáo viên hỗ trợ"
+  },
+  {
+    "key": "g5-l5-s5",
+    "text": "Nguy cơ: Tổ chức chiến dịch không xin phép. Mít muốn tổ chức một chiến dịch ATGT nhỏ cho lớp. Mà chưa có sự cho phép của giáo viên. Mít làm gì?"
+  },
+  {
+    "key": "g5-l5-s5__ans-try-1",
+    "text": "Tổ chức ngay không cần hỏi ai"
+  },
+  {
+    "key": "g5-l5-s5__fb-try-1",
+    "text": "Mít hỏi giáo viên trước khi tổ chức bất cứ hoạt động gì"
+  },
+  {
+    "key": "g5-l5-s5__ans-safe",
+    "text": "Gặp giáo viên đề xuất ý tưởng, làm theo kế hoạch có sự cho phép và hướng dẫn của giáo viên"
+  },
+  {
+    "key": "g5-l5-s5__fb-safe",
+    "text": "Đúng rồi! Mít đề xuất với giáo viên và làm theo kế hoạch được cho phép"
+  },
+  {
+    "key": "g5-l5-s5__ans-try-2",
+    "text": "Tự ý làm theo ý thích của mình"
+  },
+  {
+    "key": "g5-l5-s5__fb-try-2",
+    "text": "Mít tìm giáo viên để được hướng dẫn và cho phép"
+  },
+  {
+    "key": "verdict-correct",
+    "text": "Đúng rồi!"
+  },
+  {
+    "key": "verdict-retry",
+    "text": "Bé chọn chưa đúng rồi. Hãy thử lại nhé"
+  },
+  {
+    "key": "complete",
+    "text": "Bé đã hoàn thành bài này. Hãy cùng người lớn trò chuyện nhé"
+  }
+]
