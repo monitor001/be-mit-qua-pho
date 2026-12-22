@@ -33,7 +33,7 @@ function copyAndRewrite(src, dest) {
 rmrf(www);
 fs.mkdirSync(www, { recursive: true });
 
-for (const rel of ['index.html', 'styles.css', 'favicon.svg', 'manifest.webmanifest', 'sw.js', 'icons', 'src']) {
+for (const rel of ['index.html', 'styles.css', 'favicon.svg', 'manifest.webmanifest', 'sw.js', 'icons', 'src', 'assets/illustrations']) {
   const srcPath = path.join(root, rel);
   if (fs.existsSync(srcPath)) copyAndRewrite(srcPath, path.join(www, rel));
 }

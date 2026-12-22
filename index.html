@@ -52,14 +52,8 @@
         </div>
         <p id="offlineCacheStatus" class="cover-safety" role="status" aria-live="polite"></p>
       </div>
-      <div class="welcome-illustration" aria-hidden="true">
-        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
-        <div class="house house-back"><i></i></div><div class="house house-front"><i></i></div>
-        <div class="bush bush-one"></div><div class="bush bush-two"></div>
-        <div class="path-ribbon"></div>
-        <div class="cat-figure mom-cat"><span class="cat-ear left"></span><span class="cat-ear right"></span><span class="cat-face">● ●</span><span class="cat-body"></span><span class="cat-leg left"></span><span class="cat-leg right"></span><span class="cat-arm reach-right"></span></div>
-        <div class="cat-figure kid-cat"><span class="cat-ear left"></span><span class="cat-ear right"></span><span class="cat-face">● ●</span><span class="cat-body"></span><span class="cat-leg left"></span><span class="cat-leg right"></span><span class="cat-arm reach-left"></span><span class="school-bag">★</span></div>
-        <div class="flower flower-a">✿</div><div class="flower flower-b">✿</div><div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">✦</div>
+      <div class="welcome-illustration">
+        <img class="cover-illustration-img" src="./assets/illustrations/cover.webp" width="960" height="720" alt="Mẹ Mít và Bé Mít nắm tay nhau đi bộ trên vỉa hè rợp bóng cây tới trường" />
       </div>
     </section>
 
@@ -114,7 +108,7 @@
       </div>
 
       <div class="scene-card">
-        <div class="scene-art-wrap"><canvas id="sceneArt" width="960" height="380" role="img" aria-label="Mèo Mít và mẹ cùng đi trên vỉa hè"></canvas><span class="scene-stamp" id="sceneStamp">CÙNG MÍT HỌC ATGT</span></div>
+        <div class="scene-art-wrap"><canvas id="sceneArt" width="960" height="540" role="img" aria-label="Mèo Mít và mẹ cùng đi trên vỉa hè"></canvas><span class="scene-stamp" id="sceneStamp">CÙNG MÍT HỌC ATGT</span></div>
         <div class="scene-question">
           <span class="question-mark" aria-hidden="true">?</span>
           <div class="scene-question-body"><p id="hazardLabel" class="hazard-label">NGUY CƠ</p><p id="scenePrompt">Mít đang đi cùng mẹ. Mình nên đi ở đâu?</p></div>
@@ -137,7 +131,9 @@
     </section>
 
     <section id="finishPanel" class="finish-panel" hidden aria-labelledby="finishTitle">
-      <div class="finish-art" aria-hidden="true"><span>🌟</span><span>🐱</span><span>🎒</span></div>
+      <div class="finish-art">
+        <img class="finish-illustration-img" src="./assets/illustrations/finish.webp" width="960" height="540" alt="Bé Mít và mẹ vui mừng hoàn thành bài học trước cổng trường" />
+      </div>
       <p class="eyebrow" id="finishEyebrow">MỘT CHẶNG ĐÃ XONG</p>
       <h1 id="finishTitle">Mít đã đến trường!</h1>
       <p class="finish-copy" id="finishCopy">Cảm ơn bé đã giúp Mít.</p>

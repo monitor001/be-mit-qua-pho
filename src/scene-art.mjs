@@ -4,6 +4,21 @@
 
 export const BACKDROPS = ['road', 'water', 'air', 'rail'];
 
+export const ILLUSTRATION_FILES = Object.freeze([
+  './assets/illustrations/cover.webp',
+  './assets/illustrations/finish.webp',
+  './assets/illustrations/sidewalk-school.webp',
+  './assets/illustrations/sidewalk-works.webp',
+  './assets/illustrations/sidewalk-motorbike.webp',
+  './assets/illustrations/sidewalk-distraction.webp',
+  './assets/illustrations/signal-red.webp',
+  './assets/illustrations/crosswalk-overpass.webp',
+  './assets/illustrations/road-no-crosswalk.webp',
+  './assets/illustrations/bus-boarding.webp',
+  './assets/illustrations/motorbike-helmet.webp',
+  './assets/illustrations/traffic-signs.webp',
+]);
+
 export const PROP_NAMES = [
   'signal',
   'crosswalk',
@@ -97,11 +112,64 @@ function variantFor(text) {
   return hash % 3;
 }
 
+// Chọn tranh minh họa sách thiếu nhi phù hợp nhất với từng tình huống.
+// Các bối cảnh đặc thù (mặt nước, sân bay, đường sắt) giữ null để dùng nền chuyên biệt
+// (không ghép nhầm tranh đường bộ).
+function pickSceneIllustration(backdrop, props, haystack, kind = '') {
+  if (backdrop !== 'road') return null;
+  const kindLower = String(kind).toLowerCase();
+
+  if (matches(haystack, ['cau di bo', 'cau vuot', 'nhieu lan'])) {
+    return './assets/illustrations/crosswalk-overpass.webp';
+  }
+  if (kindLower.startsWith('sign-') || matches(haystack, ['bien bao', 'bien bao hieu', 'bien hieu lenh', 'bien canh bao'])) {
+    return './assets/illustrations/traffic-signs.webp';
+  }
+  if (
+    kindLower === 'moto-helmet'
+    || matches(haystack, ['mu bao hiem', 'doi mu', 'quai mu', 'cai quai', 'len xe may', 'xuong xe may', 'dung xe may'])
+    || (kindLower === 'moto-seat' && !matches(haystack, ['xe dap']))
+  ) {
+    return './assets/illustrations/motorbike-helmet.webp';
+  }
+  if (
+    props.includes('bus')
+    || matches(haystack, ['xe buyt', 'xe bus', 'xe dua don', 'phuong tien cong cong'])
+  ) {
+    return './assets/illustrations/bus-boarding.webp';
+  }
+  if (
+    matches(haystack, ['cong truong', 'cong trinh', 'via he bi chan', 'bi chan', 'chuong ngai', 'vat can', 'xe do chan loi'])
+  ) {
+    return './assets/illustrations/sidewalk-works.webp';
+  }
+  if (matches(haystack, ['xe may chay', 'xe may do', 'le via he'])) {
+    return './assets/illustrations/sidewalk-motorbike.webp';
+  }
+  if (matches(haystack, ['cua hang', 'do choi', 'qua bong', 'bong lan', 'choi bong', 'tai nghe', 'nghe nhac', 'dien thoai'])) {
+    return './assets/illustrations/sidewalk-distraction.webp';
+  }
+  if (
+    props.includes('signal')
+    || matches(haystack, ['den tin hieu', 'den do', 'den xanh', 'den cho nguoi di bo', 'vach ke', 'nguoi dieu khien', 'hieu lenh'])
+  ) {
+    return './assets/illustrations/signal-red.webp';
+  }
+  if (
+    matches(haystack, ['khong co vach', 'che khuat', 'ngo nho', 'xe dap', 'bai do xe', 'goc khuat'])
+    || props.includes('bicycle')
+  ) {
+    return './assets/illustrations/road-no-crosswalk.webp';
+  }
+  return './assets/illustrations/sidewalk-school.webp';
+}
+
 export function pickSceneArt({ hazard = '', prompt = '', kind = '', id = '' } = {}) {
   const haystack = normalize(`${hazard} ${prompt} ${kind}`);
   const backdrop = BACKDROP_RULES.find((rule) => matches(haystack, rule.words))?.backdrop ?? 'road';
   const found = PROP_RULES.filter((rule) => matches(haystack, rule.words)).map((rule) => rule.prop);
   const removed = [...new Set(SUPPRESS_RULES.filter((rule) => matches(haystack, rule.words)).map((rule) => rule.remove))];
   const props = [...new Set([...found, ...propsFromKind(kind)])].filter((prop) => !removed.includes(prop));
-  return { backdrop, props, variant: variantFor(`${id} ${hazard} ${prompt}`) };
+  const image = pickSceneIllustration(backdrop, props, haystack, kind);
+  return { backdrop, props, variant: variantFor(`${id} ${hazard} ${prompt}`), image };
 }

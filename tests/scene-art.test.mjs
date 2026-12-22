@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pickSceneArt, BACKDROPS, PROP_NAMES } from '../src/scene-art.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { pickSceneArt, BACKDROPS, PROP_NAMES, ILLUSTRATION_FILES } from '../src/scene-art.mjs';
 import { GRADES } from '../src/curriculum.mjs';
 
 test('backdrops follow the situation content', () => {
@@ -36,4 +38,26 @@ test('every one of the 125 situations gets valid art, and most get a matching pr
   // 111/125 tình huống có đạo cụ khớp nội dung; số còn lại là tình huống trừu tượng
   // (bạn gọi từ xa, thái độ, tuyên truyền) vẽ nền đường bộ chung + người lớn đồng hành.
   assert.equal(withProps >= 110, true, `ít nhất 110/125 tình huống có đạo cụ phù hợp, có ${withProps}`);
+});
+
+test('all bundled illustration files exist and road situations map to valid illustrations', () => {
+  for (const rel of ILLUSTRATION_FILES) {
+    const abs = path.resolve(process.cwd(), rel.replace(/^\.\//, ''));
+    assert.ok(fs.existsSync(abs), `thiếu file minh họa: ${rel}`);
+  }
+  let illustrated = 0;
+  for (const grade of GRADES) {
+    for (const lesson of grade.lessons) {
+      for (const situation of lesson.situations) {
+        const art = pickSceneArt(situation);
+        if (art.backdrop === 'road') {
+          assert.ok(ILLUSTRATION_FILES.includes(art.image), `${situation.id}: thiếu tranh minh họa đường bộ hợp lệ`);
+          illustrated += 1;
+        } else {
+          assert.equal(art.image, null, `${situation.id}: bối cảnh ${art.backdrop} không ghép nhầm tranh đường bộ`);
+        }
+      }
+    }
+  }
+  assert.ok(illustrated >= 110, `ít nhất 110 tình huống đường bộ có tranh minh họa, có ${illustrated}`);
 });

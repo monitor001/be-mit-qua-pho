@@ -5,7 +5,7 @@ import {
 } from './game.mjs';
 import { createAudioController } from './audio.mjs';
 import { createSpeechController } from './speech.mjs';
-import { pickSceneArt } from './scene-art.mjs';
+import { pickSceneArt, ILLUSTRATION_FILES } from './scene-art.mjs';
 import { AUDIO_CLIPS } from './audio-clips.mjs';
 import {
   GRADES,
@@ -26,7 +26,38 @@ const gradeGrid = $('#gradeGrid');
 const lessonGrid = $('#lessonGrid');
 const choiceGrid = $('#choiceGrid');
 const PROGRESS_STORAGE_KEY = 'be-mit-qua-pho-progress-v1';
-const CACHE_NAME = 'be-mit-v2';
+const CACHE_NAME = 'be-mit-v4';
+const illustrationCache = new Map();
+
+function loadIllustration(src, onLoad) {
+  if (!src || typeof Image === 'undefined') return null;
+  let entry = illustrationCache.get(src);
+  if (!entry) {
+    const img = new Image();
+    img.decoding = 'async';
+    entry = { img, status: 'loading', listeners: [] };
+    img.onload = () => {
+      entry.status = 'loaded';
+      const pending = entry.listeners.splice(0);
+      for (const fn of pending) fn();
+    };
+    img.onerror = () => {
+      entry.status = 'error';
+      entry.listeners.length = 0;
+    };
+    img.src = src;
+    illustrationCache.set(src, entry);
+  }
+  if (entry.status === 'loaded') return entry.img;
+  if (entry.status === 'loading' && typeof onLoad === 'function') {
+    entry.listeners.push(onLoad);
+  }
+  return null;
+}
+
+function preloadIllustrations() {
+  for (const src of ILLUSTRATION_FILES) loadIllustration(src);
+}
 
 function loadSavedCurriculum() {
   const base = createCurriculumState();
@@ -452,19 +483,68 @@ function renderConfirmAndFeedback() {
   if (artWrap) artWrap.dataset.mood = game?.verdict ?? '';
 }
 
+function drawMoodSticker(ctx, w, h, mood) {
+  if (mood !== 'correct' && mood !== 'wrong') return;
+  const isCorrect = mood === 'correct';
+  const text = isCorrect ? '⭐ Mít chọn đúng rồi!' : '🌼 Thử lại cùng mẹ nhé!';
+  ctx.save();
+  ctx.font = '800 20px "Nunito", "Trebuchet MS", sans-serif';
+  const metrics = ctx.measureText(text);
+  const padX = 20;
+  const boxW = Math.ceil(metrics.width + padX * 2);
+  const boxH = 44;
+  const x = w - boxW - 18;
+  const y = h - boxH - 18;
+  ctx.fillStyle = isCorrect ? 'rgba(229, 245, 233, 0.95)' : 'rgba(255, 241, 222, 0.95)';
+  ctx.strokeStyle = isCorrect ? '#5ea67c' : '#e08e5a';
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.roundRect(x, y, boxW, boxH, 22);
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = isCorrect ? '#2e6b4a' : '#8e4c24';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(text, x + boxW / 2, y + boxH / 2 + 1);
+  ctx.restore();
+}
+
+function drawCoverImage(ctx, img, w, h) {
+  const scale = Math.max(w / img.naturalWidth, h / img.naturalHeight);
+  const drawW = img.naturalWidth * scale;
+  const drawH = img.naturalHeight * scale;
+  const dx = (w - drawW) / 2;
+  const dy = (h - drawH) / 2;
+  ctx.drawImage(img, dx, dy, drawW, drawH);
+}
+
 function drawLessonScene(scene, { mood = null } = {}) {
   const canvas = $('#sceneArt');
   const ctx = canvas.getContext('2d');
   const w = canvas.width;
   const h = canvas.height;
-  const { backdrop, props, variant } = pickSceneArt(scene);
+  const { backdrop, props, variant, image } = pickSceneArt(scene);
   ctx.clearRect(0, 0, w, h);
-  const sky = ctx.createLinearGradient(0, 0, 0, h);
+
+  if (image) {
+    const loaded = loadIllustration(image, () => {
+      if (lastScene === scene) drawLessonScene(scene, { mood: game?.verdict ?? null });
+    });
+    if (loaded) {
+      drawCoverImage(ctx, loaded, w, h);
+      drawMoodSticker(ctx, w, h, mood);
+      return { backdrop, props, image };
+    }
+  }
+
+  ctx.save();
+  ctx.scale(w / 960, h / 380);
+  const sky = ctx.createLinearGradient(0, 0, 0, 380);
   sky.addColorStop(0, backdrop === 'air' ? '#cfe9f5' : '#b8e6ee');
   sky.addColorStop(0.55, '#e5f3d9');
   sky.addColorStop(1, '#ffe6be');
   ctx.fillStyle = sky;
-  ctx.fillRect(0, 0, w, h);
+  ctx.fillRect(0, 0, 960, 380);
   if (backdrop === 'air') drawAirport(ctx);
   else if (backdrop === 'water') drawWaterfront(ctx, props.includes('boat') || props.includes('crowd'));
   else if (backdrop === 'rail') drawRailway(ctx);
@@ -472,7 +552,9 @@ function drawLessonScene(scene, { mood = null } = {}) {
   drawProps(ctx, props, backdrop, variant);
   drawCompanions(ctx, props.includes('helmet'), props.includes('earphone'), props.includes('lifejacket'), mood);
   drawTopicBadge(ctx, scene.icon || activeGrade?.icon || '🚸');
-  return { backdrop, props };
+  ctx.restore();
+  drawMoodSticker(ctx, w, h, mood);
+  return { backdrop, props, image };
 }
 
 // Nền đường bộ (mặc định) và đạo cụ được vẽ theo nội dung từng tình huống.
@@ -702,8 +784,16 @@ function drawPerson(ctx, x, baseline, scale, coat, label, withHelmet = false, wi
 // Đăng ký service worker để mở lại được khi không có mạng (chỉ chạy qua http/https).
 function registerOfflineCache() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (reloaded) return;
+    reloaded = true;
+    window.location.reload();
+  });
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => { /* bỏ qua nếu trình duyệt chặn */ });
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+      .then((reg) => reg.update().catch(() => {}))
+      .catch(() => { /* bỏ qua nếu trình duyệt chặn */ });
   });
 }
 
@@ -802,4 +892,5 @@ window.addEventListener('resize', () => {
 
 renderSoundToggle();
 registerOfflineCache();
+preloadIllustrations();
 setScreen('cover');

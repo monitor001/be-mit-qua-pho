@@ -71,3 +71,14 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .reset-progress-button{width:100%}
 .exit-button{min-height:48px;padding:10px 12px;font-size:12px}
 }
+/* Storybook illustrations */
+.welcome-illustration{min-height:0;border-radius:28px;background:#fff4df;box-shadow:0 16px 38px rgba(129,103,62,.16),inset 0 0 0 6px #ffffffaa;padding:0;display:block}
+.cover-illustration-img{width:100%;height:auto;display:block;border-radius:28px;object-fit:cover;aspect-ratio:4/3}
+.scene-art-wrap canvas{aspect-ratio:16/9}
+.finish-art{animation:none;margin-bottom:18px;width:100%;max-width:440px}
+.finish-illustration-img{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 14px 30px rgba(129,103,62,.16);border:4px solid #fffdf8;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:760px){
+.welcome-illustration{min-height:0;border-radius:22px}
+.cover-illustration-img{border-radius:22px}
+.scene-art-wrap canvas{aspect-ratio:16/9}
+}
