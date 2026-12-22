@@ -590,7 +590,7 @@ async function main() {
 
   // ── báo cáo ──────────────────────────────────────────────────────────────────
   const lines = [
-    '# Báo cáo QA PWA — Bé Mít Qua Phố',
+    '# Báo cáo QA PWA — Bé Gấu ATGT',
     '',
     `Ngày kiểm thử: ${new Date().toISOString().slice(0, 19).replace('T', ' ')}`,
     `URL: ${BASE}`,

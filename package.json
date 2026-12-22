@@ -1,7 +1,7 @@
 {
   "name": "be-mit-qua-pho",
   "version": "1.0.0",
-  "description": "Bé Mít Qua Phố — 25 bài ATGT tiểu học tương tác",
+  "description": "Bé Gấu ATGT — 25 bài ATGT tiểu học tương tác",
   "private": true,
   "scripts": {
     "test": "node --test tests/game.test.mjs tests/series.test.mjs tests/curriculum.test.mjs tests/audio.test.mjs tests/speech.test.mjs tests/scene-art.test.mjs",

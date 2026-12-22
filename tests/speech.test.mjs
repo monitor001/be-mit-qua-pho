@@ -35,7 +35,7 @@ test('reads a situation and an answer in Vietnamese with a child-friendly pace',
   const synth = fakeSynth([{ name: 'An', lang: 'vi-VN' }]);
   const speech = createSpeechController({ synth: () => synth });
   assert.equal(speech.isAvailable(), true);
-  assert.equal(speech.speak('Tình huống: Xe đang lùi. Mít nên làm gì?'), 'voice');
+  assert.equal(speech.speak('Tình huống: Xe đang lùi. Gấu nên làm gì?'), 'voice');
   assert.equal(speech.speak('Nắm tay mẹ và đợi xe dừng hẳn.'), 'voice');
   assert.equal(synth.spoken.length, 2);
   for (const utterance of synth.spoken) {

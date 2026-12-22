@@ -30,22 +30,22 @@
     <section id="coverPanel" class="welcome-panel" aria-labelledby="coverTitle">
       <div class="welcome-copy">
         <p class="eyebrow">KHÓA HỌC ATGT · LỚP 1–5</p>
-        <h1 id="coverTitle" tabindex="-1">Cùng Mít<br /><span>học cách<br />qua phố an toàn!</span></h1>
-        <p id="coverIntro" class="welcome-text">Chọn trong 25 bài học theo 5 lớp. Mỗi bài có 5 tình huống nguy hiểm để cùng Mít nhận ra rủi ro và chọn cách xử lý an toàn.</p>
+        <h1 id="coverTitle" tabindex="-1">Cùng Gấu<br /><span>học cách<br />qua phố an toàn!</span></h1>
+        <p id="coverIntro" class="welcome-text">Chọn trong 25 bài học theo 5 lớp. Mỗi bài có 5 tình huống nguy hiểm để cùng Gấu nhận ra rủi ro và chọn cách xử lý an toàn.</p>
         <ul class="cover-facts" aria-label="Tóm tắt khóa học">
           <li><strong>5</strong><span>lớp</span></li>
           <li><strong>25</strong><span>bài học</span></li>
           <li><strong>5</strong><span>tình huống mỗi bài</span></li>
         </ul>
         <div class="cover-howto">
-          <strong>Học cùng Mít</strong>
+          <strong>Học cùng Gấu</strong>
           <ol>
             <li>Chọn lớp và bài muốn học.</li>
             <li>Chạm đáp án để nghe (🔊), rồi bấm “Chọn đáp án”.</li>
             <li>Nghe đúng/sai và khuyến nghị; đúng thì bấm “Tình huống kế tiếp”.</li>
           </ol>
         </div>
-        <p class="cover-safety"><span aria-hidden="true">🤝</span> Học liệu bổ trợ — người lớn luôn đồng hành cùng Mít.</p>
+        <p class="cover-safety"><span aria-hidden="true">🤝</span> Học liệu bổ trợ — người lớn luôn đồng hành cùng Gấu.</p>
         <div class="cover-actions">
           <button id="startCourseButton" class="button button-primary" type="button">Bắt đầu học <span aria-hidden="true">→</span></button>
           <button id="offlineCacheButton" class="button button-quiet" type="button">Tải âm thanh để học offline</button>
@@ -53,7 +53,7 @@
         <p id="offlineCacheStatus" class="cover-safety" role="status" aria-live="polite"></p>
       </div>
       <div class="welcome-illustration">
-        <img class="cover-illustration-img" src="./assets/illustrations/cover.webp" width="960" height="720" alt="Mẹ Mít và Bé Mít nắm tay nhau đi bộ trên vỉa hè rợp bóng cây tới trường" />
+        <img class="cover-illustration-img" src="./assets/illustrations/cover.webp" width="960" height="720" alt="Mẹ Gấu và Bé Gấu nắm tay nhau đi bộ trên vỉa hè rợp bóng cây tới trường" />
       </div>
     </section>
 
@@ -97,7 +97,7 @@
 
     <section id="gamePanel" class="game-panel" hidden aria-labelledby="sceneTitle">
       <div class="journey-bar">
-        <div class="journey-label"><span class="journey-dot"></span><span id="activityLabel">HÀNH TRÌNH CỦA MÍT</span></div>
+        <div class="journey-label"><span class="journey-dot"></span><span id="activityLabel">HÀNH TRÌNH CỦA GẤU</span></div>
         <div class="journey-progress"><span id="sceneProgress">1 / 3</span><span class="stars" id="stars">☆ ☆ ☆</span><button id="exitActivityButton" class="exit-button" type="button">Về chặng</button></div>
       </div>
       <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
@@ -108,14 +108,14 @@
       </div>
 
       <div class="scene-card">
-        <div class="scene-art-wrap"><canvas id="sceneArt" width="960" height="540" role="img" aria-label="Mèo Mít và mẹ cùng đi trên vỉa hè"></canvas><span class="scene-stamp" id="sceneStamp">CÙNG MÍT HỌC ATGT</span></div>
+        <div class="scene-art-wrap"><canvas id="sceneArt" width="960" height="540" role="img" aria-label="Bé Gấu và mẹ cùng đi trên vỉa hè"></canvas><span class="scene-stamp" id="sceneStamp">CÙNG GẤU HỌC ATGT</span></div>
         <div class="scene-question">
           <span class="question-mark" aria-hidden="true">?</span>
-          <div class="scene-question-body"><p id="hazardLabel" class="hazard-label">NGUY CƠ</p><p id="scenePrompt">Mít đang đi cùng mẹ. Mình nên đi ở đâu?</p></div>
+          <div class="scene-question-body"><p id="hazardLabel" class="hazard-label">NGUY CƠ</p><p id="scenePrompt">Gấu đang đi cùng mẹ. Mình nên đi ở đâu?</p></div>
           <button id="speakSceneButton" class="speak-button" type="button" aria-label="Nghe lại tình huống"><span class="speak-icon" aria-hidden="true">🔊</span><span class="speak-label">Nghe lại tình huống</span></button>
         </div>
         <p id="lessonObjective" class="lesson-objective"></p>
-        <div class="choice-grid" id="choiceGrid" aria-label="Chọn cách giúp Mít"></div>
+        <div class="choice-grid" id="choiceGrid" aria-label="Chọn cách giúp Gấu"></div>
         <p id="verdict" class="verdict" role="status" aria-live="polite" hidden></p>
         <div id="feedback" class="feedback" role="status" aria-live="polite">Chạm một đáp án để nghe nội dung.</div>
         <div class="scene-actions" id="sceneActions">
@@ -127,16 +127,16 @@
           </button>
         </div>
       </div>
-      <p class="gentle-reminder"><span aria-hidden="true">🌼</span> Mít luôn đi cùng người lớn. Đây là trò chơi — ngoài đời, hãy nghe người lớn hướng dẫn.</p>
+      <p class="gentle-reminder"><span aria-hidden="true">🌼</span> Gấu luôn đi cùng người lớn. Đây là trò chơi — ngoài đời, hãy nghe người lớn hướng dẫn.</p>
     </section>
 
     <section id="finishPanel" class="finish-panel" hidden aria-labelledby="finishTitle">
       <div class="finish-art">
-        <img class="finish-illustration-img" src="./assets/illustrations/finish.webp" width="960" height="540" alt="Bé Mít và mẹ vui mừng hoàn thành bài học trước cổng trường" />
+        <img class="finish-illustration-img" src="./assets/illustrations/finish.webp" width="960" height="540" alt="Bé Gấu và mẹ vui mừng hoàn thành bài học trước cổng trường" />
       </div>
       <p class="eyebrow" id="finishEyebrow">MỘT CHẶNG ĐÃ XONG</p>
-      <h1 id="finishTitle">Mít đã đến trường!</h1>
-      <p class="finish-copy" id="finishCopy">Cảm ơn bé đã giúp Mít.</p>
+      <h1 id="finishTitle">Gấu đã đến trường!</h1>
+      <p class="finish-copy" id="finishCopy">Cảm ơn bé đã giúp Gấu.</p>
       <div class="finish-stars" id="finishStars" aria-label="Năm ngôi sao">★ ★ ★ ★ ★</div>
       <aside class="class-reflection"><span aria-hidden="true">💬</span><div><strong>Cùng trò chuyện</strong><p id="classPrompt"></p></div></aside>
       <div class="finish-actions">

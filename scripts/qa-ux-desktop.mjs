@@ -1,4 +1,4 @@
-// Kiểm thử UX trên màn hình lớn (1280x900 và 1440x1100) — Bé Mít Qua Phố
+// Kiểm thử UX trên màn hình lớn (1280x900 và 1440x1100) — Bé Gấu ATGT
 // Kiểm tra 9 mục: âm thanh, luồng chọn, thứ tự clip, chuyển cảnh, tắt âm thanh, errors
 import { chromium } from 'playwright';
 import { writeFileSync } from 'fs';
@@ -367,7 +367,7 @@ async function main() {
   // Viết báo cáo
   const reportPath = 'C:/Users/hoang/AppData/Local/hermes/cache/scratch/qa-ux-desktop.md';
   const lines = [];
-  lines.push('# Báo cáo kiểm thử UX — Bé Mít Qua Phố');
+  lines.push('# Báo cáo kiểm thử UX — Bé Gấu ATGT');
   lines.push('');
   lines.push(`- **Ngày kiểm thử:** ${new Date().toISOString()}`);
   lines.push(`- **Màn hình kiểm thử:** 1280×900 và 1440×1100`);

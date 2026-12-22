@@ -1,4 +1,4 @@
-// QA UX Mobile — Bé Mít Qua Phố
+// QA UX Mobile — Bé Gấu ATGT
 // 4 thiết bị: iPhone SE 375x667, iPhone 14 Pro 393x852, iPad 820x1180, Android nhỏ 360x740
 import { chromium } from 'playwright';
 

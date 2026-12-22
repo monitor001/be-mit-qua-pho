@@ -24,7 +24,7 @@ for (const [key, lesson] of Object.entries(GRADE_3_SITUATIONS)) {
     if (!s.safeText.includes("người lớn") && !s.safeText.includes("mẹ") && !s.safeText.includes("người")) {
       warnings.push(key + " s" + (i+2) + ": safeText may lack người lớn mention");
     }
-    if (!s.prompt.includes("Mít")) warnings.push(key + " s" + (i+2) + ": prompt missing Mít");
+    if (!s.prompt.includes("Gấu")) warnings.push(key + " s" + (i+2) + ": prompt missing Gấu");
     if (s.unsafeChoices[0].text.length > 80 || s.unsafeChoices[1].text.length > 80) {
       warnings.push(key + " s" + (i+2) + ": unsafe choice too long");
     }

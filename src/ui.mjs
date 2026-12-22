@@ -486,7 +486,7 @@ function renderConfirmAndFeedback() {
 function drawMoodSticker(ctx, w, h, mood) {
   if (mood !== 'correct' && mood !== 'wrong') return;
   const isCorrect = mood === 'correct';
-  const text = isCorrect ? '⭐ Mít chọn đúng rồi!' : '🌼 Thử lại cùng mẹ nhé!';
+  const text = isCorrect ? '⭐ Gấu chọn đúng rồi!' : '🌼 Thử lại cùng mẹ nhé!';
   ctx.save();
   ctx.font = '800 20px "Nunito", "Trebuchet MS", sans-serif';
   const metrics = ctx.measureText(text);
@@ -657,7 +657,7 @@ function drawMotorbike(ctx, x, y) {
   ctx.fillStyle = '#f2c14e'; ctx.beginPath(); ctx.roundRect(x + 30, y - 66, 34, 20, 8); ctx.fill();
 }
 
-// Công trình/chướng ngại vẽ trên VỈA HÈ (chỗ Mít đang đi), không phải dưới lòng đường.
+// Công trình/chướng ngại vẽ trên VỈA HÈ (chỗ Gấu đang đi), không phải dưới lòng đường.
 function drawCones(ctx, dx = 0) {
   for (const [baseX, y] of [[242, 330], [286, 342], [330, 330]]) {
     const x = baseX + dx;
@@ -722,7 +722,7 @@ function drawCompanions(ctx, withHelmet = false, withEarphone = false, withVest 
   ctx.strokeStyle = '#a26b50'; ctx.lineWidth = 5; ctx.lineCap = 'round';
   ctx.beginPath(); ctx.moveTo(352, 258); ctx.lineTo(391, 258); ctx.stroke();
   drawPerson(ctx, 346, 335, 1, '#ed9971', 'MẸ');
-  drawPerson(ctx, 407, 342, 0.76, '#80c7ad', 'MÍT', withHelmet, withEarphone, withVest, mood);
+  drawPerson(ctx, 407, 342, 0.76, '#80c7ad', 'GẤU', withHelmet, withEarphone, withVest, mood);
 }
 
 function drawTopicBadge(ctx, icon) {
@@ -741,7 +741,7 @@ function drawPerson(ctx, x, baseline, scale, coat, label, withHelmet = false, wi
   ctx.fillStyle = '#c88c68'; ctx.beginPath(); ctx.moveTo(-23, -116); ctx.lineTo(-18, -142); ctx.lineTo(-2, -124); ctx.closePath(); ctx.fill(); ctx.beginPath(); ctx.moveTo(4, -124); ctx.lineTo(22, -143); ctx.lineTo(26, -114); ctx.closePath(); ctx.fill();
   ctx.fillStyle = '#514237';
   if (mood === 'wrong') {
-    // Mít buồn: mắt cụp, nước mắt, miệng cong xuống.
+    // Gấu buồn: mắt cụp, nước mắt, miệng cong xuống.
     ctx.strokeStyle = '#514237'; ctx.lineWidth = 2.5; ctx.lineCap = 'round';
     ctx.beginPath(); ctx.arc(-9, -102, 5, Math.PI * 1.15, Math.PI * 1.85); ctx.stroke();
     ctx.beginPath(); ctx.arc(9, -102, 5, Math.PI * 1.15, Math.PI * 1.85); ctx.stroke();

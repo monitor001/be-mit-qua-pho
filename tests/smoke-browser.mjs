@@ -15,7 +15,7 @@ page.on('request', (request) => {
 try {
   await page.goto(baseUrl, { waitUntil: 'networkidle' });
   assert.equal(await page.locator('#coverPanel').isVisible(), true, 'course cover should introduce the learning path');
-  assert.match(await page.locator('#coverTitle').innerText(), /Mít/i);
+  assert.match(await page.locator('#coverTitle').innerText(), /Gấu/i);
   assert.match(await page.locator('#coverIntro').innerText(), /5 tình huống/i);
   assert.equal(await page.locator('#gradePanel').isVisible(), false);
   assert.equal(await page.locator('#soundToggle').getAttribute('aria-pressed'), 'true');

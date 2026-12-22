@@ -1,4 +1,4 @@
-// Kiểm thử khả năng truy cập (a11y) Bé Mít Qua Phố
+// Kiểm thử khả năng truy cập (a11y) Bé Gấu ATGT
 // Playwright + Edge headless, bàn phím + trình đọc màn hình
 import { chromium } from 'playwright';
 import { writeFileSync } from 'node:fs';
@@ -566,7 +566,7 @@ function mdTable(headers, rows) {
 }
 
 let md = `# Báo cáo kiểm thử khả năng truy cập (A11y)\n`;
-md += `**Ứng dụng:** Bé Mít Qua Phố — http://127.0.0.1:5176/\n`;
+md += `**Ứng dụng:** Bé Gấu ATGT — http://127.0.0.1:5176/\n`;
 md += `**Trình duyệt:** Playwright + Edge (msedge, headless)\n`;
 md += `**Thời gian:** ${new Date().toISOString()}\n`;
 md += `\n## 1. Tab Navigation — thứ tự focus & outline\n\n`;

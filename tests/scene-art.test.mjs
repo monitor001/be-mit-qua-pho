@@ -7,7 +7,7 @@ import { GRADES } from '../src/curriculum.mjs';
 
 test('backdrops follow the situation content', () => {
   assert.equal(pickSceneArt({ hazard: 'đèn tín hiệu chưa cho phép' }).backdrop, 'road');
-  assert.equal(pickSceneArt({ hazard: 'thuyền chở khách', prompt: 'Mít lên thuyền' }).backdrop, 'water');
+  assert.equal(pickSceneArt({ hazard: 'thuyền chở khách', prompt: 'Gấu lên thuyền' }).backdrop, 'water');
   assert.equal(pickSceneArt({ hazard: 'máy bay cất cánh', prompt: 'trong sân bay' }).backdrop, 'air');
   assert.equal(pickSceneArt({ hazard: 'tàu hỏa đang đến' }).backdrop, 'rail');
 });

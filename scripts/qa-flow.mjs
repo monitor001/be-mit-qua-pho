@@ -1,4 +1,4 @@
-// Kiểm thử vận hành luồng học — Bé Mít Qua Phố
+// Kiểm thử vận hành luồng học — Bé Gấu ATGT
 // Chạy: cd D:/AI Kiem Tien/ideas/be-mit-qua-pho && node scripts/qa-flow.mjs
 import { chromium } from 'playwright';
 import { GRADES } from '../src/curriculum.mjs';
@@ -244,7 +244,7 @@ try {
 
   if (!(await page.locator('#coverPanel').isVisible())) throw new Error('Cover panel không hiện');
   const coverTitle = await page.locator('#coverTitle').innerText();
-  if (!coverTitle.includes('Mít')) throw new Error(`Tiêu đề cover: "${coverTitle}"`);
+  if (!coverTitle.includes('Gấu')) throw new Error(`Tiêu đề cover: "${coverTitle}"`);
 
   R.c = {
     status: 'PASS',
@@ -390,7 +390,7 @@ const allPass = Object.values(R).every((r) => r.status === 'PASS');
 const status = allPass ? 'OK' : 'FAIL';
 
 const report = [
-  '# Báo cáo kiểm thử vận hành luồng học — Bé Mít Qua Phố',
+  '# Báo cáo kiểm thử vận hành luồng học — Bé Gấu ATGT',
   '',
   `**Thời gian:** ${new Date().toISOString()}`,
   `**Môi trường:** Playwright + MS Edge (headless), ${deskVp.width}x${deskVp.height}`,

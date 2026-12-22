@@ -1,4 +1,4 @@
-// Chụp ba trạng thái: bình thường, chọn sai (Mít buồn), chọn đúng (Mít vui).
+// Chụp ba trạng thái: bình thường, chọn sai (Gấu buồn), chọn đúng (Gấu vui).
 import { chromium } from 'playwright';
 
 const baseUrl = process.env.BASE_URL ?? 'http://127.0.0.1:5176/';

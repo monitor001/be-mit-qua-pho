@@ -48,8 +48,8 @@ for (const key of expectedKeys) {
       if (!s.prompt || s.prompt.trim().length < 20) {
         issues.push(key + " additional[" + i + "]: prompt too short or empty");
       }
-      if (!s.prompt.includes("Mít")) {
-        warnings.push(key + " additional[" + i + "]: prompt does not mention Mít");
+      if (!s.prompt.includes("Gấu")) {
+        warnings.push(key + " additional[" + i + "]: prompt does not mention Gấu");
       }
       if (!s.prompt.includes("?") && !s.prompt.includes("gì") && !s.prompt.includes("nên") && !s.prompt.includes("làm")) {
         warnings.push(key + " additional[" + i + "]: prompt may not be a question");
