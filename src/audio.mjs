@@ -36,7 +36,14 @@ function defaultContextFactory() {
   return new Ctor();
 }
 
-function scheduleTone(ctx, tone, startTime) {
+export function getCueDurationMs(kind) {
+  const sequence = TONE_SEQUENCES[kind];
+  if (!sequence?.length) return 0;
+  const maxSec = Math.max(...sequence.map((tone) => (tone.delay ?? 0) + tone.dur));
+  return Math.ceil(maxSec * 1000) + 30;
+}
+
+function scheduleTone(ctx, tone, startTime, activeNodes) {
   const osc = ctx.createOscillator();
   const gain = ctx.createGain();
   osc.type = tone.type;
@@ -47,6 +54,13 @@ function scheduleTone(ctx, tone, startTime) {
   gain.gain.linearRampToValueAtTime(0.0001, end);
   osc.connect(gain);
   gain.connect(ctx.destination);
+  const entry = { osc, gain };
+  activeNodes.add(entry);
+  osc.onended = () => {
+    activeNodes.delete(entry);
+    try { osc.disconnect?.(); } catch { /* bỏ qua */ }
+    try { gain.disconnect?.(); } catch { /* bỏ qua */ }
+  };
   osc.start(start);
   osc.stop(end + 0.02);
 }
@@ -55,6 +69,16 @@ export function createAudioController({ createContext = defaultContextFactory } 
   let muted = false;
   let context = null;
   let unavailable = false;
+  const activeNodes = new Set();
+
+  function stop() {
+    for (const entry of activeNodes) {
+      try { entry.osc.stop?.(0); } catch { /* bỏ qua */ }
+      try { entry.osc.disconnect?.(); } catch { /* bỏ qua */ }
+      try { entry.gain.disconnect?.(); } catch { /* bỏ qua */ }
+    }
+    activeNodes.clear();
+  }
 
   function resolveContext() {
     if (unavailable) return null;
@@ -79,15 +103,24 @@ export function createAudioController({ createContext = defaultContextFactory } 
       try { ctx.resume(); } catch { /* trình duyệt chờ thao tác người dùng */ }
     }
     const startTime = typeof ctx.currentTime === 'number' ? ctx.currentTime : 0;
-    for (const tone of sequence) scheduleTone(ctx, tone, startTime);
+    for (const tone of sequence) scheduleTone(ctx, tone, startTime, activeNodes);
     return true;
   }
 
   return {
     play,
+    stop,
     isMuted: () => muted,
-    setMuted(value) { muted = Boolean(value); return muted; },
-    toggle() { muted = !muted; return muted; },
+    setMuted(value) {
+      muted = Boolean(value);
+      if (muted) stop();
+      return muted;
+    },
+    toggle() {
+      muted = !muted;
+      if (muted) stop();
+      return muted;
+    },
     getContext: () => context,
   };
 }

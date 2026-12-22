@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { AUDIO_KINDS, createAudioController } from '../src/audio.mjs';
+import { AUDIO_KINDS, createAudioController, getCueDurationMs } from '../src/audio.mjs';
 
 function fakeAudioContext() {
   const oscillators = [];
@@ -88,4 +88,20 @@ test('a browser without Web Audio degrades silently instead of breaking the less
   });
   assert.equal(throwing.play('situation'), false);
   assert.equal(throwing.play('situation'), false, 'does not retry after failure');
+});
+
+test('stop() and muting halt active oscillators and getCueDurationMs returns positive ms', () => {
+  const { ctx, oscillators } = fakeAudioContext();
+  const controller = createAudioController({ createContext: () => ctx });
+  assert.ok(getCueDurationMs('situation') > 200);
+  assert.ok(getCueDurationMs('complete') > 600);
+  assert.equal(controller.play('complete'), true);
+  assert.equal(oscillators.length, 5);
+  controller.stop();
+  for (const osc of oscillators) {
+    assert.equal(osc.stoppedAt, 0);
+  }
+  assert.equal(controller.play('situation'), true);
+  controller.setMuted(true);
+  assert.equal(oscillators[oscillators.length - 1].stoppedAt, 0);
 });

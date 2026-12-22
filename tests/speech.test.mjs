@@ -62,7 +62,7 @@ test('a browser with no speech synthesis degrades silently', () => {
   assert.equal(speech.speak('Tình huống'), false);
 });
 
-test('pre-recorded Piper clips win over synthesized speech, and respect the mute switch', () => {
+test('pre-recorded VieNeu-TTS clips win over synthesized speech, and respect the mute switch', () => {
   const played = [];
   const synth = fakeSynth([{ name: 'An', lang: 'vi-VN' }]);
   const speech = createSpeechController({
@@ -77,7 +77,7 @@ test('pre-recorded Piper clips win over synthesized speech, and respect the mute
   assert.equal(speech.speak('Không có clip', { clipKey: 'g9-l9-s9' }), 'voice');
 });
 
-test('prefers Piper clips, then Capacitor TextToSpeech on APK, then Web Speech API', () => {
+test('prefers VieNeu-TTS clips, then Capacitor TextToSpeech on APK, then Web Speech API', () => {
   const played = [];
   const capCalls = [];
   let capStopped = 0;
@@ -107,4 +107,74 @@ test('prefers Piper clips, then Capacitor TextToSpeech on APK, then Web Speech A
 
   speech.cancel();
   assert.ok(capStopped >= 2);
+});
+
+test('queued clips play sequentially, clean up listeners, and honor cancel/mute', () => {
+  const clipsPlayed = [];
+  const createdElements = [];
+  let isMuted = false;
+
+  function makeClip(src) {
+    const listeners = new Map();
+    let paused = false;
+    const el = {
+      src,
+      ended: false,
+      get paused() { return paused; },
+      pause() { paused = true; },
+      addEventListener(type, fn) {
+        if (!listeners.has(type)) listeners.set(type, new Set());
+        listeners.get(type).add(fn);
+      },
+      removeEventListener(type, fn) {
+        listeners.get(type)?.delete(fn);
+      },
+      emit(type) {
+        if (type === 'ended') el.ended = true;
+        for (const fn of [...(listeners.get(type) ?? [])]) fn();
+      },
+      listenerCount(type) {
+        return listeners.get(type)?.size ?? 0;
+      },
+    };
+    createdElements.push(el);
+    return el;
+  }
+
+  const speech = createSpeechController({
+    synth: () => null,
+    muted: () => isMuted,
+    clips: { a: 'a.mp3', b: 'b.mp3', c: 'c.mp3' },
+    playClip: (src) => {
+      clipsPlayed.push(src);
+      return makeClip(src);
+    },
+  });
+
+  // Queue a -> b -> c: only 'a' starts immediately
+  assert.equal(speech.speak('A', { clipKey: 'a' }), 'clip');
+  assert.equal(speech.speak('B', { clipKey: 'b', queue: true }), 'clip');
+  assert.equal(speech.speak('C', { clipKey: 'c', queue: true }), 'clip');
+  assert.deepEqual(clipsPlayed, ['a.mp3']);
+
+  // Finishing 'a' starts 'b' and detaches both 'ended' and 'error' from 'a'
+  createdElements[0].emit('ended');
+  assert.deepEqual(clipsPlayed, ['a.mp3', 'b.mp3']);
+  assert.equal(createdElements[0].listenerCount('ended'), 0);
+  assert.equal(createdElements[0].listenerCount('error'), 0);
+
+  // Cancelling stops 'b', detaches its listeners, and prevents 'c' from playing even if 'b' emits error/ended later
+  speech.cancel();
+  assert.equal(createdElements[1].paused, true);
+  assert.equal(createdElements[1].listenerCount('ended'), 0);
+  assert.equal(createdElements[1].listenerCount('error'), 0);
+  createdElements[1].emit('error');
+  assert.deepEqual(clipsPlayed, ['a.mp3', 'b.mp3']);
+
+  // Muting before queued clip finishes prevents next queued clip from starting
+  assert.equal(speech.speak('A2', { clipKey: 'a' }), 'clip');
+  assert.equal(speech.speak('B2', { clipKey: 'b', queue: true }), 'clip');
+  isMuted = true;
+  createdElements[2].emit('ended');
+  assert.deepEqual(clipsPlayed, ['a.mp3', 'b.mp3', 'a.mp3']);
 });

@@ -59,7 +59,7 @@ export const GRADE_5_SITUATIONS = {
         safeText: 'Dừng lại cùng người lớn, tập trung thực hiện bài tập trước — trò chuyện khi đã hoàn thành và được người lớn cho phép.',
         safeFeedback: 'Tốt! Gấu tập trung thực hiện trước, trò chuyện sau khi người lớn cho phép.',
         unsafeChoices: [
-          { text: 'Vừa rẽ vừa nói chuyện với bạn.', feedback: 'Gấu tập trung bài tập trước; trò chuyện sau khi done.' },
+          { text: 'Vừa rẽ vừa nói chuyện với bạn.', feedback: 'Gấu tập trung bài tập trước; trò chuyện sau khi hoàn thành.' },
           { text: 'Rẽ theo bạn mà không nhìn quanh.', feedback: 'Không rẽ theo bạn; quan sát và làm theo hướng dẫn người lớn.' },
         ],
       },
@@ -91,7 +91,7 @@ export const GRADE_5_SITUATIONS = {
         ],
       },
       {
-        hazard: 'Che khuất từ công trình/bẫy',
+        hazard: 'Che khuất từ rào chắn công trình',
         prompt: 'Gấu đi cùng người lớn qua phố nhỏ, có một công trình nhỏ che khuất lối qua đường. Gấu làm gì?',
         safeText: 'Dừng trước công trình, người lớn nhẹ nhàng chỉ lối an toàn và Gấu làm theo hướng dẫn.',
         safeFeedback: 'Tốt! Gấu không vượt qua khuất tầm nhìn; nhờ người lớn giúp chọn lối.',
@@ -107,7 +107,7 @@ export const GRADE_5_SITUATIONS = {
         safeFeedback: 'Đúng rồi! Gấu không đứng cạnh xe lùi; mẹ sẽ dẫn đi nơi an toàn.',
         unsafeChoices: [
           { text: 'Theo xe lùi để xem kỹ hơn.', feedback: 'Không theo xe lùi; giữ khoảng cách an toàn với người lớn.' },
-          { text: 'Đứng ngay sau xe khi nó đang lùi.', feedback: 'Gấu không đứng sau xe lùi; người lớn sẽ dẫn điplace khác.' },
+          { text: 'Đứng ngay sau xe khi nó đang lùi.', feedback: 'Gấu không đứng sau xe đang lùi; người lớn sẽ dẫn đi nơi khác.' },
         ],
       },
     ],
@@ -118,13 +118,13 @@ export const GRADE_5_SITUATIONS = {
     baseHazard: 'Tự tách khỏi người lớn ở sân bay',
     additional: [
       {
-        hazard: 'Xem máy bay gần cửa cất hành',
-        prompt: 'Gấu đang ở sân bay cùng bố/mẹ. Gấu muốn tự đi gần cửa cất hành để xem máy bay cất cánh. Gấu làm gì?',
+        hazard: 'Xem máy bay gần cửa khởi hành',
+        prompt: 'Gấu đang ở sân bay cùng bố mẹ. Gấu muốn tự đi lại gần cửa khởi hành để xem máy bay cất cánh. Gấu làm gì?',
         safeText: 'Ở cạnh người lớn, hỏi xem có được đi gần hơn không và chỉ đi nơi được phép cùng người lớn.',
         safeFeedback: 'Hay lắm! Gấu ở cạnh người lớn và hỏi trước khi đi gần hơn.',
         unsafeChoices: [
-          { text: 'Tự đi vào khu vực cất hành.', feedback: 'Gấu không tự đi vào khu vực hạn chế; hỏi người lớn trước.' },
-          { text: 'Ở lại cửa sau cùng mẹ.', feedback: 'Gấu hỏi người lớn trước khi đi gần cửa hơn.' },
+          { text: 'Tự đi vào khu vực cửa khởi hành.', feedback: 'Gấu không tự đi vào khu vực hạn chế; phải hỏi người lớn trước.' },
+          { text: 'Tự chạy qua cửa kiểm soát khi chưa hỏi bố mẹ.', feedback: 'Gấu không tự chạy qua cửa kiểm soát; luôn đi cùng và hỏi ý kiến người lớn.' },
         ],
       },
       {
@@ -170,14 +170,14 @@ export const GRADE_5_SITUATIONS = {
         safeText: 'Ở cùng cô tại chỗ an toàn, báo cô và để người lớn gọi trợ giúp.',
         safeFeedback: 'Tốt lắm! Gấu không vào khu vực nguy hiểm; cô sẽ xử lý tiếp.',
         unsafeChoices: [
-          { text: 'Vào giữa đường để xem closer.', feedback: 'Gấu giữ khoảng cách an toàn và ở cùng cô giáo.' },
+          { text: 'Vào giữa đường để nhìn lại gần hơn.', feedback: 'Gấu giữ khoảng cách an toàn và ở cùng cô giáo.' },
           { text: 'Quay lại lớp mà không báo cô.', feedback: 'Gấu báo cô trước khi làm gì khác.' },
         ],
       },
       {
         hazard: 'Tự vào hiện trường tai nạn',
         prompt: 'Gấu thấy tai nạn giao thông gần cổng trường. Gấu muốn chạy ra xem. Gấu làm gì?',
-        safeText: 'Ở lại chỗ an toàn, nhờ cô/trưởng phòng hướng dẫn và không tự vào hiện trường.',
+        safeText: 'Ở lại chỗ an toàn, nhờ cô giáo hoặc người phụ trách hướng dẫn và không tự vào hiện trường.',
         safeFeedback: 'Đúng rồi! Gấu không vào khu vực nguy hiểm; nhờ người lớn hỗ trợ.',
         unsafeChoices: [
           { text: 'Vào ngay giữa hiện trường tai nạn.', feedback: 'Gấu không vào hiện trường; giữ khoảng cách và nhờ người lớn.' },
@@ -196,7 +196,7 @@ export const GRADE_5_SITUATIONS = {
       },
       {
         hazard: 'Cảnh báo sự cố đường sắt',
-        prompt: 'Gấu đang chờ xe buýt cùng người lớn, nghe thấy tiếng báo choking của đường sắt. Gấu làm gì?',
+        prompt: 'Gấu đang chờ xe buýt cùng người lớn, nghe thấy tiếng chuông báo của đường sắt. Gấu làm gì?',
         safeText: 'Ở yên, lắng nghe hướng dẫn của người lớn và nhân viên; không tự ý qua đường ray.',
         safeFeedback: 'Tốt! Gấu lắng nghe và làm theo hướng dẫn của người lớn/nhân viên.',
         unsafeChoices: [
@@ -233,7 +233,7 @@ export const GRADE_5_SITUATIONS = {
       },
       {
         hazard: 'Làm xấu hổ người khác',
-        prompt: 'Gấu thấy một bạn nào đó quên ghi nhớ luật an toàn. Gấu muốn trưng dụng hình ảnh để răn đe. Gấu làm gì?',
+        prompt: 'Gấu thấy một bạn quên ghi nhớ luật an toàn. Gấu muốn chụp ảnh bạn để nhắc nhở trước lớp. Gấu làm gì?',
         safeText: 'Không quay hay truyền hình ảnh người khác; nhắc nhẹ và tích cực cùng giáo viên.',
         safeFeedback: 'Tốt! Gấu nhắc nhở tử tế, không làm xấu hổ người khác.',
         unsafeChoices: [
@@ -243,7 +243,7 @@ export const GRADE_5_SITUATIONS = {
       },
       {
         hazard: 'Tổ chức chiến dịch không xin phép',
-        prompt: 'Gấu muốn tổ chức một chiến dịch ATGT nhỏ cho lớp. Mà chưa có sự cho phép của giáo viên. Gấu làm gì?',
+        prompt: 'Gấu muốn tổ chức một chiến dịch ATGT nhỏ cho lớp nhưng chưa có sự cho phép của giáo viên. Gấu làm gì?',
         safeText: 'Gặp giáo viên đề xuất ý tưởng, làm theo kế hoạch có sự cho phép và hướng dẫn của giáo viên.',
         safeFeedback: 'Đúng rồi! Gấu đề xuất với giáo viên và làm theo kế hoạch được cho phép.',
         unsafeChoices: [

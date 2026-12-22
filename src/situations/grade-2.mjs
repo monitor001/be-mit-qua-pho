@@ -95,8 +95,8 @@ const g2L2 = {
       'Gấu nắm tay mẹ, đi đúng lối dành cho người đi bộ và nghe mẹ hướng dẫn.'
     ),
     situation(
-      'Đi cùng người lớn với vật nhạy',
-      'Gấu đang đi cùng mẹ nhưng mẹ đang đeo máy nghe điện. Gấu làm gì?',
+      'Đi cùng người lớn đang nghe điện thoại',
+      'Gấu đang đi bộ cùng mẹ nhưng mẹ đang nghe điện thoại. Gấu làm gì?',
       'Nhắc mẹ chú ý đường, đi chậm và giữ sát người lớn; không tách ra giữa đường.',
       'Gấu nhắc mẹ chú ý, đi sát người lớn và không rời giữa đường.',
       'Gấu đi nhanh phía trước vì biết đường.',
@@ -117,7 +117,7 @@ const g2L3 = {
       'Chờ mẹ báo xe đã dừng hẳn, nhờ mẹ hỗ trợ, rồi lên xe đúng chỗ với tay có nắm.',
       'Gấu chờ xe dừng hoàn toàn và nhờ mẹ hỗ trợ để lên xe an toàn.',
       'Lên xe ngay khi mẹ đang chờ đèn tín hiệu xanh.',
-      'Gấu cần chờ xe dừng hẳn và mẹ hỗ trợ; không mấp mô.',
+      'Gấu cần chờ xe dừng hẳn và nhờ mẹ hỗ trợ, không vội vàng.',
       'Ngồi phía trước tay lái để nhìn rõ.',
       'Gấu ngồi đúng chỗ phía sau và nghe mẹ hướng dẫn, tay nắm chắc.'
     ),
@@ -126,13 +126,13 @@ const g2L3 = {
       'Gấu cùng mẹ ở bãi đỗ xe. Xe máy đang được khởi động. Gấu làm gì khi mẹ nói chuyện?',
       'Chú ý khoảng không, chờ mẹ đảm bảo an toàn rồi nhờ mẹ hỗ trợ lên xe.',
       'Gấu chờ mẹ đảm bảo an toàn và nhờ hỗ trợ; không tự ý tiếp xúc xe.',
-      'Ngồi trên xe ngay khi mẹ thì thầm.',
+      'Lên ngồi trên xe ngay khi mẹ chưa nói xong.',
       'Gấu chờ mẹ hướng dẫn, xe đã dừng hoàn toàn và mẹ bảo đảm xe đã sẵn sàng.',
       'Đứng xung quanh xe khi mẹ đang làm việc.',
       'Gấu ở ngay nơi an toàn, chờ mẹ hỗ trợ và không tự ý tiếp xúc xe.'
     ),
     situation(
-      'Jerry xuống xe bên đường xe cộ',
+      'Gấu xuống xe bên đường có xe cộ',
       'Mẹ muốn dừng xe máy để Gấu xuống gần đường có xe chạy. Gấu làm gì?',
       'Chờ mẹ chọn nơi an toàn, nhờ mẹ hỗ trợ, xuống đúng chỗ và đứng xa nhất có thể.',
       'Gấu chờ mẹ chọn nơi an toàn và hỗ trợ; không xuống khi xe đang chuyển động.',
@@ -143,10 +143,10 @@ const g2L3 = {
     ),
     situation(
       'Đạp xe đạp khi có người đến gần',
-      'Gấu và mẹ đến bãi đỗ xe đạp. Xe đạp đang đứng. Gấu làm gì khi mẹ bảo nhau?',
+      'Gấu và mẹ đến bãi đỗ xe đạp. Xe đạp đang dựng. Gấu làm gì trước khi lên xe?',
       'Chờ mẹ kiểm tra xe đã dừng, nhờ hỗ trợ, rồi lên xe đúng chỗ với tay nắm.',
-      'Mét chờ xe dừng hoàn toàn, nhờ mẹ hỗ trợ và lên xe đúng chỗ.',
-      'Cho xe chạy rồi nhảy lên khi xe vận chuyển.',
+      'Gấu chờ xe dừng hẳn, nhờ mẹ hỗ trợ và lên xe đúng chỗ.',
+      'Đẩy xe chạy rồi nhảy lên khi xe đang di chuyển.',
       'Gấu không lên khi xe đang chuyển động; chờ mẹ hỗ trợ.',
       'Ngồi thiên về phía tay lái để điều khiển.',
       'Gấu ngồi đúng chỗ, nắm tay chắc, và nghe mẹ hướng dẫn.'
@@ -220,7 +220,7 @@ const g2L5 = {
       'Gấu dùng mũ cũ của bạn. Mẹ không biết có đạt chuẩn không. Gấu làm gì?',
       'Nhờ người lớn kiểm tra xem mũ có đạt chuẩn và còn tốt không trước khi đội.',
       'Gấu nhờ người lớn kiểm tra mũ đạt chuẩn và còn tốt trước khi đi xe.',
-      'Đội luôn vì màu đẹp và vừa head.',
+      'Đội luôn vì màu đẹp và thấy vừa đầu.',
       'Gấu cần mũ đạt chuẩn và còn tốt; nhờ người lớn kiểm tra.',
       'Mặc trang phục đẹp thay vì đội mũ.',
       'Gấu đội mũ bảo hiểm đạt chuẩn và nhờ người lớn kiểm tra trước.'

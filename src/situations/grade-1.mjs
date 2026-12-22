@@ -83,8 +83,8 @@ export const GRADE_1_SITUATIONS = {
         ],
       },
       {
-        hazard: 'bạn cùng đợi nảy tính vượt đèn đỏ',
-        prompt: 'Gấu đang đợi đèn xanh với người lớn. Một bạn cùng lứa tuổi nảy tính chạy qua khi đèn còn đỏ. Gấu làm gì?',
+        hazard: 'bạn cùng đợi định vượt đèn đỏ',
+        prompt: 'Gấu đang đợi đèn xanh với người lớn. Một bạn nhỏ định chạy qua khi đèn còn đỏ. Gấu làm gì?',
         safeText: 'Ở cạnh người lớn, không làm theo bạn; cùng chờ tín hiệu phù hợp.',
         safeFeedback: 'Đúng! Gấu ở với người lớn và đợi đến khi được phép qua.',
         unsafeChoices: [
@@ -125,7 +125,7 @@ export const GRADE_1_SITUATIONS = {
         safeFeedback: 'Tốt! Gấu nhờ người lớn quan sát nơi che khuất trước khi đi.',
         unsafeChoices: [
           { text: 'Chạy nhanh qua đoạn che để khỏi bị kẹt.', feedback: 'Gấu không chạy qua; nhờ người lớn kiểm tra và dẫn.' },
-          { text: 'Để người lớn đứng sang một bên để quan sát.', feedback: 'Gấu ở gần người lớn; không để người lớn chỉ riêng một mình.' },
+          { text: 'Đứng tách khỏi người lớn để tự quan sát.', feedback: 'Gấu luôn ở sát người lớn, không tách ra đứng riêng một mình.' },
         ],
       },
       {
@@ -151,7 +151,7 @@ export const GRADE_1_SITUATIONS = {
         safeFeedback: 'Tốt! Gấu nhờ người lớn và ngồi đúng vị trí an toàn.',
         unsafeChoices: [
           { text: 'Ngồi tùy tiện ở bất cứ chỗ nào trong xe.', feedback: 'Gấu ngồi đúng nơi người lớn chỉ, không tùy tiện.' },
-          { text: 'Đứng dựng trong xe vì không có ghế.', feedback: 'Gấu ngồi yên; nếu không có ghế, nhờ người lớn tìm chỗ.' },
+          { text: 'Đứng trong xe vì không thấy ghế.', feedback: 'Gấu ngồi yên; nếu không có ghế, nhờ người lớn tìm chỗ.' },
         ],
       },
       {
@@ -176,7 +176,7 @@ export const GRADE_1_SITUATIONS = {
       },
       {
         hazard: 'xe đang xuống dốc hoặc đường không bằng phẳng',
-        prompt: 'Xe đưa đón đang đi xuống dốc, Gấu cảm thấy có chút võng. Gấu làm gì?',
+        prompt: 'Xe đưa đón đang đi xuống dốc, Gấu cảm thấy xe bị xóc và rung lắc. Gấu làm gì?',
         safeText: 'Ngồi lại, nắm chặt người lớn hoặc tay vịn, nghe họ hướng dẫn.',
         safeFeedback: 'Đúng! Gấu ngồi yên, nắm chắc và nghe người lớn.',
         unsafeChoices: [
@@ -193,7 +193,7 @@ export const GRADE_1_SITUATIONS = {
       {
         hazard: 'mũ bảo hiểm hơi quá lớn',
         prompt: 'Gấu có một chiếc mũ bảo hiểm, nhưng khi đội lên hơi quá lớn, bị lệch xuống. Gấu làm gì?',
-        safeText: 'Nhờ người lớn kiểm tra độ hợp, đừng đi với mũ quá lớn; chọn mũ vừa hơn phù hợp.',
+        safeText: 'Nhờ người lớn kiểm tra lại mũ, không đội mũ quá rộng; chọn chiếc mũ vừa đầu.',
         safeFeedback: 'Tốt! Gấu nhờ người lớn kiểm tra mũ và chọn mũ vừa đầu.',
         unsafeChoices: [
           { text: 'Vẫn đội mũ đó và đi bằng cách siết chặt.', feedback: 'Gấu không đi với mũ quá lớn; nhờ người lớn chọn mũ phù hợp.' },
@@ -207,7 +207,7 @@ export const GRADE_1_SITUATIONS = {
         safeFeedback: 'Đúng! Gấu nhờ người lớn chỉnh quai và kiểm tra trước khi đi.',
         unsafeChoices: [
           { text: 'Đi với quai lệch vì mũ vẫn đỡ đầu.', feedback: 'Gấu không đi với quai lệch; cần cài đúng trước khi đi.' },
-          { text: 'Siết chặt quai bằng mình mà không hỏi người lớn.', feedback: 'Gấu nhờ người lớn giúp; không tự điều chỉnh quai.' },
+          { text: 'Tự siết chặt quai một mình mà không hỏi người lớn.', feedback: 'Gấu nhờ người lớn giúp; không tự điều chỉnh quai.' },
         ],
       },
       {

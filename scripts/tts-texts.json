@@ -253,7 +253,7 @@
   },
   {
     "key": "g1-l2-s5",
-    "text": "Nguy cơ: bạn cùng đợi nảy tính vượt đèn đỏ. Gấu đang đợi đèn xanh với người lớn. Một bạn cùng lứa tuổi nảy tính chạy qua khi đèn còn đỏ. Gấu làm gì?"
+    "text": "Nguy cơ: bạn cùng đợi định vượt đèn đỏ. Gấu đang đợi đèn xanh với người lớn. Một bạn nhỏ định chạy qua khi đèn còn đỏ. Gấu làm gì?"
   },
   {
     "key": "g1-l2-s5__ans-try-1",
@@ -377,11 +377,11 @@
   },
   {
     "key": "g1-l3-s4__ans-try-2",
-    "text": "Để người lớn đứng sang một bên để quan sát"
+    "text": "Đứng tách khỏi người lớn để tự quan sát"
   },
   {
     "key": "g1-l3-s4__fb-try-2",
-    "text": "Gấu ở gần người lớn; không để người lớn chỉ riêng một mình"
+    "text": "Gấu luôn ở sát người lớn, không tách ra đứng riêng một mình"
   },
   {
     "key": "g1-l3-s4__ans-safe",
@@ -469,7 +469,7 @@
   },
   {
     "key": "g1-l4-s2__ans-try-2",
-    "text": "Đứng dựng trong xe vì không có ghế"
+    "text": "Đứng trong xe vì không thấy ghế"
   },
   {
     "key": "g1-l4-s2__fb-try-2",
@@ -533,7 +533,7 @@
   },
   {
     "key": "g1-l4-s5",
-    "text": "Nguy cơ: xe đang xuống dốc hoặc đường không bằng phẳng. Xe đưa đón đang đi xuống dốc, Gấu cảm thấy có chút võng. Gấu làm gì?"
+    "text": "Nguy cơ: xe đang xuống dốc hoặc đường không bằng phẳng. Xe đưa đón đang đi xuống dốc, Gấu cảm thấy xe bị xóc và rung lắc. Gấu làm gì?"
   },
   {
     "key": "g1-l4-s5__ans-try-1",
@@ -609,7 +609,7 @@
   },
   {
     "key": "g1-l5-s2__ans-safe",
-    "text": "Nhờ người lớn kiểm tra độ hợp, đừng đi với mũ quá lớn; chọn mũ vừa hơn phù hợp"
+    "text": "Nhờ người lớn kiểm tra lại mũ, không đội mũ quá rộng; chọn chiếc mũ vừa đầu"
   },
   {
     "key": "g1-l5-s2__fb-safe",
@@ -637,7 +637,7 @@
   },
   {
     "key": "g1-l5-s3__ans-try-2",
-    "text": "Siết chặt quai bằng mình mà không hỏi người lớn"
+    "text": "Tự siết chặt quai một mình mà không hỏi người lớn"
   },
   {
     "key": "g1-l5-s3__fb-try-2",
@@ -953,7 +953,7 @@
   },
   {
     "key": "g2-l2-s5",
-    "text": "Nguy cơ: Đi cùng người lớn với vật nhạy. Gấu đang đi cùng mẹ nhưng mẹ đang đeo máy nghe điện. Gấu làm gì?"
+    "text": "Nguy cơ: Đi cùng người lớn đang nghe điện thoại. Gấu đang đi bộ cùng mẹ nhưng mẹ đang nghe điện thoại. Gấu làm gì?"
   },
   {
     "key": "g2-l2-s5__ans-try-1",
@@ -1017,7 +1017,7 @@
   },
   {
     "key": "g2-l3-s2__fb-try-1",
-    "text": "Gấu cần chờ xe dừng hẳn và mẹ hỗ trợ; không mấp mô"
+    "text": "Gấu cần chờ xe dừng hẳn và nhờ mẹ hỗ trợ, không vội vàng"
   },
   {
     "key": "g2-l3-s2__ans-try-2",
@@ -1049,7 +1049,7 @@
   },
   {
     "key": "g2-l3-s3__ans-try-1",
-    "text": "Ngồi trên xe ngay khi mẹ thì thầm"
+    "text": "Lên ngồi trên xe ngay khi mẹ chưa nói xong"
   },
   {
     "key": "g2-l3-s3__fb-try-1",
@@ -1065,7 +1065,7 @@
   },
   {
     "key": "g2-l3-s4",
-    "text": "Nguy cơ: Jerry xuống xe bên đường xe cộ. Mẹ muốn dừng xe máy để Gấu xuống gần đường có xe chạy. Gấu làm gì?"
+    "text": "Nguy cơ: Gấu xuống xe bên đường có xe cộ. Mẹ muốn dừng xe máy để Gấu xuống gần đường có xe chạy. Gấu làm gì?"
   },
   {
     "key": "g2-l3-s4__ans-try-1",
@@ -1093,11 +1093,11 @@
   },
   {
     "key": "g2-l3-s5",
-    "text": "Nguy cơ: Đạp xe đạp khi có người đến gần. Gấu và mẹ đến bãi đỗ xe đạp. Xe đạp đang đứng. Gấu làm gì khi mẹ bảo nhau?"
+    "text": "Nguy cơ: Đạp xe đạp khi có người đến gần. Gấu và mẹ đến bãi đỗ xe đạp. Xe đạp đang dựng. Gấu làm gì trước khi lên xe?"
   },
   {
     "key": "g2-l3-s5__ans-try-1",
-    "text": "Cho xe chạy rồi nhảy lên khi xe vận chuyển"
+    "text": "Đẩy xe chạy rồi nhảy lên khi xe đang di chuyển"
   },
   {
     "key": "g2-l3-s5__fb-try-1",
@@ -1117,7 +1117,7 @@
   },
   {
     "key": "g2-l3-s5__fb-safe",
-    "text": "Mét chờ xe dừng hoàn toàn, nhờ mẹ hỗ trợ và lên xe đúng chỗ"
+    "text": "Gấu chờ xe dừng hẳn, nhờ mẹ hỗ trợ và lên xe đúng chỗ"
   },
   {
     "key": "g2-l4",
@@ -1321,7 +1321,7 @@
   },
   {
     "key": "g2-l5-s3__ans-try-1",
-    "text": "Đội luôn vì màu đẹp và vừa head"
+    "text": "Đội luôn vì màu đẹp và thấy vừa đầu"
   },
   {
     "key": "g2-l5-s3__fb-try-1",
@@ -1513,7 +1513,7 @@
   },
   {
     "key": "g3-l1-s5",
-    "text": "Nguy cơ: xe buýt trường dừng ngay tại cổng. Xe buýt trường chờ học sinh đang dừng ở gần cổng, nhiều chân xe ra vào. Gấu làm gì khi ra về?"
+    "text": "Nguy cơ: xe buýt trường dừng ngay tại cổng. Xe buýt trường chờ học sinh đang dừng ở gần cổng, nhiều xe đang ra vào. Gấu làm gì khi ra về?"
   },
   {
     "key": "g3-l1-s5__ans-try-1",
@@ -1569,7 +1569,7 @@
   },
   {
     "key": "g3-l2-s2",
-    "text": "Nguy cơ: biển báo người đi bộ đèn xanh. Gấu thấy một biển báo mới có hình người đi bộ đang bật đèn xanh ở gần trường. Gấu làm gì?"
+    "text": "Nguy cơ: biển chỉ dẫn người đi bộ. Gấu thấy một biển chỉ dẫn hình chữ nhật màu xanh dương có hình người đi bộ ở gần trường. Gấu làm gì?"
   },
   {
     "key": "g3-l2-s2__ans-safe",
@@ -1597,7 +1597,7 @@
   },
   {
     "key": "g3-l2-s3",
-    "text": "Nguy cơ: biển báo tốc độ 30 gần trường. Gấu thấy biển báo có số 30 với hình đồng hồ gần trường. Gấu làm gì với biển này?"
+    "text": "Nguy cơ: biển báo tốc độ 30 gần trường. Gấu thấy biển báo hình tròn, viền đỏ, nền trắng có số 30 ở gần trường. Gấu làm gì với biển này?"
   },
   {
     "key": "g3-l2-s3__ans-try-1",
@@ -1609,7 +1609,7 @@
   },
   {
     "key": "g3-l2-s3__ans-safe",
-    "text": "Nhờ người lớn giải thích, hiểu đây là biển giới hạn tốc độ, và đi cùng người lớn theo hướng dẫn"
+    "text": "Nhờ người lớn giải thích, hiểu đây là biển hạn chế tốc độ tối đa, và đi cùng người lớn theo hướng dẫn"
   },
   {
     "key": "g3-l2-s3__fb-safe",
@@ -1905,11 +1905,11 @@
   },
   {
     "key": "g3-l4-s4",
-    "text": "Nguy cơ: khóa xe buýt mở khi chưa dừng. Gấu cùng gia đình đứng đợi xe buýt, khóa an toàn vẫn mở khi xe chưa dừng hẳn. Gấu làm gì?"
+    "text": "Nguy cơ: cửa xe buýt mở khi chưa dừng. Gấu cùng gia đình đứng đợi xe buýt, cửa xe vẫn mở khi xe chưa dừng hẳn. Gấu làm gì?"
   },
   {
     "key": "g3-l4-s4__ans-try-1",
-    "text": "Tìm cách lên xe buýt ngay khi thấy khóa mở"
+    "text": "Tìm cách lên xe buýt ngay khi thấy cửa mở"
   },
   {
     "key": "g3-l4-s4__fb-try-1",
@@ -1917,7 +1917,7 @@
   },
   {
     "key": "g3-l4-s4__ans-safe",
-    "text": "Chờ xe dừng hẳn, nhờ người lớn khóa an toàn và hướng dẫn lên xe đúng chỗ"
+    "text": "Chờ xe dừng hẳn, nhờ người lớn giữ an toàn và hướng dẫn lên xe đúng chỗ"
   },
   {
     "key": "g3-l4-s4__fb-safe",
@@ -1949,7 +1949,7 @@
   },
   {
     "key": "g3-l4-s5__fb-try-2",
-    "text": "Gấu nhắc bạn quan trọng: đợi xe dừng hẳn và làm theo hướng dẫn"
+    "text": "Gấu nhắc bạn đợi xe dừng hẳn rồi mới xuống và làm theo hướng dẫn"
   },
   {
     "key": "g3-l4-s5__ans-safe",
@@ -2005,7 +2005,7 @@
   },
   {
     "key": "g3-l5-s2__fb-try-1",
-    "text": "Gấu không đạp với lốp xẻ; nhờ người lớn kiểm tra và sửa"
+    "text": "Gấu không đạp khi lốp thủng hoặc xẹp; nhờ người lớn kiểm tra và sửa"
   },
   {
     "key": "g3-l5-s2__ans-try-2",
@@ -2073,15 +2073,15 @@
   },
   {
     "key": "g3-l5-s5",
-    "text": "Nguy cơ: ghế xe quá thấp, không vừa người. Gấu ngồi lên xe đạp cùng người lớn, thấy ghế quá thấp khiến khó đạp. Gấu làm gì?"
+    "text": "Nguy cơ: yên xe quá thấp, không vừa người. Gấu ngồi lên xe đạp cùng người lớn, thấy yên xe quá thấp khiến khó đạp. Gấu làm gì?"
   },
   {
     "key": "g3-l5-s5__ans-safe",
-    "text": "Báo người lớn, nhờ họ chỉnh độ cao của ghế cho vừa trước khi đạp"
+    "text": "Báo người lớn, nhờ họ chỉnh độ cao của yên xe cho vừa trước khi đạp"
   },
   {
     "key": "g3-l5-s5__fb-safe",
-    "text": "Tốt! Gấu báo người lớn và nhờ họ chỉnh ghế cho vừa trước khi đạp"
+    "text": "Tốt! Gấu báo người lớn và nhờ họ chỉnh yên xe cho vừa trước khi đạp"
   },
   {
     "key": "g3-l5-s5__ans-try-1",
@@ -2089,15 +2089,15 @@
   },
   {
     "key": "g3-l5-s5__fb-try-1",
-    "text": "Gấu không đạp khi ghế không vừa; nhờ người lớn chỉnh"
+    "text": "Gấu không đạp khi yên xe không vừa; nhờ người lớn chỉnh"
   },
   {
     "key": "g3-l5-s5__ans-try-2",
-    "text": "Tự chỉnh ghế bằng tay mà không hỏi"
+    "text": "Tự chỉnh yên xe bằng tay mà không hỏi"
   },
   {
     "key": "g3-l5-s5__fb-try-2",
-    "text": "Việc chỉnh ghế cần người lớn; Gấu báo và đợi hỗ trợ"
+    "text": "Việc chỉnh yên xe cần người lớn; Gấu báo và đợi hỗ trợ"
   },
   {
     "key": "g4-l1",
@@ -2157,11 +2157,11 @@
   },
   {
     "key": "g4-l1-s3",
-    "text": "Nguy cơ: ghế ngồi cao quá, Gấu chưa đến mức tựa bình thoải. Gấu ngồi xe đạp, chân chạm đất nhưng ghế hơi cao, Gấu không thể tựa đều. Gấu làm gì?"
+    "text": "Nguy cơ: yên xe đạp quá cao, chân không chạm đất vững vàng. Gấu ngồi lên xe đạp nhưng yên xe quá cao, mũi chân khó chạm đất vững vàng. Gấu làm gì?"
   },
   {
     "key": "g4-l1-s3__ans-try-1",
-    "text": "Vẫn ngồi và cố gắng điều chỉnh khi đang chạy"
+    "text": "Vẫn ngồi và cố tự chỉnh yên khi xe đang chạy"
   },
   {
     "key": "g4-l1-s3__fb-try-1",
@@ -2169,27 +2169,27 @@
   },
   {
     "key": "g4-l1-s3__ans-try-2",
-    "text": "Thả chân xuống đất mỗi lần dừng"
+    "text": "Cố kiễng chân mỗi lần dừng xe"
   },
   {
     "key": "g4-l1-s3__fb-try-2",
-    "text": "Ghế cao khiến khó điều khiển; nhờ người lớn thay đổi trước"
+    "text": "Yên xe quá cao khiến khó giữ thăng bằng; nhờ người lớn chỉnh lại trước"
   },
   {
     "key": "g4-l1-s3__ans-safe",
-    "text": "Nhờ người lớn điều chỉnh chiều cao ghế cho vừa, đến khi ngả người thoải mái"
+    "text": "Nhờ người lớn điều chỉnh độ cao yên xe cho vừa để ngồi thẳng lưng và chống chân vững vàng"
   },
   {
     "key": "g4-l1-s3__fb-safe",
-    "text": "Đúng! Gấu nhờ người lớn chỉnh ghế cho vừa vặn trước khi lái"
+    "text": "Đúng! Gấu nhờ người lớn chỉnh yên xe vừa tầm trước khi tập đi"
   },
   {
     "key": "g4-l1-s4",
-    "text": "Nguy cơ: xe đạp có tiếng kêu lạ khi lái. Khi Gấu đạp xe, xe phát ra tiếng kêu lạ từ khâu xích. Gấu làm gì?"
+    "text": "Nguy cơ: xe đạp có tiếng kêu lạ khi lái. Khi Gấu đạp xe, xe phát ra tiếng kêu lạ từ bộ phận xích xe. Gấu làm gì?"
   },
   {
     "key": "g4-l1-s4__ans-safe",
-    "text": "Dừng xe, báo người lớn và đợi họ kiểm tra khâu xích trước khi tiếp tục"
+    "text": "Dừng xe, báo người lớn và đợi họ kiểm tra xích xe trước khi tiếp tục"
   },
   {
     "key": "g4-l1-s4__fb-safe",
@@ -2209,7 +2209,7 @@
   },
   {
     "key": "g4-l1-s4__fb-try-2",
-    "text": "Gấu không tăng tốc với khâu có vấn đề; hãy dừng lại"
+    "text": "Gấu không tăng tốc khi xích xe có vấn đề; hãy dừng lại"
   },
   {
     "key": "g4-l1-s5",
@@ -2477,11 +2477,11 @@
   },
   {
     "key": "g4-l3-s4__ans-try-2",
-    "text": "Khiến bạn lo sợ để việc nghe lời"
+    "text": "Dọa bạn thật sợ để bạn phải nghe lời"
   },
   {
     "key": "g4-l3-s4__fb-try-2",
-    "text": "Gấu không dùng lời sợ; hãy giải thích cách an toàn thật dễ hiểu"
+    "text": "Gấu không dùng lời hù dọa; hãy giải thích cách giữ an toàn thật dễ hiểu"
   },
   {
     "key": "g4-l3-s4__ans-safe",
@@ -2589,7 +2589,7 @@
   },
   {
     "key": "g4-l4-s3__ans-try-2",
-    "text": "Những cây để tạo khoảng trống"
+    "text": "Tự bẻ cành cây để tạo khoảng trống"
   },
   {
     "key": "g4-l4-s3__fb-try-2",
@@ -2689,27 +2689,27 @@
   },
   {
     "key": "g4-l5-s2",
-    "text": "Nguy cơ: áo phao chưa được cài đúng cách. Trước khi lên thuyền, Gấu mặc áo phao nhưng chưa cài chin đúng cách. Gấu làm gì?"
+    "text": "Nguy cơ: áo phao chưa được cài đúng cách. Trước khi lên thuyền, Gấu mặc áo phao nhưng chưa cài khóa dây đai đúng cách. Gấu làm gì?"
   },
   {
     "key": "g4-l5-s2__ans-try-1",
-    "text": "Tự cài chin mà không cần người lớn"
+    "text": "Tự cài khóa dây đai qua loa mà không cần người lớn kiểm tra"
   },
   {
     "key": "g4-l5-s2__fb-try-1",
-    "text": "Gấu không tự làm; nhờ người lớn kiểm tra và cài"
+    "text": "Gấu không tự làm vội; nhờ người lớn kiểm tra và cài khóa đúng cách"
   },
   {
     "key": "g4-l5-s2__ans-try-2",
-    "text": "Mặc áo phao và đi ngay vì sẵn sàng"
+    "text": "Mặc áo phao hờ và lên ngay vì nghĩ đã sẵn sàng"
   },
   {
     "key": "g4-l5-s2__fb-try-2",
-    "text": "Gấu đợi người lớn kiểm tra chin trước khi lên thuyền"
+    "text": "Gấu đợi người lớn kiểm tra và cài chặt khóa áo phao trước khi lên thuyền"
   },
   {
     "key": "g4-l5-s2__ans-safe",
-    "text": "Nhờ người lớn kiểm tra và cài chin áo phao cho chặt trước khi lên thuyền"
+    "text": "Nhờ người lớn kiểm tra và cài khóa dây đai áo phao cho chặt trước khi lên thuyền"
   },
   {
     "key": "g4-l5-s2__fb-safe",
@@ -2929,7 +2929,7 @@
   },
   {
     "key": "g5-l1-s5__fb-try-1",
-    "text": "Gấu tập trung bài tập trước; trò chuyện sau khi done"
+    "text": "Gấu tập trung bài tập trước; trò chuyện sau khi hoàn thành"
   },
   {
     "key": "g5-l1-s5__ans-try-2",
@@ -3025,7 +3025,7 @@
   },
   {
     "key": "g5-l2-s4",
-    "text": "Nguy cơ: Che khuất từ công trình/bẫy. Gấu đi cùng người lớn qua phố nhỏ, có một công trình nhỏ che khuất lối qua đường. Gấu làm gì?"
+    "text": "Nguy cơ: Che khuất từ rào chắn công trình. Gấu đi cùng người lớn qua phố nhỏ, có một công trình nhỏ che khuất lối qua đường. Gấu làm gì?"
   },
   {
     "key": "g5-l2-s4__ans-safe",
@@ -3077,7 +3077,7 @@
   },
   {
     "key": "g5-l2-s5__fb-try-2",
-    "text": "Gấu không đứng sau xe lùi; người lớn sẽ dẫn điplace khác"
+    "text": "Gấu không đứng sau xe đang lùi; người lớn sẽ dẫn đi nơi khác"
   },
   {
     "key": "g5-l3",
@@ -3109,23 +3109,23 @@
   },
   {
     "key": "g5-l3-s2",
-    "text": "Nguy cơ: Xem máy bay gần cửa cất hành. Gấu đang ở sân bay cùng bố/mẹ. Gấu muốn tự đi gần cửa cất hành để xem máy bay cất cánh. Gấu làm gì?"
+    "text": "Nguy cơ: Xem máy bay gần cửa khởi hành. Gấu đang ở sân bay cùng bố mẹ. Gấu muốn tự đi lại gần cửa khởi hành để xem máy bay cất cánh. Gấu làm gì?"
   },
   {
     "key": "g5-l3-s2__ans-try-1",
-    "text": "Tự đi vào khu vực cất hành"
+    "text": "Tự đi vào khu vực cửa khởi hành"
   },
   {
     "key": "g5-l3-s2__fb-try-1",
-    "text": "Gấu không tự đi vào khu vực hạn chế; hỏi người lớn trước"
+    "text": "Gấu không tự đi vào khu vực hạn chế; phải hỏi người lớn trước"
   },
   {
     "key": "g5-l3-s2__ans-try-2",
-    "text": "Ở lại cửa sau cùng mẹ"
+    "text": "Tự chạy qua cửa kiểm soát khi chưa hỏi bố mẹ"
   },
   {
     "key": "g5-l3-s2__fb-try-2",
-    "text": "Gấu hỏi người lớn trước khi đi gần cửa hơn"
+    "text": "Gấu không tự chạy qua cửa kiểm soát; luôn đi cùng và hỏi ý kiến người lớn"
   },
   {
     "key": "g5-l3-s2__ans-safe",
@@ -3261,7 +3261,7 @@
   },
   {
     "key": "g5-l4-s2__ans-try-1",
-    "text": "Vào giữa đường để xem closer"
+    "text": "Vào giữa đường để nhìn lại gần hơn"
   },
   {
     "key": "g5-l4-s2__fb-try-1",
@@ -3289,7 +3289,7 @@
   },
   {
     "key": "g5-l4-s3__ans-safe",
-    "text": "Ở lại chỗ an toàn, nhờ cô/trưởng phòng hướng dẫn và không tự vào hiện trường"
+    "text": "Ở lại chỗ an toàn, nhờ cô giáo hoặc người phụ trách hướng dẫn và không tự vào hiện trường"
   },
   {
     "key": "g5-l4-s3__fb-safe",
@@ -3333,7 +3333,7 @@
   },
   {
     "key": "g5-l4-s5",
-    "text": "Nguy cơ: Cảnh báo sự cố đường sắt. Gấu đang chờ xe buýt cùng người lớn, nghe thấy tiếng báo choking của đường sắt. Gấu làm gì?"
+    "text": "Nguy cơ: Cảnh báo sự cố đường sắt. Gấu đang chờ xe buýt cùng người lớn, nghe thấy tiếng chuông báo của đường sắt. Gấu làm gì?"
   },
   {
     "key": "g5-l4-s5__ans-safe",
@@ -3445,7 +3445,7 @@
   },
   {
     "key": "g5-l5-s4",
-    "text": "Nguy cơ: Làm xấu hổ người khác. Gấu thấy một bạn nào đó quên ghi nhớ luật an toàn. Gấu muốn trưng dụng hình ảnh để răn đe. Gấu làm gì?"
+    "text": "Nguy cơ: Làm xấu hổ người khác. Gấu thấy một bạn quên ghi nhớ luật an toàn. Gấu muốn chụp ảnh bạn để nhắc nhở trước lớp. Gấu làm gì?"
   },
   {
     "key": "g5-l5-s4__ans-safe",
@@ -3473,7 +3473,7 @@
   },
   {
     "key": "g5-l5-s5",
-    "text": "Nguy cơ: Tổ chức chiến dịch không xin phép. Gấu muốn tổ chức một chiến dịch ATGT nhỏ cho lớp. Mà chưa có sự cho phép của giáo viên. Gấu làm gì?"
+    "text": "Nguy cơ: Tổ chức chiến dịch không xin phép. Gấu muốn tổ chức một chiến dịch ATGT nhỏ cho lớp nhưng chưa có sự cho phép của giáo viên. Gấu làm gì?"
   },
   {
     "key": "g5-l5-s5__ans-try-1",

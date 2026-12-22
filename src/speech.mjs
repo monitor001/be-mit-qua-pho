@@ -1,5 +1,5 @@
 // Đọc tiếng Việt cho tình huống và đáp án.
-// Ưu tiên 1: file âm thanh có sẵn (tạo bằng Piper, mã nguồn mở, chạy local) theo khóa tình huống/lựa chọn.
+// Ưu tiên 1: file âm thanh có sẵn (tạo bằng VieNeu-TTS, chạy local) theo khóa tình huống/lựa chọn.
 // Ưu tiên 2: plugin Capacitor TextToSpeech trên Android APK (lang: vi-VN, rate: 0.95, pitch: 1.05).
 // Ưu tiên 3: giọng nói tiếng Việt của trình duyệt (Web Speech API, vi-VN).
 // Không tự gọi API AI: muốn dùng giọng khác thì tạo file rồi khai báo vào `AUDIO_CLIPS`.
@@ -42,6 +42,9 @@ export function createSpeechController({
 } = {}) {
   let voice = null;
   let currentClip = null;
+  let playbackToken = 0;
+  let clipQueue = [];
+  let detachClipListeners = null;
 
   function resolveSynth() {
     return typeof synth === 'function' ? synth() : synth;
@@ -51,7 +54,15 @@ export function createSpeechController({
     return typeof capacitorTts === 'function' ? capacitorTts() : capacitorTts;
   }
 
+  function clearClipListeners() {
+    if (typeof detachClipListeners === 'function') {
+      detachClipListeners();
+      detachClipListeners = null;
+    }
+  }
+
   function stopClip() {
+    clearClipListeners();
     if (!currentClip) return;
     try { currentClip.pause?.(); } catch { /* bỏ qua */ }
     currentClip = null;
@@ -70,20 +81,55 @@ export function createSpeechController({
     try { instance?.cancel?.(); } catch { /* bỏ qua */ }
   }
 
+  function startClip(src, token) {
+    if (token !== playbackToken || muted()) {
+      currentClip = null;
+      clipQueue.length = 0;
+      return;
+    }
+    clearClipListeners();
+    const clip = playClip(src);
+    currentClip = clip;
+    if (clip && typeof clip.addEventListener === 'function') {
+      const onFinish = () => {
+        clearClipListeners();
+        if (currentClip === clip) currentClip = null;
+        if (token !== playbackToken) return;
+        if (muted()) {
+          clipQueue.length = 0;
+          return;
+        }
+        while (clipQueue.length > 0) {
+          const next = clipQueue.shift();
+          if (next.token === playbackToken) {
+            startClip(next.src, next.token);
+            break;
+          }
+        }
+      };
+      clip.addEventListener('ended', onFinish);
+      clip.addEventListener('error', onFinish);
+      detachClipListeners = () => {
+        if (typeof clip.removeEventListener === 'function') {
+          clip.removeEventListener('ended', onFinish);
+          clip.removeEventListener('error', onFinish);
+        }
+      };
+    }
+  }
+
   // Phát file ghi âm: `queue: true` thì đợi clip đang phát xong mới phát tiếp.
   function playFile(src, queue) {
-    const previous = currentClip;
-    const start = () => { currentClip = playClip(src); };
-    if (queue && previous && !previous.ended && typeof previous.addEventListener === 'function') {
-      const go = () => start();
-      previous.addEventListener('ended', go, { once: true });
-      previous.addEventListener('error', go, { once: true });
+    if (queue && currentClip && !currentClip.ended && typeof currentClip.addEventListener === 'function') {
+      clipQueue.push({ src, token: playbackToken });
       return 'clip';
     }
+    playbackToken += 1;
+    clipQueue.length = 0;
     stopClip();
     stopCapacitorTts();
     stopSynth();
-    start();
+    startClip(src, playbackToken);
     return 'clip';
   }
 
@@ -99,10 +145,13 @@ export function createSpeechController({
     if (muted()) return false;
     if (clipKey && clips[clipKey]) return playFile(clips[clipKey], queue);
 
+    playbackToken += 1;
+    clipQueue.length = 0;
+    stopClip();
+
     const plugin = resolveCapacitorTts();
     if (plugin && typeof plugin.speak === 'function') {
       if (!queue) {
-        stopClip();
         stopCapacitorTts();
         stopSynth();
       }
@@ -124,7 +173,6 @@ export function createSpeechController({
     const instance = resolveSynth();
     if (!instance || typeof instance.speak !== 'function') return false;
     if (!queue) {
-      stopClip();
       stopCapacitorTts();
       instance.cancel();
     }
@@ -144,6 +192,8 @@ export function createSpeechController({
   return {
     speak,
     cancel() {
+      playbackToken += 1;
+      clipQueue.length = 0;
       stopClip();
       stopCapacitorTts();
       stopSynth();

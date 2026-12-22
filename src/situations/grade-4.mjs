@@ -18,23 +18,23 @@ export const GRADE_4_SITUATIONS = {
         ],
       },
       {
-        hazard: 'ghế ngồi cao quá, Gấu chưa đến mức tựa bình thoải',
-        prompt: 'Gấu ngồi xe đạp, chân chạm đất nhưng ghế hơi cao, Gấu không thể tựa đều. Gấu làm gì?',
-        safeText: 'Nhờ người lớn điều chỉnh chiều cao ghế cho vừa, đến khi ngả người thoải mái.',
-        safeFeedback: 'Đúng! Gấu nhờ người lớn chỉnh ghế cho vừa vặn trước khi lái.',
+        hazard: 'yên xe đạp quá cao, chân không chạm đất vững vàng',
+        prompt: 'Gấu ngồi lên xe đạp nhưng yên xe quá cao, mũi chân khó chạm đất vững vàng. Gấu làm gì?',
+        safeText: 'Nhờ người lớn điều chỉnh độ cao yên xe cho vừa để ngồi thẳng lưng và chống chân vững vàng.',
+        safeFeedback: 'Đúng! Gấu nhờ người lớn chỉnh yên xe vừa tầm trước khi tập đi.',
         unsafeChoices: [
-          { text: 'Vẫn ngồi và cố gắng điều chỉnh khi đang chạy.', feedback: 'Gấu không tự chỉnh khi đang đi; nhờ người lớn chỉnh trước.' },
-          { text: 'Thả chân xuống đất mỗi lần dừng.', feedback: 'Ghế cao khiến khó điều khiển; nhờ người lớn thay đổi trước.' },
+          { text: 'Vẫn ngồi và cố tự chỉnh yên khi xe đang chạy.', feedback: 'Gấu không tự chỉnh khi đang đi; nhờ người lớn chỉnh trước.' },
+          { text: 'Cố kiễng chân mỗi lần dừng xe.', feedback: 'Yên xe quá cao khiến khó giữ thăng bằng; nhờ người lớn chỉnh lại trước.' },
         ],
       },
       {
         hazard: 'xe đạp có tiếng kêu lạ khi lái',
-        prompt: 'Khi Gấu đạp xe, xe phát ra tiếng kêu lạ từ khâu xích. Gấu làm gì?',
-        safeText: 'Dừng xe, báo người lớn và đợi họ kiểm tra khâu xích trước khi tiếp tục.',
+        prompt: 'Khi Gấu đạp xe, xe phát ra tiếng kêu lạ từ bộ phận xích xe. Gấu làm gì?',
+        safeText: 'Dừng xe, báo người lớn và đợi họ kiểm tra xích xe trước khi tiếp tục.',
         safeFeedback: 'Tốt! Gấu dừng lại và nhờ người lớn xem xét tiếng kêu lạ.',
         unsafeChoices: [
           { text: 'Vẫn đi và thử nghe xem có sao không.', feedback: 'Gấu không tự thử; nhờ người lớn kiểm tra ngay.' },
-          { text: 'Tăng tốc để tiếng kêu nhanh mất.', feedback: 'Gấu không tăng tốc với khâu có vấn đề; hãy dừng lại.' },
+          { text: 'Tăng tốc để tiếng kêu nhanh mất.', feedback: 'Gấu không tăng tốc khi xích xe có vấn đề; hãy dừng lại.' },
         ],
       },
       {
@@ -126,7 +126,7 @@ export const GRADE_4_SITUATIONS = {
         safeFeedback: 'Chính xác! Gấu nhắc bạn tuân thủ đầy đủ, không chỉ dựa vào bản thân.',
         unsafeChoices: [
           { text: 'Đồng ý vì nhìn kỹ đã đủ rồi.', feedback: 'Gấu không đồng ý; phải cả làm theo người lớn hướng dẫn.' },
-          { text: 'Khiến bạn lo sợ để việc nghe lời.', feedback: 'Gấu không dùng lời sợ; hãy giải thích cách an toàn thật dễ hiểu.' },
+          { text: 'Dọa bạn thật sợ để bạn phải nghe lời.', feedback: 'Gấu không dùng lời hù dọa; hãy giải thích cách giữ an toàn thật dễ hiểu.' },
         ],
       },
       {
@@ -162,7 +162,7 @@ export const GRADE_4_SITUATIONS = {
         safeFeedback: 'Đúng rồi! Gấu nhờ người lớn chỉ chỗ nhìn rõ trước khi đi.',
         unsafeChoices: [
           { text: 'Đi ngay vì chỉ có xe cộ ít.', feedback: 'Gấu không đi khi tầm nhìn bị che; chờ người lớn xác nhận.' },
-          { text: 'Những cây để tạo khoảng trống.', feedback: 'Gấu không tự ý xử lý vật cản; nhờ người lớn giúp.' },
+          { text: 'Tự bẻ cành cây để tạo khoảng trống.', feedback: 'Gấu không tự ý xử lý vật cản; nhờ người lớn giúp.' },
         ],
       },
       {
@@ -193,12 +193,12 @@ export const GRADE_4_SITUATIONS = {
     additional: [
       {
         hazard: 'áo phao chưa được cài đúng cách',
-        prompt: 'Trước khi lên thuyền, Gấu mặc áo phao nhưng chưa cài chin đúng cách. Gấu làm gì?',
-        safeText: 'Nhờ người lớn kiểm tra và cài chin áo phao cho chặt trước khi lên thuyền.',
+        prompt: 'Trước khi lên thuyền, Gấu mặc áo phao nhưng chưa cài khóa dây đai đúng cách. Gấu làm gì?',
+        safeText: 'Nhờ người lớn kiểm tra và cài khóa dây đai áo phao cho chặt trước khi lên thuyền.',
         safeFeedback: 'Đúng rồi! Gấu nhờ người lớn giúp cài đúng cách để phòng tránh nguy hiểm.',
         unsafeChoices: [
-          { text: 'Tự cài chin mà không cần người lớn.', feedback: 'Gấu không tự làm; nhờ người lớn kiểm tra và cài.' },
-          { text: 'Mặc áo phao và đi ngay vì sẵn sàng.', feedback: 'Gấu đợi người lớn kiểm tra chin trước khi lên thuyền.' },
+          { text: 'Tự cài khóa dây đai qua loa mà không cần người lớn kiểm tra.', feedback: 'Gấu không tự làm vội; nhờ người lớn kiểm tra và cài khóa đúng cách.' },
+          { text: 'Mặc áo phao hờ và lên ngay vì nghĩ đã sẵn sàng.', feedback: 'Gấu đợi người lớn kiểm tra và cài chặt khóa áo phao trước khi lên thuyền.' },
         ],
       },
       {

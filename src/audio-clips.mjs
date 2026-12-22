@@ -1,5 +1,5 @@
-// Manifest file âm thanh tiếng Việt sinh bằng Piper (mã nguồn mở, chạy local).
-// Tự động tạo bởi scripts/tts_generate.py — không chỉnh tay.
+// Manifest file âm thanh tiếng Việt sinh bằng VieNeu-TTS (chạy local, 24 kHz).
+// Tự động cập nhật — không chỉnh tay.
 // Khóa tình huống: <lessonId>-s<1..5> · Khóa lựa chọn: <tình huống>__<safe|try-1|try-2>
 export const AUDIO_CLIPS = {
   'g1-l1': 'assets/audio/g1-l1.mp3',

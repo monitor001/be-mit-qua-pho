@@ -1,7 +1,7 @@
-"""Tạo file âm thanh tiếng Việt bằng Piper (mã nguồn mở, chạy local, không gọi mạng).
+"""Script dự phòng (legacy Piper TTS) để tạo file âm thanh tiếng Việt khi không dùng VieNeu-TTS.
 
-Đọc scripts/tts-texts.json, tổng hợp WAV 22 kHz mono rồi mã hoá MP3 bằng ffmpeg
-(có sẵn trên máy). Kết quả: assets/audio/<key>.mp3 và manifest src/audio-clips.mjs.
+Ghi chú: Bộ audio chính thức trong www/assets/audio/ sử dụng VieNeu-TTS (24 kHz, 40 kbps).
+Script này chỉ dùng làm phương án dự phòng offline nếu cần.
 """
 import json
 import re
@@ -68,7 +68,7 @@ for index, item in enumerate(items, start=1):
         print(f"{index}/{len(items)} {key}", flush=True)
 
 lines = [
-    "// Manifest file âm thanh tiếng Việt sinh bằng Piper (mã nguồn mở, chạy local).",
+    "// Manifest file âm thanh tiếng Việt sinh bằng VieNeu-TTS (chạy local, 24 kHz).",
     "// Tự động tạo bởi scripts/tts_generate.py — không chỉnh tay.",
     "// Khóa tình huống: <lessonId>-s<1..5> · Khóa lựa chọn: <tình huống>__<safe|try-1|try-2>",
     "export const AUDIO_CLIPS = {",

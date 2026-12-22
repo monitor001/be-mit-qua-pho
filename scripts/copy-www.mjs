@@ -23,7 +23,7 @@ function copyAndRewrite(src, dest) {
   }
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   if (src.endsWith('.mjs') || src.endsWith('index.html') || src.endsWith('sw.js')) {
-    const content = fs.readFileSync(src, 'utf8').replace(/\.mjs(['"`])/g, '.js$1');
+    const content = fs.readFileSync(src, 'utf8').replace(/\.mjs([?'"`])/g, '.js$1');
     fs.writeFileSync(dest, content, 'utf8');
   } else {
     fs.copyFileSync(src, dest);

@@ -50,7 +50,7 @@ const g3L1 = {
     ),
     s(
       'xe buýt trường dừng ngay tại cổng',
-      'Xe buýt trường chờ học sinh đang dừng ở gần cổng, nhiều chân xe ra vào. Gấu làm gì khi ra về?',
+      'Xe buýt trường chờ học sinh đang dừng ở gần cổng, nhiều xe đang ra vào. Gấu làm gì khi ra về?',
       'Giữ khoảng cách với xe buýt, đi theo người lớn hoặc giáo viên qua lối được chỉ, không đứng sát bánh xe.',
       'Tốt! Gấu tránh xa xe buýt và đi cùng người lớn qua lối an toàn.',
       'Quan sát từ sát bánh xe buýt đang lăn.',
@@ -66,8 +66,8 @@ const g3L2 = {
   baseHazard: 'chưa hiểu ý nghĩa biển báo trước cổng trường',
   additional: [
     s(
-      'biển báo người đi bộ đèn xanh',
-      'Gấu thấy một biển báo mới có hình người đi bộ đang bật đèn xanh ở gần trường. Gấu làm gì?',
+      'biển chỉ dẫn người đi bộ',
+      'Gấu thấy một biển chỉ dẫn hình chữ nhật màu xanh dương có hình người đi bộ ở gần trường. Gấu làm gì?',
       'Đứng cạnh người lớn, hỏi ý nghĩa biển và làm theo hướng dẫn; không tự đoán.',
       'Tốt lắm! Gấu hỏi người lớn và làm theo chỉ dẫn sau khi họ giải thích.',
       'Cho rằng đây là biển cho phép Gấu qua đường một mình.',
@@ -77,8 +77,8 @@ const g3L2 = {
     ),
     s(
       'biển báo tốc độ 30 gần trường',
-      'Gấu thấy biển báo có số 30 với hình đồng hồ gần trường. Gấu làm gì với biển này?',
-      'Nhờ người lớn giải thích, hiểu đây là biển giới hạn tốc độ, và đi cùng người lớn theo hướng dẫn.',
+      'Gấu thấy biển báo hình tròn, viền đỏ, nền trắng có số 30 ở gần trường. Gấu làm gì với biển này?',
+      'Nhờ người lớn giải thích, hiểu đây là biển hạn chế tốc độ tối đa, và đi cùng người lớn theo hướng dẫn.',
       'Tốt lắm! Gấu hỏi người lớn và làm theo hướng dẫn ở khu vực có biển này.',
       'Tự đoán là biển cho phép chạy nhanh.',
       'Gấu không đoán; nhờ người lớn giải thích ý nghĩa của biển.',
@@ -180,11 +180,11 @@ const g3L4 = {
       'Gấu ngồi yên cùng người lớn, không đứng lên khi xe đang chạy.'
     ),
     s(
-      'khóa xe buýt mở khi chưa dừng',
-      'Gấu cùng gia đình đứng đợi xe buýt, khóa an toàn vẫn mở khi xe chưa dừng hẳn. Gấu làm gì?',
-      'Chờ xe dừng hẳn, nhờ người lớn khóa an toàn và hướng dẫn lên xe đúng chỗ.',
+      'cửa xe buýt mở khi chưa dừng',
+      'Gấu cùng gia đình đứng đợi xe buýt, cửa xe vẫn mở khi xe chưa dừng hẳn. Gấu làm gì?',
+      'Chờ xe dừng hẳn, nhờ người lớn giữ an toàn và hướng dẫn lên xe đúng chỗ.',
       'Tốt! Gấu đợi xe dừng và làm theo hướng dẫn của người lớn khi lên xe.',
-      'Tìm cách lên xe buýt ngay khi thấy khóa mở.',
+      'Tìm cách lên xe buýt ngay khi thấy cửa mở.',
       'Gấu không lên khi xe chưa dừng; đợi người lớn hướng dẫn.',
       'Đứng gần bánh xe để nhanh lên hơn.',
       'Gấu đứng xa bánh xe và đợi người lớn chỉ cách lên xe an toàn.'
@@ -197,7 +197,7 @@ const g3L4 = {
       'Nhảy xuống cùng bạn trước khi xe dừng.',
       'Gấu không nhảy xuống trước; đợi xe dừng và làm theo người lớn.',
       'Cất tiếng gọi để người lái xe dừng sớm.',
-      'Gấu nhắc bạn quan trọng: đợi xe dừng hẳn và làm theo hướng dẫn.'
+      'Gấu nhắc bạn đợi xe dừng hẳn rồi mới xuống và làm theo hướng dẫn.'
     ),
   ],
 };
@@ -212,7 +212,7 @@ const g3L5 = {
       'Báo ngay cho người lớn, không đạp cho đến khi người lớn kiểm tra và sửa chữa hoặc thay lốp.',
       'Đúng rồi! Gấu báo người lớn và đợi họ kiểm tra xe trước khi đạp.',
       'Vẫn đạp chậm vì chỉ là nhỏ thôi.',
-      'Gấu không đạp với lốp xẻ; nhờ người lớn kiểm tra và sửa.',
+      'Gấu không đạp khi lốp thủng hoặc xẹp; nhờ người lớn kiểm tra và sửa.',
       'Nhờ bạn cùng lứa giúp sửa thủng nhỏ.',
       'Việc kiểm tra/sửa xe đạp cần người lớn; Gấu đợi họ hỗ trợ.'
     ),
@@ -237,14 +237,14 @@ const g3L5 = {
       'Gấu cần người lớn kiểm tra; nhờ họ nghe tiếng kêu và xử lý.'
     ),
     s(
-      'ghế xe quá thấp, không vừa người',
-      'Gấu ngồi lên xe đạp cùng người lớn, thấy ghế quá thấp khiến khó đạp. Gấu làm gì?',
-      'Báo người lớn, nhờ họ chỉnh độ cao của ghế cho vừa trước khi đạp.',
-      'Tốt! Gấu báo người lớn và nhờ họ chỉnh ghế cho vừa trước khi đạp.',
+      'yên xe quá thấp, không vừa người',
+      'Gấu ngồi lên xe đạp cùng người lớn, thấy yên xe quá thấp khiến khó đạp. Gấu làm gì?',
+      'Báo người lớn, nhờ họ chỉnh độ cao của yên xe cho vừa trước khi đạp.',
+      'Tốt! Gấu báo người lớn và nhờ họ chỉnh yên xe cho vừa trước khi đạp.',
       'Vẫn đạp mà không chỉnh, vì không khó lắm.',
-      'Gấu không đạp khi ghế không vừa; nhờ người lớn chỉnh.',
-      'Tự chỉnh ghế bằng tay mà không hỏi.',
-      'Việc chỉnh ghế cần người lớn; Gấu báo và đợi hỗ trợ.'
+      'Gấu không đạp khi yên xe không vừa; nhờ người lớn chỉnh.',
+      'Tự chỉnh yên xe bằng tay mà không hỏi.',
+      'Việc chỉnh yên xe cần người lớn; Gấu báo và đợi hỗ trợ.'
     ),
   ],
 };

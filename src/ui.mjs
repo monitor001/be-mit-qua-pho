@@ -3,7 +3,7 @@ import {
   advanceScene,
   VERDICT,
 } from './game.mjs';
-import { createAudioController } from './audio.mjs';
+import { createAudioController, getCueDurationMs } from './audio.mjs';
 import { createSpeechController } from './speech.mjs';
 import { pickSceneArt, ILLUSTRATION_FILES } from './scene-art.mjs';
 import { AUDIO_CLIPS } from './audio-clips.mjs';
@@ -26,7 +26,7 @@ const gradeGrid = $('#gradeGrid');
 const lessonGrid = $('#lessonGrid');
 const choiceGrid = $('#choiceGrid');
 const PROGRESS_STORAGE_KEY = 'be-mit-qua-pho-progress-v1';
-const CACHE_NAME = 'be-mit-v4';
+const CACHE_NAME = 'be-mit-v5';
 const illustrationCache = new Map();
 
 function loadIllustration(src, onLoad) {
@@ -105,12 +105,30 @@ let lastScene = null;
 const audio = createAudioController();
 const speech = createSpeechController({ muted: () => audio.isMuted() });
 let lastCueKey = null;
-let queueNextCue = false;
+let speechDelayTimer = null;
+let speechDelayToken = 0;
 /** Đáp án đang chọn (chưa xác nhận) — chỉ nghe text, chưa chấm. */
 let pendingChoice = null;
 
+function focusWithoutScroll(element) {
+  if (!element || typeof element.focus !== 'function') return;
+  try {
+    element.focus({ preventScroll: true });
+  } catch {
+    element.focus();
+  }
+}
+
+function cancelPendingSpeech() {
+  speechDelayToken += 1;
+  if (speechDelayTimer) {
+    clearTimeout(speechDelayTimer);
+    speechDelayTimer = null;
+  }
+}
+
 function playCue(kind) {
-  try { audio.play(kind); } catch { /* âm thanh không được phép: bỏ qua, bài học vẫn chạy */ }
+  try { return audio.play(kind); } catch { /* âm thanh không được phép: bỏ qua, bài học vẫn chạy */ return false; }
 }
 
 function say(text, options) {
@@ -118,7 +136,26 @@ function say(text, options) {
 }
 
 function stopSpeaking() {
+  cancelPendingSpeech();
+  try { audio.stop(); } catch { /* bỏ qua */ }
   try { speech.cancel(); } catch { /* bỏ qua */ }
+}
+
+function playCueAndSay(kind, speakFn) {
+  stopSpeaking();
+  const played = playCue(kind);
+  if (audio.isMuted()) return;
+  const delayMs = played ? getCueDurationMs(kind) : 0;
+  if (delayMs <= 0) {
+    speakFn();
+    return;
+  }
+  const token = speechDelayToken;
+  speechDelayTimer = setTimeout(() => {
+    speechDelayTimer = null;
+    if (token !== speechDelayToken || audio.isMuted()) return;
+    speakFn();
+  }, delayMs);
 }
 
 function setScreen(screen) {
@@ -186,7 +223,7 @@ function renderClassList() {
 function openGradeCatalogue() {
   renderClassList();
   setScreen('grades');
-  $('#hubTitle').focus();
+  $('#hubTitle').focus && focusWithoutScroll($('#hubTitle'));
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -198,7 +235,7 @@ function returnToCover() {
   lastCueKey = null;
   stopSpeaking();
   setScreen('cover');
-  $('#coverTitle').focus();
+  focusWithoutScroll($('#coverTitle'));
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -207,7 +244,7 @@ function openGrade(gradeId) {
   if (!activeGrade) return;
   renderLessonList();
   setScreen('lessons');
-  $('#lessonPageTitle').focus();
+  focusWithoutScroll($('#lessonPageTitle'));
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -258,7 +295,7 @@ function startLesson(lessonId) {
   lastCueKey = null;
   stopSpeaking();
   renderGame();
-  $('#sceneTitle').focus();
+  focusWithoutScroll($('#sceneTitle'));
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -273,7 +310,7 @@ function returnToLessons() {
   }
   renderLessonList();
   setScreen('lessons');
-  $('#lessonPageTitle').focus();
+  focusWithoutScroll($('#lessonPageTitle'));
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -286,7 +323,7 @@ function returnToGrades() {
   stopSpeaking();
   renderClassList();
   setScreen('grades');
-  $('#hubTitle').focus();
+  focusWithoutScroll($('#hubTitle'));
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -309,8 +346,9 @@ function completeLessonFlow() {
   $('#finishStars').textContent = Array(game.scenes.length).fill('★').join(' ');
   $('#finishStars').setAttribute('aria-label', `${game.scenes.length} tình huống đã hoàn thành`);
   lastCueKey = null;
-  playCue('complete');
-  say(`Bé đã hoàn thành bài ${activeLesson.title}. Hãy cùng người lớn trò chuyện nhé.`, { clipKey: 'complete' });
+  playCueAndSay('complete', () => {
+    say(`Bé đã hoàn thành bài ${activeLesson.title}. Hãy cùng người lớn trò chuyện nhé.`, { clipKey: 'complete' });
+  });
   setScreen('finish');
 }
 
@@ -374,8 +412,9 @@ function renderGame() {
 
 function speakChoiceText(choice, scene = lastScene) {
   if (!choice || !scene) return;
-  playCue('situation');
-  say(choice.text.replace(/[.\s]+$/, ''), { clipKey: `${scene.id}__ans-${choice.id}` });
+  playCueAndSay('situation', () => {
+    say(choice.text.replace(/[.\s]+$/, ''), { clipKey: `${scene.id}__ans-${choice.id}` });
+  });
 }
 
 /** Bước 1: chạm đáp án → chỉ đọc nội dung (không chấm). */
@@ -405,10 +444,10 @@ function onConfirmChoice() {
   pendingChoice = null;
   const wasSafe = choice.safe;
   game = chooseOption(game, choice.id);
-  playCue(wasSafe ? 'success' : 'warning');
-  say(VERDICT[game.verdict], { clipKey: game.verdict === 'correct' ? 'verdict-correct' : 'verdict-retry' });
-  say(choice.feedback, { clipKey: `${scene.id}__fb-${choice.id}`, queue: true });
-  queueNextCue = false;
+  playCueAndSay(wasSafe ? 'success' : 'warning', () => {
+    say(VERDICT[game.verdict], { clipKey: game.verdict === 'correct' ? 'verdict-correct' : 'verdict-retry' });
+    say(choice.feedback, { clipKey: `${scene.id}__fb-${choice.id}`, queue: true });
+  });
   choiceGrid.querySelectorAll('.choice-button').forEach((button) => {
     const selected = button.id === `choice-${confirmedId}`;
     button.classList.toggle('is-selected', selected);
@@ -432,11 +471,11 @@ function cueCurrentSituation() {
   const cueKey = `${activeLesson.id}:${game.sceneIndex}`;
   if (cueKey === lastCueKey) return;
   lastCueKey = cueKey;
-  playCue('situation');
-  const hazard = scene?.hazard ? `Nguy cơ: ${scene.hazard}. ` : '';
-  const prompt = (scene?.prompt ?? '').replace(/[.\s]+$/, '');
-  say(`${hazard}${prompt}`, { clipKey: scene?.id ?? null, queue: queueNextCue });
-  queueNextCue = false;
+  playCueAndSay('situation', () => {
+    const hazard = scene?.hazard ? `Nguy cơ: ${scene.hazard}. ` : '';
+    const prompt = (scene?.prompt ?? '').replace(/[.\s]+$/, '');
+    say(`${hazard}${prompt}`, { clipKey: scene?.id ?? null, queue: false });
+  });
 }
 
 function renderConfirmAndFeedback() {
@@ -483,6 +522,20 @@ function renderConfirmAndFeedback() {
   if (artWrap) artWrap.dataset.mood = game?.verdict ?? '';
 }
 
+function roundRectPath(ctx, x, y, w, h, r) {
+  if (typeof ctx.roundRect === 'function') {
+    ctx.roundRect(x, y, w, h, r);
+    return;
+  }
+  const radius = Math.min(r, Math.abs(w) / 2, Math.abs(h) / 2);
+  ctx.moveTo(x + radius, y);
+  ctx.arcTo(x + w, y, x + w, y + h, radius);
+  ctx.arcTo(x + w, y + h, x, y + h, radius);
+  ctx.arcTo(x, y + h, x, y, radius);
+  ctx.arcTo(x, y, x + w, y, radius);
+  ctx.closePath();
+}
+
 function drawMoodSticker(ctx, w, h, mood) {
   if (mood !== 'correct' && mood !== 'wrong') return;
   const isCorrect = mood === 'correct';
@@ -499,7 +552,7 @@ function drawMoodSticker(ctx, w, h, mood) {
   ctx.strokeStyle = isCorrect ? '#5ea67c' : '#e08e5a';
   ctx.lineWidth = 3;
   ctx.beginPath();
-  ctx.roundRect(x, y, boxW, boxH, 22);
+  roundRectPath(ctx, x, y, boxW, boxH, 22);
   ctx.fill();
   ctx.stroke();
   ctx.fillStyle = isCorrect ? '#2e6b4a' : '#8e4c24';
@@ -578,7 +631,7 @@ function drawRailway(ctx) {
 function drawProps(ctx, props, backdrop, variant = 0) {
   const dx = (variant - 1) * 26; // dịch chuyển nhẹ để năm tình huống không vẽ y hệt nhau
   if (props.includes('school')) {
-    ctx.fillStyle = '#fffaf0'; ctx.beginPath(); ctx.roundRect(68, 108, 128, 62, 12); ctx.fill();
+    ctx.fillStyle = '#fffaf0'; ctx.beginPath(); roundRectPath(ctx, 68, 108, 128, 62, 12); ctx.fill();
     ctx.fillStyle = '#df8756'; ctx.font = 'bold 15px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('TRƯỜNG', 132, 146);
   }
   if (props.includes('crosswalk') && backdrop !== 'rail') {
@@ -591,13 +644,13 @@ function drawProps(ctx, props, backdrop, variant = 0) {
   if (props.includes('car')) drawCar(ctx, 612 + dx, 208);
   if (props.includes('motorbike')) drawMotorbike(ctx, 726 + dx, 240);
   if (props.includes('door')) {
-    ctx.fillStyle = '#f2c14e'; ctx.beginPath(); ctx.roundRect(600 + dx, 200, 74, 62, 10); ctx.fill();
+    ctx.fillStyle = '#f2c14e'; ctx.beginPath(); roundRectPath(ctx, 600 + dx, 200, 74, 62, 10); ctx.fill();
     ctx.strokeStyle = '#b8862f'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(668 + dx, 214); ctx.lineTo(668 + dx, 250); ctx.stroke();
   }
   if (props.includes('seat')) {
     ctx.strokeStyle = '#f6f1e2'; ctx.lineWidth = 7;
     ctx.beginPath(); ctx.moveTo(618 + dx, 214); ctx.lineTo(690 + dx, 262); ctx.stroke();
-    ctx.fillStyle = '#d9534f'; ctx.beginPath(); ctx.roundRect(650 + dx, 232, 12, 34, 5); ctx.fill();
+    ctx.fillStyle = '#d9534f'; ctx.beginPath(); roundRectPath(ctx, 650 + dx, 232, 12, 34, 5); ctx.fill();
   }
   if (props.includes('bicycle')) drawBicycle(ctx, 748 + dx, 257);
   if (props.includes('works')) drawCones(ctx, dx);
@@ -622,7 +675,7 @@ function drawProps(ctx, props, backdrop, variant = 0) {
 
 function drawSignal(ctx, x, y) {
   ctx.fillStyle = '#6b6f72'; ctx.fillRect(x + 17, y + 40, 8, 96);
-  ctx.fillStyle = '#4b5154'; ctx.beginPath(); ctx.roundRect(x, y, 44, 96, 12); ctx.fill();
+  ctx.fillStyle = '#4b5154'; ctx.beginPath(); roundRectPath(ctx, x, y, 44, 96, 12); ctx.fill();
   ctx.fillStyle = '#e2584f'; ctx.beginPath(); ctx.arc(x + 22, y + 24, 12, 0, Math.PI * 2); ctx.fill();
   ctx.fillStyle = '#f2c14e'; ctx.beginPath(); ctx.arc(x + 22, y + 50, 12, 0, Math.PI * 2); ctx.fill();
   ctx.fillStyle = '#63b26a'; ctx.beginPath(); ctx.arc(x + 22, y + 76, 12, 0, Math.PI * 2); ctx.fill();
@@ -637,24 +690,24 @@ function drawSign(ctx, x, y) {
 }
 
 function drawBus(ctx, x, y) {
-  ctx.fillStyle = '#f0b95c'; ctx.beginPath(); ctx.roundRect(x, y, 236, 84, 14); ctx.fill();
+  ctx.fillStyle = '#f0b95c'; ctx.beginPath(); roundRectPath(ctx, x, y, 236, 84, 14); ctx.fill();
   ctx.fillStyle = '#fdf3d8'; ctx.fillRect(x + 14, y + 12, 46, 30); ctx.fillRect(x + 70, y + 12, 46, 30); ctx.fillRect(x + 126, y + 12, 46, 30);
   ctx.fillStyle = '#4b5154'; ctx.beginPath(); ctx.arc(x + 56, y + 84, 16, 0, Math.PI * 2); ctx.arc(x + 182, y + 84, 16, 0, Math.PI * 2); ctx.fill();
   ctx.fillStyle = '#fff6e6'; ctx.font = 'bold 13px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('XE BUÝT', x + 188, y + 46);
 }
 
 function drawCar(ctx, x, y) {
-  ctx.fillStyle = '#7fa8c9'; ctx.beginPath(); ctx.roundRect(x, y + 22, 168, 46, 12); ctx.fill();
-  ctx.fillStyle = '#cfe3f2'; ctx.beginPath(); ctx.roundRect(x + 30, y, 96, 34, 10); ctx.fill();
+  ctx.fillStyle = '#7fa8c9'; ctx.beginPath(); roundRectPath(ctx, x, y + 22, 168, 46, 12); ctx.fill();
+  ctx.fillStyle = '#cfe3f2'; ctx.beginPath(); roundRectPath(ctx, x + 30, y, 96, 34, 10); ctx.fill();
   ctx.fillStyle = '#3f4548'; ctx.beginPath(); ctx.arc(x + 42, y + 68, 15, 0, Math.PI * 2); ctx.arc(x + 130, y + 68, 15, 0, Math.PI * 2); ctx.fill();
 }
 
 function drawMotorbike(ctx, x, y) {
   ctx.strokeStyle = '#4f5c63'; ctx.lineWidth = 5; ctx.lineCap = 'round';
   ctx.beginPath(); ctx.arc(x, y, 16, 0, Math.PI * 2); ctx.arc(x + 74, y, 16, 0, Math.PI * 2); ctx.stroke();
-  ctx.fillStyle = '#e07a5f'; ctx.beginPath(); ctx.roundRect(x + 6, y - 48, 62, 30, 9); ctx.fill();
+  ctx.fillStyle = '#e07a5f'; ctx.beginPath(); roundRectPath(ctx, x + 6, y - 48, 62, 30, 9); ctx.fill();
   ctx.beginPath(); ctx.moveTo(x + 20, y - 46); ctx.lineTo(x + 8, y - 18); ctx.stroke();
-  ctx.fillStyle = '#f2c14e'; ctx.beginPath(); ctx.roundRect(x + 30, y - 66, 34, 20, 8); ctx.fill();
+  ctx.fillStyle = '#f2c14e'; ctx.beginPath(); roundRectPath(ctx, x + 30, y - 66, 34, 20, 8); ctx.fill();
 }
 
 // Công trình/chướng ngại vẽ trên VỈA HÈ (chỗ Gấu đang đi), không phải dưới lòng đường.
@@ -667,7 +720,7 @@ function drawCones(ctx, dx = 0) {
 }
 
 function drawShop(ctx, x, y) {
-  ctx.fillStyle = '#fffaf0'; ctx.beginPath(); ctx.roundRect(x, y, 150, 74, 12); ctx.fill();
+  ctx.fillStyle = '#fffaf0'; ctx.beginPath(); roundRectPath(ctx, x, y, 150, 74, 12); ctx.fill();
   ctx.fillStyle = '#e0715a'; ctx.beginPath(); ctx.moveTo(x - 8, y); ctx.lineTo(x + 158, y); ctx.lineTo(x + 142, y - 18); ctx.lineTo(x + 8, y - 18); ctx.closePath(); ctx.fill();
   ctx.fillStyle = '#f4b942'; ctx.fillRect(x + 16, y + 40, 36, 26); ctx.fillRect(x + 96, y + 40, 36, 26);
   ctx.fillStyle = '#7b6a55'; ctx.font = 'bold 12px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('CỬA HÀNG', x + 75, y + 30);
@@ -681,7 +734,7 @@ function drawStairs(ctx, x, y) {
 }
 
 function drawTrain(ctx, x, y) {
-  ctx.fillStyle = '#8fa9c4'; ctx.beginPath(); ctx.roundRect(x, y, 300, 74, 16); ctx.fill();
+  ctx.fillStyle = '#8fa9c4'; ctx.beginPath(); roundRectPath(ctx, x, y, 300, 74, 16); ctx.fill();
   ctx.fillStyle = '#e9f2f8'; ctx.fillRect(x + 18, y + 14, 44, 30); ctx.fillRect(x + 76, y + 14, 44, 30); ctx.fillRect(x + 134, y + 14, 44, 30);
   ctx.fillStyle = '#4b5154'; ctx.beginPath(); ctx.arc(x + 54, y + 74, 14, 0, Math.PI * 2); ctx.arc(x + 236, y + 74, 14, 0, Math.PI * 2); ctx.fill();
 }
@@ -689,7 +742,7 @@ function drawTrain(ctx, x, y) {
 function drawBoat(ctx, x, y) {
   ctx.save(); ctx.translate(x, y);
   ctx.fillStyle = '#e9825c'; ctx.beginPath(); ctx.moveTo(-90, -18); ctx.lineTo(90, -18); ctx.lineTo(64, 22); ctx.lineTo(-64, 22); ctx.closePath(); ctx.fill();
-  ctx.fillStyle = '#fff3d5'; ctx.beginPath(); ctx.roundRect(-40, -50, 76, 30, 8); ctx.fill();
+  ctx.fillStyle = '#fff3d5'; ctx.beginPath(); roundRectPath(ctx, -40, -50, 76, 30, 8); ctx.fill();
   ctx.restore();
 }
 function drawBicycle(ctx, x, y) {
@@ -703,15 +756,15 @@ function drawWaterfront(ctx) {
   ctx.fillStyle = '#d8b27a'; ctx.fillRect(0, 325, 960, 55);
   ctx.fillStyle = '#e9825c';
   ctx.beginPath(); ctx.moveTo(610, 254); ctx.lineTo(836, 254); ctx.lineTo(795, 294); ctx.lineTo(650, 294); ctx.closePath(); ctx.fill();
-  ctx.fillStyle = '#fff3d5'; ctx.beginPath(); ctx.roundRect(666, 218, 118, 37, 9); ctx.fill();
+  ctx.fillStyle = '#fff3d5'; ctx.beginPath(); roundRectPath(ctx, 666, 218, 118, 37, 9); ctx.fill();
   ctx.fillStyle = '#84bfc7'; ctx.fillRect(681, 226, 28, 18); ctx.fillRect(718, 226, 28, 18);
 }
 
 function drawAirport(ctx) {
   ctx.fillStyle = '#e8f5f2'; ctx.fillRect(0, 0, 960, 276);
-  ctx.fillStyle = '#a9dce5'; ctx.beginPath(); ctx.roundRect(45, 30, 870, 220, 22); ctx.fill();
+  ctx.fillStyle = '#a9dce5'; ctx.beginPath(); roundRectPath(ctx, 45, 30, 870, 220, 22); ctx.fill();
   ctx.fillStyle = '#edf8f2';
-  for (let x = 66; x < 900; x += 145) { ctx.beginPath(); ctx.roundRect(x, 46, 122, 186, 13); ctx.fill(); }
+  for (let x = 66; x < 900; x += 145) { ctx.beginPath(); roundRectPath(ctx, x, 46, 122, 186, 13); ctx.fill(); }
   ctx.fillStyle = '#91b8ba'; ctx.fillRect(600, 215, 240, 22);
   ctx.fillStyle = '#fffdf4';
   ctx.beginPath(); ctx.moveTo(575, 166); ctx.lineTo(686, 166); ctx.lineTo(733, 148); ctx.lineTo(751, 154); ctx.lineTo(724, 166); ctx.lineTo(817, 166); ctx.lineTo(849, 181); ctx.lineTo(726, 181); ctx.lineTo(694, 209); ctx.lineTo(674, 209); ctx.lineTo(689, 181); ctx.lineTo(600, 181); ctx.closePath(); ctx.fill();
@@ -727,7 +780,7 @@ function drawCompanions(ctx, withHelmet = false, withEarphone = false, withVest 
 
 function drawTopicBadge(ctx, icon) {
   ctx.fillStyle = '#fffdf4';
-  ctx.beginPath(); ctx.roundRect(18, 17, 68, 60, 17); ctx.fill();
+  ctx.beginPath(); roundRectPath(ctx, 18, 17, 68, 60, 17); ctx.fill();
   ctx.font = '34px "Segoe UI Emoji", sans-serif';
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillStyle = '#514237'; ctx.fillText(icon, 52, 47);
@@ -735,8 +788,8 @@ function drawTopicBadge(ctx, icon) {
 
 function drawPerson(ctx, x, baseline, scale, coat, label, withHelmet = false, withEarphone = false, withVest = false, mood = null) {
   ctx.save(); ctx.translate(x, baseline); ctx.scale(scale, scale);
-  ctx.fillStyle = '#f2c49a'; ctx.beginPath(); ctx.roundRect(-13, -30, 12, 32, 6); ctx.fill(); ctx.beginPath(); ctx.roundRect(5, -30, 12, 32, 6); ctx.fill();
-  ctx.fillStyle = coat; ctx.beginPath(); ctx.roundRect(-24, -88, 48, 60, 18); ctx.fill();
+  ctx.fillStyle = '#f2c49a'; ctx.beginPath(); roundRectPath(ctx, -13, -30, 12, 32, 6); ctx.fill(); ctx.beginPath(); roundRectPath(ctx, 5, -30, 12, 32, 6); ctx.fill();
+  ctx.fillStyle = coat; ctx.beginPath(); roundRectPath(ctx, -24, -88, 48, 60, 18); ctx.fill();
   ctx.fillStyle = '#ffe0b0'; ctx.beginPath(); ctx.arc(0, -103, 28, 0, Math.PI * 2); ctx.fill();
   ctx.fillStyle = '#c88c68'; ctx.beginPath(); ctx.moveTo(-23, -116); ctx.lineTo(-18, -142); ctx.lineTo(-2, -124); ctx.closePath(); ctx.fill(); ctx.beginPath(); ctx.moveTo(4, -124); ctx.lineTo(22, -143); ctx.lineTo(26, -114); ctx.closePath(); ctx.fill();
   ctx.fillStyle = '#514237';
@@ -762,7 +815,7 @@ function drawPerson(ctx, x, baseline, scale, coat, label, withHelmet = false, wi
   }
   if (withVest) {
     ctx.fillStyle = '#f5a623';
-    ctx.beginPath(); ctx.roundRect(-27, -90, 54, 62, 16); ctx.fill();
+    ctx.beginPath(); roundRectPath(ctx, -27, -90, 54, 62, 16); ctx.fill();
     ctx.fillStyle = '#fff3d5'; ctx.fillRect(-27, -74, 54, 7); ctx.fillRect(-27, -56, 54, 7);
   }
   if (withHelmet) {
@@ -843,6 +896,7 @@ $('#exitActivityButton').addEventListener('click', returnToLessons);
 $('#speakSceneButton').addEventListener('click', () => {
   const scene = game?.scenes?.[game.sceneIndex];
   if (!scene) return;
+  stopSpeaking();
   const hazard = scene.hazard ? `Nguy cơ: ${scene.hazard}. ` : '';
   say(`${hazard}${(scene.prompt ?? '').replace(/[.\s]+$/, '')}`, { clipKey: scene.id, queue: false });
 });
@@ -853,14 +907,14 @@ $('#resetProgressButton')?.addEventListener('click', () => {
   if (resetButton) resetButton.hidden = true;
   const status = $('#progressStatus');
   if (status) status.textContent = '';
-  $('#cancelResetButton')?.focus();
+  focusWithoutScroll($('#cancelResetButton'));
 });
 $('#cancelResetButton')?.addEventListener('click', () => {
   const confirmBox = $('#resetConfirmBox');
   const resetButton = $('#resetProgressButton');
   if (confirmBox) confirmBox.hidden = true;
   if (resetButton) resetButton.hidden = false;
-  resetButton?.focus();
+  focusWithoutScroll(resetButton);
 });
 $('#confirmResetButton')?.addEventListener('click', () => {
   clearSavedCurriculumProgress();
@@ -868,7 +922,7 @@ $('#confirmResetButton')?.addEventListener('click', () => {
   renderClassList();
   const status = $('#progressStatus');
   if (status) status.textContent = 'Đã đặt lại tiến độ. Bé có thể bắt đầu học lại từ đầu nhé!';
-  $('#hubTitle')?.focus();
+  focusWithoutScroll($('#hubTitle'));
 });
 $('#confirmChoiceButton').addEventListener('click', onConfirmChoice);
 $('#nextSceneButton').addEventListener('click', () => {
@@ -890,7 +944,29 @@ window.addEventListener('resize', () => {
   if (lastScene && !gamePanel.hidden) drawLessonScene(lastScene, { mood: game?.verdict ?? null });
 });
 
+function isBundledOfflineEnvironment() {
+  const isCapacitorNative = Boolean(
+    window.Capacitor?.isNativePlatform?.()
+    || (window.Capacitor?.getPlatform?.() && window.Capacitor.getPlatform() !== 'web')
+    || (window.Capacitor?.platform && window.Capacitor.platform !== 'web')
+    || location.protocol === 'capacitor:'
+    || location.protocol === 'file:'
+  );
+  let isEmbedded = false;
+  try { isEmbedded = window.self !== window.top; } catch { isEmbedded = true; }
+  return isCapacitorNative || isEmbedded;
+}
+
+function initOfflineCacheButton() {
+  if (!isBundledOfflineEnvironment()) return;
+  const button = $('#offlineCacheButton');
+  const status = $('#offlineCacheStatus');
+  if (button) button.hidden = true;
+  if (status) status.hidden = true;
+}
+
 renderSoundToggle();
+initOfflineCacheButton();
 registerOfflineCache();
 preloadIllustrations();
 setScreen('cover');

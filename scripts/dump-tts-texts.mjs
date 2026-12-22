@@ -1,4 +1,4 @@
-// Xuất danh sách câu cần đọc tiếng Việt để tạo file âm thanh (Piper, chạy local).
+// Xuất danh sách câu cần đọc tiếng Việt để tạo file âm thanh (VieNeu-TTS, chạy local).
 import { writeFileSync } from 'node:fs';
 import { GRADES } from '../src/curriculum.mjs';
 
