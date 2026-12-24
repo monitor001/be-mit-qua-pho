@@ -1,6 +1,6 @@
 // Service worker: cache app shell trước, cache âm thanh khi phát (cache-first).
 // Chạy hoàn toàn local: không gọi API ngoài, không thu dữ liệu người học.
-const CACHE = 'be-mit-v5';
+const CACHE = 'be-mit-v7';
 const SHELL = [
   './',
   './index.html',

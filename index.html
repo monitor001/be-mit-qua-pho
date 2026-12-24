@@ -10,8 +10,9 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="Bé Gấu ATGT" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-  <link rel="stylesheet" href="./styles.css?v=1.0.1" />
+  <link rel="stylesheet" href="./styles.css?v=1.0.3" />
   <title>Bé Gấu ATGT — 25 bài ATGT</title>
+  <script>try{if(window.self!==window.top)document.documentElement.classList.add('is-embedded');}catch(e){document.documentElement.classList.add('is-embedded');}</script>
 </head>
 <body>
   <main class="app-shell">
@@ -127,6 +128,7 @@
             Tình huống kế tiếp <span aria-hidden="true">→</span>
           </button>
         </div>
+        <p class="scene-swipe-hint">👈 Vuốt ngang để lùi / tiến tình huống 👉</p>
       </div>
       <p class="gentle-reminder"><span aria-hidden="true">🌼</span> Gấu luôn đi cùng người lớn. Đây là trò chơi — ngoài đời, hãy nghe người lớn hướng dẫn.</p>
     </section>
@@ -144,10 +146,11 @@
         <button id="returnHubButton" class="button button-primary" type="button">Về bộ trò chơi <span aria-hidden="true">→</span></button>
         <button id="restartButton" class="button button-quiet" type="button">Chơi lại chặng này <span aria-hidden="true">↻</span></button>
       </div>
+      <p class="finish-swipe-hint">👈 Vuốt ngang để chuyển bài 👉</p>
       <p class="adult-note" id="finishSafetyNote">Ngoài đời, luôn đi cùng người lớn và làm theo hướng dẫn.</p>
     </section>
 
   </main>
-  <script type="module" src="./src/ui.mjs?v=1.0.1"></script>
+  <script type="module" src="./src/ui.mjs?v=1.0.3"></script>
 </body>
 </html>

@@ -82,3 +82,126 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .cover-illustration-img{border-radius:22px}
 .scene-art-wrap canvas{aspect-ratio:16/9}
 }
+
+[hidden]{display:none!important}
+.scene-card,.finish-panel{touch-action:pan-y}
+.scene-swipe-hint,.finish-swipe-hint{margin:10px 0 0;text-align:center;font-size:12px;font-weight:700;color:#8c7f71}
+
+/* Space optimization: embedded (hub iframe) + compact mobile chrome */
+html.is-embedded .brand{display:none}
+html.is-embedded .safety-badge{display:none}
+html.is-embedded .topbar{min-height:0;height:auto;justify-content:flex-end;padding:0}
+html.is-embedded .app-shell{padding:calc(4px + env(safe-area-inset-top,0px)) calc(14px + env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) calc(14px + env(safe-area-inset-left,0px))}
+html.is-embedded .welcome-panel{flex:none;align-items:start;padding:12px 0 16px}
+html.is-embedded .welcome-panel .eyebrow,
+html.is-embedded .cover-facts,
+html.is-embedded .cover-howto{display:none}
+html.is-embedded .welcome-copy{padding:0}
+html.is-embedded .welcome-copy h1{font-size:clamp(30px,4.4vw,48px);margin-bottom:10px}
+html.is-embedded .welcome-text{display:none}
+html.is-embedded .hub-panel{padding-top:8px}
+
+@media(max-width:760px){
+  /* topbar: one compact row, keep sound toggle (>=44px) */
+  .topbar{flex-wrap:nowrap;min-height:0;height:auto;padding:2px 0;gap:8px}
+  .brand{min-height:44px}
+  .brand-mark{width:36px;height:36px;font-size:20px;border-radius:12px}
+  .brand strong{font-size:16px}
+  .brand small{display:none}
+  .safety-badge{display:none}
+  .sound-toggle{min-height:44px;min-width:44px;padding:8px 10px}
+  .app-shell{padding:calc(6px + env(safe-area-inset-top,0px)) calc(12px + env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) calc(12px + env(safe-area-inset-left,0px))}
+
+  /* cover */
+  .welcome-panel{flex:0 0 auto;gap:10px;padding:10px 0 14px}
+  .welcome-copy{padding:0}
+  .welcome-copy h1{font-size:31px;line-height:1.06;margin:0 0 8px}
+  .welcome-text{font-size:14px;line-height:1.45;margin:0 0 10px;max-width:none}
+  .cover-facts,.cover-howto{display:none}
+  .cover-safety{margin:0 0 8px;font-size:12px}
+  .cover-actions{margin-top:6px;gap:8px}
+  .welcome-illustration{margin-top:2px;border-radius:18px}
+  .cover-illustration-img{aspect-ratio:auto;height:170px;object-fit:cover;object-position:center 38%;border-radius:18px}
+
+  /* grade / lesson lists */
+  .hub-panel{padding:8px 0 14px}
+  .lesson-panel{padding-top:8px}
+  .back-button{margin:0 0 8px;min-height:44px;padding:9px 14px;font-size:13px;border-radius:12px}
+  .hub-panel>.back-button{margin-top:0}
+  .hub-heading{gap:8px}
+  .hub-heading h1{font-size:26px;line-height:1.05;margin:0 0 6px}
+  .hub-intro{display:none}
+  .hub-heading .eyebrow{margin:0 0 4px}
+  .series-score{min-width:0;padding:6px 11px;border-radius:13px;gap:2px}
+  .series-score strong{font-size:20px}
+  .series-score span{font-size:10px}
+  .series-progress-track{height:8px;margin:8px 0 12px}
+  .grade-grid,.lesson-grid{gap:8px}
+  .grade-card{min-height:unset;border-radius:16px}
+  .grade-card-button{min-height:0;padding:12px 14px;gap:4px}
+  .grade-card-button .grade-icon{width:40px;height:40px;margin:0 0 2px;font-size:22px;border-radius:12px}
+  .grade-label{font-size:9px}
+  .grade-title{font-size:20px}
+  .grade-card-button .grade-overview{font-size:13px;line-height:1.4}
+  .grade-meta{font-size:11px}
+  .grade-card-action,.lesson-card-action{font-size:13px}
+  .lesson-heading{margin-bottom:10px}
+  .lesson-card{border-radius:16px}
+  .lesson-card-button{padding:12px 14px;gap:6px}
+  .lesson-title{font-size:17px}
+  .lesson-card-objective{font-size:12.5px;line-height:1.4}
+  .lesson-number{font-size:9px}
+  .lesson-status{font-size:8.5px;padding:3px 7px}
+
+  /* game: compact chrome, bigger scene + choices */
+  .game-panel{padding:6px 0 8px}
+  .journey-bar{flex-wrap:nowrap;gap:6px;margin:0 0 6px}
+  .journey-label{display:none}
+  .journey-progress{width:100%;justify-content:space-between;gap:6px;flex-wrap:nowrap}
+  .stars{font-size:16px}
+  .exit-button{min-height:44px;padding:8px 12px;font-size:12px;border-radius:12px}
+  .progress-track{height:7px;margin-bottom:8px}
+  .scene-heading{align-items:center;gap:6px;margin:0 0 8px}
+  .scene-heading .eyebrow{font-size:10px;margin-bottom:2px}
+  .scene-heading h1{font-size:24px;line-height:1.08}
+  .together-pill{display:none}
+  .scene-card{padding:8px;border-radius:16px}
+  .scene-art-wrap{border-radius:12px}
+  .scene-art-wrap canvas{aspect-ratio:16/9}
+  .scene-stamp{top:6px;left:6px;font-size:7.5px;padding:4px 6px}
+  .scene-question{margin:8px 2px 6px;gap:8px}
+  .question-mark{width:26px;height:26px;font-size:15px;border-radius:9px}
+  .scene-question p{font-size:17px;line-height:1.22}
+  .hazard-label{font-size:10px;padding:3px 7px;margin-bottom:3px}
+  .speak-button{min-height:44px;padding:8px 12px;font-size:13px}
+  .lesson-objective{display:none}
+  .choice-grid{gap:6px}
+  .choice-button{min-height:56px;padding:8px 10px;border-radius:12px;gap:8px}
+  .choice-icon{width:36px;height:36px;font-size:20px;border-radius:11px}
+  .choice-text{font-size:15px;line-height:1.35}
+  .verdict{padding:8px 11px;font-size:15px}
+  .feedback{min-height:0;margin-top:8px;padding:8px 10px;font-size:13px;border-radius:11px}
+  .scene-actions{gap:8px;margin-top:8px}
+  #confirmChoiceButton:not([hidden]),#nextSceneButton:not([hidden]){min-height:48px}
+  .scene-swipe-hint{margin:6px 0 0;font-size:11px}
+  .gentle-reminder{font-size:10px;line-height:1.35;margin:8px 0 0}
+
+  /* finish */
+  .finish-panel{padding:10px 2px 20px}
+  .finish-art{margin-bottom:8px;max-width:300px}
+  .finish-panel h1{font-size:28px;line-height:1.08;margin-bottom:8px}
+  .finish-copy{font-size:13px;margin:0 0 8px}
+  .finish-stars{font-size:26px;margin:0 0 6px}
+  .class-reflection{margin:10px 0;padding:10px 12px;border-radius:14px}
+  .class-reflection p{font-size:12px}
+  .finish-actions{gap:8px}
+  .finish-actions .button{min-width:0;width:100%}
+  .finish-swipe-hint{font-size:11px;margin-top:6px}
+  .adult-note{font-size:11px;margin-top:10px}
+}
+
+@media(max-width:390px){
+  .welcome-copy h1{font-size:28px}
+  .scene-heading h1{font-size:22px}
+  .scene-question p{font-size:16px}
+}
