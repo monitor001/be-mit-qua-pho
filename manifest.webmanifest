@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Bé Gấu ATGT — 25 bài ATGT",
+  "short_name": "Bé Gấu ATGT",
+  "description": "Học liệu ATGT cho học sinh lớp 1–5: 25 bài, mỗi bài 5 tình huống nguy hiểm, luôn có người lớn đồng hành.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff8e9",
+  "theme_color": "#fff8e9",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
